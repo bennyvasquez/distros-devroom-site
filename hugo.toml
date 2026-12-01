@@ -1,6 +1,6 @@
 # Site configuration for the Distributions devroom history site.
-# baseURL is overridden at build time by the GitHub Pages workflow.
-baseURL = "https://example.org/"
+# The live site is https://distroroom.org/. The GitHub Pages workflow sets baseURL at build time, so this value is only used for local builds.
+baseURL = "https://distroroom.org/"
 locale = "en"
 title = "Distributions devroom at FOSDEM"
 enableRobotsTXT = true

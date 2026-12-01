@@ -24,6 +24,8 @@ The site follows the reader's system light or dark setting until they pick one w
 
 The workflow in `.github/workflows/hugo.yml` builds the site and publishes it to GitHub Pages on every push to `main`. In the repository settings, under Pages, set the source to "GitHub Actions". The workflow sets the base URL automatically, so the site works on a project page (`https://<org>.github.io/<repo>/`) or a custom domain.
 
+The site is served at https://distroroom.org/. The custom domain is set in the repository's Pages settings, so there's no `CNAME` file. The domain's DNS (at Namecheap) has the four GitHub Pages `A` records and four `AAAA` records on the bare domain, and a `CNAME` from `www` to `bennyvasquez.github.io`. GitHub redirects `www.distroroom.org` to `distroroom.org`. The domain is also verified in the repository owner's GitHub account settings, under Pages, which stops anyone else from using it for their own Pages site.
+
 ## Where things live
 
 | What | File |
