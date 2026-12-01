@@ -187,3 +187,17 @@ See "Known gaps" at the top of this file for what's still missing.
 ## Photos
 
 See `PHOTO-PERMISSIONS.md` for every photo on the site, who took it, and whether permission has been confirmed.
+
+## License
+
+This repository uses two licenses, one for code and one for content.
+
+- **Code** is under the [GNU General Public License, version 3 or later](LICENSE) (`GPL-3.0-or-later`): the templates in `layouts/`, the styles and script in `assets/`, the workflow in `.github/`, `hugo.toml`, and anything else that's code.
+- **Content** is under [Creative Commons Attribution-ShareAlike 4.0 International](LICENSE-CONTENT) (`CC-BY-SA-4.0`): the site's own text, the compiled history in `data/`, the pages in `content/`, and this repository's documentation.
+
+Some things in the repository belong to other people and keep their own terms:
+
+- **Photos** in `static/images/YYYY/` are under the license shown with each one (see `PHOTO-PERMISSIONS.md`).
+- **Distribution logos** in `static/images/distros/` belong to their projects (see `LOGOS.md`).
+- **Platform icons** in `layouts/partials/icons/` come from [Simple Icons](https://simpleicons.org/) under CC0 1.0, except the website and new-tab icons, which were drawn for this site and are covered by the code license.
+- **Devroom descriptions** quoted on each year page come from FOSDEM's schedule and stay under FOSDEM's terms. Schedules, speaker names and links come from the FOSDEM archive, and FOSDEM's recordings are under CC BY 2.0 BE.
