@@ -24,8 +24,6 @@ The site follows the reader's system light or dark setting until they pick one w
 
 The workflow in `.github/workflows/hugo.yml` builds the site and publishes it to GitHub Pages on every push to `main`. In the repository settings, under Pages, set the source to "GitHub Actions". The workflow sets the base URL automatically, so the site works on a project page (`https://<org>.github.io/<repo>/`) or a custom domain.
 
-Once the repository has a public URL, set `sourceRepo` in `hugo.toml` so the footer links to it.
-
 ## Where things live
 
 | What | File |
