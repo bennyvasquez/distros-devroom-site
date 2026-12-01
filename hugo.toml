@@ -13,7 +13,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
   mailingListAddress = "distributions-devroom@lists.fosdem.org"
   matrixSpace = "https://matrix.to/#/#fosdem-space:fosdem.org"
   matrixSpaceName = "#fosdem-space:fosdem.org"
-  sourceRepo = ""
+  sourceRepo = "https://github.com/bennyvasquez/distros-devroom-site"
 
 [markup.goldmark.renderer]
   unsafe = false
