@@ -370,12 +370,7 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/state_of_arm64/",
    "video": "https://video.fosdem.org/2016/k4201/state-of-arm64.mp4",
-   "slides": [
-    {
-     "label": "Slides",
-     "url": "http://wookware.org/talks/arm64state-fosdem2016/reveal/"
-    }
-   ]
+   "slides": []
   },
   {
    "date": "2016-01-31",
@@ -394,5 +389,5 @@
  ],
  "talk_count": 25,
  "video_count": 19,
- "slides_count": 2
+ "slides_count": 1
 }
