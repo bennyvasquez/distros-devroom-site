@@ -45,4 +45,33 @@
       marked = true;
     }
   });
+
+  // Sortable tables. Each heading with data-sort becomes a button. Names sort A to Z first and counts sort highest first; selecting the same heading again reverses the order. Ties always fall back to name order.
+  document.querySelectorAll("table[data-sortable]").forEach(function (table) {
+    var tbody = table.tBodies[0];
+    var heads = table.querySelectorAll("th[data-sort]");
+    function byName(a, b) { return a.dataset.name.localeCompare(b.dataset.name); }
+    heads.forEach(function (th) {
+      var button = document.createElement("button");
+      button.type = "button";
+      button.textContent = th.textContent;
+      th.textContent = "";
+      th.appendChild(button);
+      button.addEventListener("click", function () {
+        var key = th.dataset.sort;
+        var current = th.getAttribute("aria-sort");
+        var dir = current ? (current === "ascending" ? "descending" : "ascending") : (key === "name" ? "ascending" : "descending");
+        var sign = dir === "ascending" ? 1 : -1;
+        var rows = Array.prototype.slice.call(tbody.rows);
+        rows.sort(function (a, b) {
+          if (key === "name") return sign * byName(a, b);
+          var diff = Number(a.dataset[key]) - Number(b.dataset[key]);
+          return diff !== 0 ? sign * diff : byName(a, b);
+        });
+        rows.forEach(function (row) { tbody.appendChild(row); });
+        heads.forEach(function (h) { h.removeAttribute("aria-sort"); });
+        th.setAttribute("aria-sort", dir);
+      });
+    });
+  });
 })();

@@ -11,10 +11,10 @@
       {{ $name := . }}
       {{ $key := $name }}
       {{ range site.Data.speaker_groups.groups }}{{ if in . $name }}{{ $key = index . 0 }}{{ end }}{{ end }}
-      {{ $p := index $people $key | default (dict "sort" (lower $name) "names" slice "years" slice) }}
+      {{ $p := index $people $key | default (dict "sort" (lower $name) "names" slice "years" slice "talks" 0) }}
       {{ $names := $p.names }}{{ if not (in $names $name) }}{{ $names = $names | append $name }}{{ end }}
       {{ $years := $p.years }}{{ if not (in $years $year) }}{{ $years = $years | append $year }}{{ end }}
-      {{ $people = merge $people (dict $key (dict "sort" (lower (index $names 0)) "names" $names "years" $years)) }}
+      {{ $people = merge $people (dict $key (dict "sort" (lower (index $names 0)) "names" $names "years" $years "talks" (add $p.talks 1))) }}
     {{ end }}
   {{ end }}
 {{ end }}
@@ -24,13 +24,14 @@
     <h1>Speakers</h1>
     <p>Everyone who has given a talk in the Distributions devroom since 2010: {{ len $list }} people so far. Pick a year to see that year's schedule, with recordings and slides where they exist.</p>
     <div class="table-scroll">
-    <table class="overview speakers">
-      <caption class="note">Sorted by name as written, ignoring capitalization. When someone appears in the schedules under more than one spelling, every spelling is listed in the order it first appeared.</caption>
-      <thead><tr><th scope="col">Name</th><th scope="col">Years</th></tr></thead>
+    <table class="overview speakers" data-sortable>
+      <caption class="note">Sorted by name as written, ignoring capitalization. Select the Name or Talks heading to change the order. When someone appears in the schedules under more than one spelling, every spelling is listed in the order it first appeared.</caption>
+      <thead><tr><th scope="col" data-sort="name" aria-sort="ascending">Name</th><th scope="col" class="num" data-sort="talks">Talks</th><th scope="col">Years</th></tr></thead>
       <tbody>
       {{ range sort $list "sort" }}
-        <tr>
+        <tr data-name="{{ .sort }}" data-talks="{{ .talks }}">
           <th scope="row">{{ delimit .names ", " }}</th>
+          <td class="num">{{ .talks }}</td>
           <td>{{ range $i, $y := .years }}{{ if $i }}, {{ end }}<a href="{{ printf "history/%v/" $y | relURL }}">{{ $y }}</a>{{ end }}</td>
         </tr>
       {{ end }}

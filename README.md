@@ -65,7 +65,7 @@ Each talk looks like this:
 
 ## Speaker directory
 
-The Speakers page (`/speakers/`) is built from the talks in every `data/years/yYYYY.json` file, so a new year's speakers show up as soon as its talks are filled in. Each person is listed with links to the years they spoke, sorted by name as written, ignoring capitalization.
+The Speakers page (`/speakers/`) is built from the talks in every `data/years/yYYYY.json` file, so a new year's speakers show up as soon as its talks are filled in. Each person is listed with their number of talks and links to the years they spoke. Someone who gave two talks in one year counts twice. The table starts sorted by name as written, ignoring capitalization, and readers can select the Name or Talks heading to re-sort it (the script is in `static/js/site.js`; without JavaScript the table stays in name order).
 
 The schedules keep each name exactly as FOSDEM published it, so one person can appear under more than one spelling (for example, "Scott McCarty" and "Scott Mccarty"). To list those spellings as one person, add them as a group in `data/speaker_groups.json`. The page shows every spelling in the order it first appeared, so a wrong grouping is easy to spot and report.
 

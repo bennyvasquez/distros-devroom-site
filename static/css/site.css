@@ -153,3 +153,7 @@ tbody tr:hover { background: var(--surface); }
 /* Pages without the year sidebar, such as the speaker directory. */
 .page { padding-top: 1.5rem; padding-bottom: 3rem; }
 .speakers caption { caption-side: bottom; text-align: left; padding-top: 0.6rem; }
+.speakers .num { text-align: right; width: 5rem; }
+.speakers th[data-sort] button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 3px; }
+.speakers th[aria-sort="ascending"] button::after { content: " \2191"; }
+.speakers th[aria-sort="descending"] button::after { content: " \2193"; }
