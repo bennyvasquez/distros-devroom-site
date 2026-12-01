@@ -153,4 +153,4 @@ tbody tr:hover { background: var(--surface); }
 /* Pages without the year sidebar, such as the speaker directory. */
 .page { padding-top: 1.5rem; padding-bottom: 3rem; }
 .speakers caption { caption-side: bottom; text-align: left; padding-top: 0.6rem; }
-.speakers .aka { display: block; font-weight: 400; font-size: 0.85rem; color: var(--muted); }
+.speakers .aka { font-weight: 400; font-size: 0.85rem; color: var(--muted); }

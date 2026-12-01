@@ -30,7 +30,7 @@
       <tbody>
       {{ range sort $list "sort" }}
         <tr>
-          <th scope="row">{{ index .names 0 }}{{ with after 1 .names }}<span class="aka">Also listed as {{ delimit . ", " " and " }}</span>{{ end }}</th>
+          <th scope="row">{{ index .names 0 }}{{ with after 1 .names }}<span class="aka">, also listed as {{ delimit . ", " " and " }}</span>{{ end }}</th>
           <td>{{ range $i, $y := .years }}{{ if $i }}, {{ end }}<a href="{{ printf "history/%v/" $y | relURL }}">{{ $y }}</a>{{ end }}</td>
         </tr>
       {{ end }}
