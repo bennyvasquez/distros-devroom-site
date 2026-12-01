@@ -8,6 +8,7 @@
     <nav aria-label="Main">
       <a href="{{ "" | relURL }}"{{ if .IsHome }} aria-current="page"{{ end }}>Home</a>
       <a href="{{ "history/" | relURL }}"{{ if eq .Section "history" }} aria-current="page"{{ end }}>History</a>
+      <a href="{{ "speakers/" | relURL }}"{{ if eq .Section "speakers" }} aria-current="page"{{ end }}>Speakers</a>
       <a href="{{ site.Params.mailingList }}" target="_blank" rel="noopener">Mailing list<span class="visually-hidden"> (opens in a new tab)</span></a>
       <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light theme">Light</button>
     </nav>

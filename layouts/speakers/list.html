@@ -1,0 +1,43 @@
+{{ define "main" }}
+{{/*
+  Build the speaker directory from every year's talks.
+  Spellings listed together in data/speaker_groups.json count as one person. Each person's spellings and years are kept in the order they first appear in the schedules.
+*/}}
+{{ $people := dict }}
+{{ range sort site.Data.years "year" }}
+  {{ $year := .year }}
+  {{ range .talks }}
+    {{ range .speakers }}
+      {{ $name := . }}
+      {{ $key := $name }}
+      {{ range site.Data.speaker_groups.groups }}{{ if in . $name }}{{ $key = index . 0 }}{{ end }}{{ end }}
+      {{ $p := index $people $key | default (dict "sort" (lower $name) "names" slice "years" slice) }}
+      {{ $names := $p.names }}{{ if not (in $names $name) }}{{ $names = $names | append $name }}{{ end }}
+      {{ $years := $p.years }}{{ if not (in $years $year) }}{{ $years = $years | append $year }}{{ end }}
+      {{ $people = merge $people (dict $key (dict "sort" (lower (index $names 0)) "names" $names "years" $years)) }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ $list := slice }}{{ range $people }}{{ $list = $list | append . }}{{ end }}
+<div class="wrap page">
+  <article class="content">
+    <h1>Speakers</h1>
+    <p>Everyone who has given a talk in the Distributions devroom since 2010: {{ len $list }} people so far. Pick a year to see that year's schedule, with recordings and slides where they exist.</p>
+    <div class="table-scroll">
+    <table class="overview speakers">
+      <caption class="note">Sorted by name as written, ignoring capitalization. When someone appears in the schedules under more than one spelling, every spelling is listed in the order it first appeared.</caption>
+      <thead><tr><th scope="col">Name</th><th scope="col">Years</th></tr></thead>
+      <tbody>
+      {{ range sort $list "sort" }}
+        <tr>
+          <th scope="row">{{ index .names 0 }}{{ with after 1 .names }}<span class="aka">Also listed as {{ delimit . ", " " and " }}</span>{{ end }}</th>
+          <td>{{ range $i, $y := .years }}{{ if $i }}, {{ end }}<a href="{{ printf "history/%v/" $y | relURL }}">{{ $y }}</a>{{ end }}</td>
+        </tr>
+      {{ end }}
+      </tbody>
+    </table>
+    </div>
+    <p class="note">If two spellings here belong to different people, or one person is listed twice, <a href="mailto:{{ site.Params.mailingListAddress }}">please let us know</a>.</p>
+  </article>
+</div>
+{{ end }}

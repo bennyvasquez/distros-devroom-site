@@ -31,6 +31,7 @@ The workflow in `.github/workflows/hugo.yml` builds the site and publishes it to
 | Important dates, current call for proposals, links, header photo, and which year's organizers show on the home page | `data/current.json` |
 | One file per year: schedule, coordinators, description, photos | `data/years/yYYYY.json` |
 | The "Before 2010" page | `data/before2010.json` |
+| Spellings on the speaker page that belong to one person | `data/speaker_groups.json` |
 | Mailing list, Matrix space, and other site-wide links | `hugo.toml` under `[params]` |
 | Photos | `static/images/YYYY/` |
 | Page templates | `layouts/` |
@@ -61,6 +62,12 @@ Each talk looks like this:
   "slides": [{ "label": "Slides", "url": "https://..." }]
 }
 ```
+
+## Speaker directory
+
+The Speakers page (`/speakers/`) is built from the talks in every `data/years/yYYYY.json` file, so a new year's speakers show up as soon as its talks are filled in. Each person is listed with links to the years they spoke, sorted by name as written, ignoring capitalization.
+
+The schedules keep each name exactly as FOSDEM published it, so one person can appear under more than one spelling (for example, "Scott McCarty" and "Scott Mccarty"). To list those spellings as one person, add them as a group in `data/speaker_groups.json`. The page shows every spelling in the order it first appeared, so a wrong grouping is easy to spot and report.
 
 ## Where the history came from
 

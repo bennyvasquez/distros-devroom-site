@@ -150,3 +150,7 @@ tbody tr:hover { background: var(--surface); }
 }
 /* Text for screen readers only, such as "opens in a new tab". */
 .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+/* Pages without the year sidebar, such as the speaker directory. */
+.page { padding-top: 1.5rem; padding-bottom: 3rem; }
+.speakers caption { caption-side: bottom; text-align: left; padding-top: 0.6rem; }
+.speakers .aka { display: block; font-weight: 400; font-size: 0.85rem; color: var(--muted); }
