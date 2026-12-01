@@ -6,17 +6,56 @@ It's a static [Hugo](https://gohugo.io/) site with no database. All of the conte
 
 This site is run by the devroom organizers. It isn't an official FOSDEM website.
 
+## Known gaps
+
+These are the places where the site is missing something we know about. If you can fill one in, a pull request or a note to the mailing list is welcome.
+
+- **Coordinators:** the 2010 FOSDEM page lists the participating projects but not the coordinators, so that year has none listed. The 2021 list has only Vipul Siddharth, who sent the call for proposals, and the 2025 list may be missing people.
+- **2011 recordings:** video.fosdem.org has no recordings from this devroom for 2011.
+- **One 2015 video:** "Can distros make the link?" has a video link, but FOSDEM's download mirror can't serve the file because of the question mark in its name. The link will start working if FOSDEM fixes the mirror.
+- **One 2016 slide deck:** the slides for the arm64 talk on wookware.org are gone, and the Wayback Machine has no copy, so the talk has no slides link.
+- **Archived slides:** one 2017 deck and one 2018 deck now come from the Wayback Machine, because the originals are gone. They're labeled "Slides (archived copy)".
+- **Logos:** Red Hat Enterprise Linux and Rocky Linux show their names only, because both projects' trademark policies require written permission to use their logos. We couldn't find any logo for Illumian or ParticleOS. See `LOGOS.md`.
+- **Distribution tags:** each talk's distributions come from its FOSDEM title and abstract, or from the speaker's FOSDEM bio when the abstract doesn't name one. A handful of talks have no abstract at all, so they may be missing tags.
+
 ## Run it locally
 
-Install Hugo (on a Mac, `brew install hugo`; on AlmaLinux and other Enterprise Linux systems, use the release binary from the [Hugo releases page](https://github.com/gohugoio/hugo/releases)), then run this from the repository root:
+You need Hugo 0.158 or newer. The site is tested with Hugo 0.163.2, and the deploy workflow pins the same version. When you upgrade Hugo locally, update `HUGO_VERSION` in `.github/workflows/hugo.yml` to match.
+
+On a Mac:
 
 ```
-./dev.sh
+brew install hugo
 ```
 
-Open http://localhost:1317/ to see the site. Hugo rebuilds the pages as you edit. The site uses port 1317 instead of Hugo's default 1313 so it can run next to other local Hugo sites. To use a different port, set `DEV_PORT` (for example, `DEV_PORT=1400 ./dev.sh`).
+On Arch Linux, the packaged version is new enough:
 
-The site is tested with Hugo 0.163.2, and the deploy workflow pins the same version. When you upgrade Hugo locally, update `HUGO_VERSION` in `.github/workflows/hugo.yml` to match.
+```
+sudo pacman -S hugo
+```
+
+On Debian and Ubuntu, the packaged versions in current stable and LTS releases are too old (Debian 13 has 0.131 and Ubuntu 26.04 has 0.154), so install the package from the Hugo project instead. Use `arm64` in place of `amd64` on ARM machines.
+
+```
+curl -LO https://github.com/gohugoio/hugo/releases/download/v0.163.2/hugo_0.163.2_linux-amd64.deb
+sudo apt install ./hugo_0.163.2_linux-amd64.deb
+```
+
+On AlmaLinux and other Enterprise Linux systems, install the release binary:
+
+```
+curl -LO https://github.com/gohugoio/hugo/releases/download/v0.163.2/hugo_0.163.2_linux-amd64.tar.gz
+tar -xzf hugo_0.163.2_linux-amd64.tar.gz hugo
+sudo install -m 0755 hugo /usr/local/bin/hugo
+```
+
+Then run this from the repository root:
+
+```
+hugo server
+```
+
+Open http://localhost:1313/ to see the site. Hugo rebuilds the pages as you edit. If something else is already using port 1313, pick another one, for example `hugo server --port 1400`.
 
 The site follows the reader's system light or dark setting until they pick one with the theme toggle. After that, their choice is saved in the browser.
 
@@ -36,6 +75,8 @@ The site is served at https://distroroom.org/. The custom domain is set in the r
 | Spellings on the speaker page that belong to one person | `data/speaker_groups.json` |
 | Speakers' website and profile links | `data/speaker_links.json` |
 | Platforms those links can use, and their icons | `data/speaker_platforms.json` and `layouts/partials/icons/` |
+| Distributions: names, websites, parent distribution, and logo versions | `data/distributions.json` |
+| Distribution logos, and where each came from | `static/images/distros/` and `LOGOS.md` |
 | Mailing list, Matrix space, and other site-wide links | `hugo.toml` under `[params]` |
 | Photos | `static/images/YYYY/` |
 | Page templates | `layouts/` |
@@ -49,6 +90,7 @@ Each year also needs a small page file at `content/history/YYYY.md` with the yea
 2. Copy `data/years/y2027.json` to the new year. Set `"upcoming": true`, fill in the organizers, and leave `talks` empty until the schedule is published.
 3. Update `data/current.json` with the new dates and call for proposals link, and set `year` to the new year. The home page uses it in the "Important dates" heading and to pick which organizers to show. If you have a newer photo for the home page header, change `hero` too (its file, size, alt text, caption, credit, and license).
 4. Once FOSDEM publishes the devroom page, set `track_url`. After FOSDEM, fill in the talks from the FOSDEM schedule export (`https://fosdem.org/YYYY/schedule/xml`), remove `"upcoming"`, and add photos with credits.
+5. Tag each talk with its distributions (see "Distributions" below).
 
 Each talk looks like this:
 
@@ -63,9 +105,32 @@ Each talk looks like this:
   "speakers": ["Justin Wheeler", "Shaun McCance"],
   "url": "https://archive.fosdem.org/2026/schedule/event/LTWUNJ-distro-devroom-opening-remarks/",
   "video": "https://video.fosdem.org/...",
-  "slides": [{ "label": "Slides", "url": "https://..." }]
+  "slides": [{ "label": "Slides", "url": "https://..." }],
+  "distributions": ["fedora"],
+  "speaker_distributions": []
 }
 ```
+
+## Distributions
+
+The Distros page (`/distros/`) lists every distribution that has taken part in the devroom, with its number of talks, the first year it appeared, and links to each year. It's sortable by name, talks and first year. Each year page has a "Distros this year" list beside its coordinators, and each talk that's about a distribution shows that distribution's logo beside its title.
+
+All of it is built from two lists on each talk in `data/years/yYYYY.json`:
+
+- `distributions`: the distributions the talk is about, according to its FOSDEM title or abstract. These get a logo beside the talk.
+- `speaker_distributions`: distributions the talk counts for only because a speaker's FOSDEM bio says they work on that project at the time of the talk. These count on the Distros page and in "Distros this year", but don't get a logo beside the talk.
+
+The rules we tag by:
+
+- A distribution counts when it's a main subject of the talk, or the work described is done by or for its project. A passing mention in a list of examples doesn't count.
+- Linux distributions and other free operating systems count. Tools and build systems on their own (for example Open Build Service, Yocto, Buildroot, Spack, Homebrew) don't, but a talk about a tool counts for the distribution it's used in when the abstract says so.
+- Editions roll up into their project (Silverblue and CoreOS go to Fedora, CentOS Stream to CentOS, Kubuntu to Ubuntu). Separate communities stay separate (openSUSE and SUSE Linux Enterprise; Mandriva, Mageia and OpenMandriva; RHEL, Fedora and CentOS).
+- Working for a company isn't enough for `speaker_distributions` on its own; the bio has to say the speaker works on the distribution itself, unless the talk's content is about it.
+- Cancelled talks stay in the schedule but aren't tagged.
+
+Smaller derivatives also count for the distribution they're based on, through `based_on` in `data/distributions.json` (for example, Zentyal counts for Ubuntu and YunoHost for Debian). Major distributions such as Ubuntu, CentOS and AlmaLinux don't have a `based_on`, so they count only as themselves.
+
+To add a distribution, add an entry to `data/distributions.json` with its `name`, `website`, optional `based_on`, and `logos` (see `LOGOS.md` for how logos are added). The build fails if a talk uses a key that isn't there.
 
 ## Speaker directory
 
@@ -111,7 +176,7 @@ The platforms are: `website`, `mastodon`, `bluesky`, `github`, `gitlab`, `codebe
 - **Coordinators:** calls for proposals on the FOSDEM mailing list, the devroom mailing list archive, the devroom's opening and closing remarks sessions, and the 2024 devroom proposal. Each year page lists its coordinators together and links the announcements under Sources. The `source` and `source_url` fields on each organizer in the year files record where each name came from, for maintainers; the site doesn't show them. To add a Sources link beyond the devroom page and call for proposals, add it to that year's `extra_sources` list (see `data/years/y2024.json`).
 - **Names:** speakers are listed under their current names where they've publicly changed them (for example, Justin Wheeler, formerly Justin W. Flory).
 
-The coordinator lists for 2010 and 2021, and possibly 2025, are incomplete. Corrections are welcome on the mailing list or as pull requests.
+See "Known gaps" at the top of this file for what's still missing.
 
 ## Photos
 
