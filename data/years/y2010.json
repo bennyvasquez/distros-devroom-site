@@ -1,0 +1,488 @@
+{
+ "year": 2010,
+ "name": "Distributions Developer Room",
+ "format": "in person",
+ "dates": [
+  "2010-02-06",
+  "2010-02-07"
+ ],
+ "rooms": [
+  "H.1302",
+  "H.1308"
+ ],
+ "track_url": "https://archive.fosdem.org/2010/schedule/tracks/distributions.html",
+ "cfp_url": "",
+ "description": [
+  "This year, for the first time, we will not have individual and isolated devrooms per distribution.",
+  "Instead, we are hosting a joint \"mini-conference\" that specifically targets interoperability, governance, working with upstream and other common issues."
+ ],
+ "organizers": [],
+ "organizer_note": "The 2010 devroom page lists the participating projects but not the people who coordinated it. ",
+ "photos": [],
+ "talks": [
+  {
+   "date": "2010-02-06",
+   "start": "13:00",
+   "end": "13:45",
+   "room": "H.1302",
+   "title": "Hermes Message Dispatching",
+   "subtitle": "",
+   "speakers": [
+    "Klaas Freitag"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_hermes.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/Hermes_Message_Dispatching.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-06",
+   "start": "13:45",
+   "end": "14:30",
+   "room": "H.1302",
+   "title": "YaST - Future Roadmap",
+   "subtitle": "",
+   "speakers": [
+    "Duncan Mac-Vicar Prett"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_yast.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/YaST_Future_Roadmap.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-06",
+   "start": "14:00",
+   "end": "14:45",
+   "room": "H.1308",
+   "title": "The Maemo Community Council: a case-study in governance",
+   "subtitle": "",
+   "speakers": [
+    "Dave Neary"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_maemo_council.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/The_Maemo_Community_Council_a_case_study_in_governance.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-06",
+   "start": "14:30",
+   "end": "15:15",
+   "room": "H.1302",
+   "title": "MirrorBrain",
+   "subtitle": "",
+   "speakers": [
+    "Peter Poeml"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_mirrorbrain.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/MirrorBrain.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-06",
+   "start": "14:45",
+   "end": "15:30",
+   "room": "H.1308",
+   "title": "Fedora Governance",
+   "subtitle": "",
+   "speakers": [
+    "Max Spevack"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_fedora_governance.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/Fedora_Governance.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-06",
+   "start": "15:15",
+   "end": "16:15",
+   "room": "H.1302",
+   "title": "Infrastructure round table",
+   "subtitle": "",
+   "speakers": [
+    "Ralph Angenendt"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_infrastructure.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/Infrastructure_round_table.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-06",
+   "start": "15:30",
+   "end": "16:15",
+   "room": "H.1308",
+   "title": "Distribution HR management",
+   "subtitle": "",
+   "speakers": [
+    "Petteri Räty"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_hr_management.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/Distribution_HR_management.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-06",
+   "start": "16:15",
+   "end": "16:45",
+   "room": "H.1308",
+   "title": "bootchart2",
+   "subtitle": "",
+   "speakers": [
+    "Michael Meeks"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_bootchart2.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/bootchart2.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-06",
+   "start": "16:45",
+   "end": "17:30",
+   "room": "H.1302",
+   "title": "Translations of package descriptions",
+   "subtitle": "",
+   "speakers": [
+    "Anne Nicolas"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_pkg_desc.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/Translations_of_package_descriptions.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-06",
+   "start": "16:45",
+   "end": "17:30",
+   "room": "H.1308",
+   "title": "Mobile distributions and upstream challenges",
+   "subtitle": "",
+   "speakers": [
+    "Andrew Savory"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_mobile_upstream.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/Mobile_distributions_and_upstream_challenges.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-06",
+   "start": "17:30",
+   "end": "18:15",
+   "room": "H.1302",
+   "title": "Working with GNOME upstream",
+   "subtitle": "",
+   "speakers": [
+    "Vincent Untz"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_gnome.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/Working_with_GNOME_upstream.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-06",
+   "start": "17:30",
+   "end": "18:15",
+   "room": "H.1308",
+   "title": "Fedora-fr and upstream French communities",
+   "subtitle": "",
+   "speakers": [
+    "Armel Kermovant"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_fedora_fr.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/Fedora_fr_and_upstream_French_communities.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-06",
+   "start": "18:15",
+   "end": "19:00",
+   "room": "H.1302",
+   "title": "Spacewalk: Linux Systems Lifecycle Management",
+   "subtitle": "",
+   "speakers": [
+    "Marcus Moeller",
+    "Sandro Mathys"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_spacewalk.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/Spacewalk_Linux_Systems_Lifecycle_Management.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-06",
+   "start": "18:15",
+   "end": "19:00",
+   "room": "H.1308",
+   "title": "How to be a good upstream",
+   "subtitle": "",
+   "speakers": [
+    "Petteri Räty"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_good_upstream.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/How_to_be_a_good_upstream.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-07",
+   "start": "09:15",
+   "end": "10:00",
+   "room": "H.1302",
+   "title": "Linux distribution for the cloud",
+   "subtitle": "",
+   "speakers": [
+    "Peter Eisentraut"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_cloud.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/Linux_distribution_for_the_cloud.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-07",
+   "start": "10:00",
+   "end": "10:45",
+   "room": "H.1302",
+   "title": "Packaging perl and CPAN modules",
+   "subtitle": "",
+   "speakers": [
+    "Gabor Szabo"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_perl_cpan.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/Packaging_perl_and_CPAN_modules.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-07",
+   "start": "10:00",
+   "end": "10:45",
+   "room": "H.1308",
+   "title": "Transactional Roll-backs and Upgrades",
+   "subtitle": "",
+   "speakers": [
+    "John Thomson"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_tx.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2010-02-07",
+   "start": "10:45",
+   "end": "11:30",
+   "room": "H.1302",
+   "title": "Config::Model and configuration upgrades during package upgrade",
+   "subtitle": "",
+   "speakers": [
+    "Dominique Dumont"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_config_model.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/Config_Model_and_configuration_upgrades_during_package_upgrade.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-07",
+   "start": "10:45",
+   "end": "11:30",
+   "room": "H.1308",
+   "title": "The youri project",
+   "subtitle": "",
+   "speakers": [
+    "Guillaume Rousse"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_youri.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/The_youri_project.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-07",
+   "start": "11:30",
+   "end": "12:15",
+   "room": "H.1302",
+   "title": "NixOS' configuration system",
+   "subtitle": "",
+   "speakers": [
+    "Nicolas Pierron"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_nixos_conf.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/NixOS_configuration_system.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-07",
+   "start": "11:30",
+   "end": "12:15",
+   "room": "H.1308",
+   "title": "Cross-distro packaging experience with the openSUSE Buildservice",
+   "subtitle": "",
+   "speakers": [
+    "Adrian Schroeter"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_opensuse_buildservice.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/Cross_distro_packaging_experience_with_the_openSUSE_Buildservice.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-07",
+   "start": "12:15",
+   "end": "13:00",
+   "room": "H.1302",
+   "title": "Cross distro packaging with (top)git",
+   "subtitle": "",
+   "speakers": [
+    "Thomas Koch"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_topgit.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/Cross_distro_packaging_with_top_git.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-07",
+   "start": "12:15",
+   "end": "13:00",
+   "room": "H.1308",
+   "title": "Shared libraries in Debian",
+   "subtitle": "",
+   "speakers": [
+    "Sune Vuorela"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_debian_shlibs.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/Shared_libraries_in_Debian.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-07",
+   "start": "13:00",
+   "end": "13:45",
+   "room": "H.1302",
+   "title": "RPM packaging collaboration",
+   "subtitle": "",
+   "speakers": [
+    "Pavol Rusnak"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_rpm_collab.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/RPM_packaging_collaboration.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-07",
+   "start": "13:00",
+   "end": "13:45",
+   "room": "H.1308",
+   "title": "Cross-distro dependency resolution: reusing solvers among distros",
+   "subtitle": "",
+   "speakers": [
+    "Stefano Zacchiroli"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_deps.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/Cross_distro_dependency_resolution_reusing_solvers_among_distros.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-07",
+   "start": "13:45",
+   "end": "14:30",
+   "room": "H.1308",
+   "title": "Debian and Ubuntu",
+   "subtitle": "",
+   "speakers": [
+    "Lucas Nussbaum"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_debian_ubuntu.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/Debian_and_Ubuntu.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-07",
+   "start": "14:45",
+   "end": "15:30",
+   "room": "H.1302",
+   "title": "Distribution Image building with KIWI",
+   "subtitle": "",
+   "speakers": [
+    "Christopher Hofmann"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_kiwi.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/Distribution_Image_building_with_KIWI.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-07",
+   "start": "14:45",
+   "end": "15:30",
+   "room": "H.1308",
+   "title": "Transactionally Protected Package Management",
+   "subtitle": "",
+   "speakers": [
+    "Jeff Johnson"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_tx_pkg.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/Transactionally_Protected_Package_Management.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-07",
+   "start": "15:30",
+   "end": "16:15",
+   "room": "H.1302",
+   "title": "Dracut - a generic, modular initramfs generation tool",
+   "subtitle": "",
+   "speakers": [
+    "Harald Hoyer"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_dracut.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/Dracut_a_generic_modular_initramfs_generation_tool.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-07",
+   "start": "15:30",
+   "end": "16:15",
+   "room": "H.1308",
+   "title": "Continuous Packaging with Project-Builder.org",
+   "subtitle": "",
+   "speakers": [
+    "Bruno Cornec"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_project_builder.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/Continuous_Packaging_with_Project_Builder_org.ogv",
+   "slides": []
+  },
+  {
+   "date": "2010-02-07",
+   "start": "16:15",
+   "end": "17:00",
+   "room": "H.1302",
+   "title": "SUSE Studio",
+   "subtitle": "",
+   "speakers": [
+    "Matt Barringer"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_suse_studio.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2010-02-07",
+   "start": "16:15",
+   "end": "17:00",
+   "room": "H.1308",
+   "title": "Debian Secrets: power tools for power users",
+   "subtitle": "",
+   "speakers": [
+    "Wouter Verhelst"
+   ],
+   "url": "https://archive.fosdem.org/2010/schedule/events/dist_deb_secrets.html",
+   "video": "https://video.fosdem.org/2010/devrooms/distributions/Debian_Secrets_power_tools_for_power_users.ogv",
+   "slides": []
+  }
+ ],
+ "talk_count": 32,
+ "video_count": 30,
+ "slides_count": 0,
+ "participants": [
+  "Arch Linux",
+  "Caixa Mágica",
+  "CentOS",
+  "Debian",
+  "Fedora",
+  "Gentoo",
+  "Mancoosi",
+  "Mandriva",
+  "NixOS",
+  "openSUSE"
+ ]
+}

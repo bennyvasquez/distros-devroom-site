@@ -1,0 +1,76 @@
+{{ define "main" }}
+{{ $cur := site.Data.current }}
+{{ $talks := 0 }}{{ $videos := 0 }}{{ $editions := 0 }}
+{{ range site.Data.years }}{{ if not .upcoming }}{{ $talks = add $talks .talk_count }}{{ $videos = add $videos .video_count }}{{ $editions = add $editions 1 }}{{ end }}{{ end }}
+<section class="hero">
+  <img src="{{ "images/2026/full-room.jpg" | relURL }}" alt="A packed lecture hall facing a speaker and projector screen in the Distributions devroom at FOSDEM 2026" width="2400" height="1056">
+  <div class="hero-text wrap">
+    <p class="kicker">{{ $cur.edition }} · Brussels</p>
+    <h1>Distributions devroom</h1>
+    <p class="lede">Where the people who build Linux distributions meet at FOSDEM to share what they've learned.</p>
+  </div>
+</section>
+<p class="wrap hero-credit">Photo: the Distributions devroom at FOSDEM 2026, by the AlmaLinux OS Foundation.</p>
+
+<div class="wrap layout">
+  <article class="content">
+    <h2>What is FOSDEM?</h2>
+    <p>FOSDEM (the Free and Open source Software Developers' European Meeting) is a free conference run by volunteers every winter at the Université libre de Bruxelles in Brussels. There's no registration and no ticket. Thousands of free and open source developers come for two days of talks, project stands, and hallway conversations.</p>
+    <p>Most of the program happens in developer rooms, usually called devrooms. Each devroom is a track that a community group proposes, programs, and runs on its own, inside the FOSDEM schedule. You can read more on the <a href="https://fosdem.org/">FOSDEM website</a>.</p>
+
+    <h2>What is the Distributions devroom?</h2>
+    <p>The Distributions devroom is a shared room for the communities that build Linux distributions. It started at FOSDEM 2010 as a joint "mini-conference" that replaced the separate rooms individual distributions had before, and it has run every year since. In 2021 and 2022 it met online, along with the rest of FOSDEM.</p>
+    <p>Talks cover the work distributions have in common: packaging and build systems, release engineering, testing, security updates, infrastructure, and the communities that keep all of it running. The audience is mostly people who contribute to and develop distributions, from every distribution that wants to take part.</p>
+    <p>Over {{ $editions }} editions, the devroom has hosted {{ $talks }} sessions, and {{ $videos }} of them have recordings you can still watch. <a href="{{ "history/" | relURL }}">Browse the full history</a>, with the schedule for every year.</p>
+
+    <h2>Get involved</h2>
+    <ul class="cards">
+      <li>
+        <h3>Join the mailing list</h3>
+        <p>Calls for proposals, schedule news, and organizer announcements go to <a href="{{ site.Params.mailingList }}">the devroom mailing list</a>. You can also read <a href="{{ site.Params.mailingListArchive }}">the list archive</a>.</p>
+      </li>
+      <li>
+        <h3>Chat on Matrix</h3>
+        <p>FOSDEM's chat runs on Matrix. Each devroom gets its own room during the event, and those rooms are removed afterwards, so the place to find us year-round is the <a href="{{ site.Params.matrixSpace }}">FOSDEM Matrix space</a> (<code>{{ site.Params.matrixSpaceName }}</code>).</p>
+      </li>
+      <li>
+        <h3>Give a talk</h3>
+        <p>Proposals go through FOSDEM's submission system, with "Distributions" chosen as the track. The <a href="{{ $cur.cfp_url }}">{{ $cur.edition }} call for proposals</a> has the details.</p>
+      </li>
+      <li>
+        <h3>Volunteer on the day</h3>
+        <p>We always need people to introduce speakers, keep time, and run the microphone for questions. Send a note to <a href="mailto:{{ site.Params.mailingListAddress }}">{{ site.Params.mailingListAddress }}</a> if you can help.</p>
+      </li>
+    </ul>
+  </article>
+
+  <aside class="sidebar" aria-label="Important dates">
+    <section class="panel">
+      <h2 class="panel-title">Important dates</h2>
+      <p class="panel-sub">{{ $cur.edition }}, {{ $cur.event_dates }}</p>
+      <ol class="dates">
+        {{ range $cur.dates }}
+        <li data-date="{{ .date }}"><time datetime="{{ .date }}">{{ time.Format "2 Jan 2006" .date }}</time><span>{{ .label }}</span></li>
+        {{ end }}
+      </ol>
+      <p class="panel-note">{{ $cur.devroom_summary }}</p>
+      <p class="panel-links"><a class="button" href="{{ $cur.cfp_url }}">Read the call for proposals</a></p>
+    </section>
+    <section class="panel">
+      <h2 class="panel-title">Links</h2>
+      <ul class="plain">
+        <li><a href="{{ $cur.fosdem_url }}">{{ $cur.edition }} website</a></li>
+        <li><a href="{{ $cur.devrooms_url }}">{{ $cur.edition }} accepted devrooms</a></li>
+        <li><a href="{{ site.Params.mailingList }}">Mailing list</a></li>
+        <li><a href="{{ site.Params.matrixSpace }}">FOSDEM Matrix space</a></li>
+      </ul>
+    </section>
+    {{ with index site.Data.years "y2027" }}
+    <section class="panel">
+      <h2 class="panel-title">2027 organizers</h2>
+      <ul class="plain">{{ range .organizers }}<li>{{ .name }}</li>{{ end }}</ul>
+    </section>
+    {{ end }}
+  </aside>
+</div>
+{{ end }}

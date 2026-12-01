@@ -1,0 +1,182 @@
+{
+ "year": 2018,
+ "name": "Distributions devroom",
+ "format": "in person",
+ "dates": [
+  "2018-02-04"
+ ],
+ "rooms": [
+  "K.3.201"
+ ],
+ "track_url": "https://archive.fosdem.org/2018/schedule/track/distributions/",
+ "cfp_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/6DEDWF6W4DZ3J2HJQCIMX76CZX4J3J73/",
+ "description": [
+  "As more and more workloads are being considered for containerization in the future and are finally landing in virtualized environments today, distributions remain a critical success factor and are more important than ever. Containers, like virtual machines, are not magical and rely on piles of software being assembled in a way that is repeatable, reliable, and functional. This is at the very heart of the problem that distributions have always solved.",
+  "Each distribution is responsible for building, testing, and releasing software as well as managing the lifecycle of each application in the collection. Additionally, distributions do very important work in ensuring that various versions of upstream software work well together and can co-exist. Distributions are also, often responsible, for \"de-vendoring\" upstream software so that security fixes can be applied more quickly.",
+  "For this year's distributions devroom, we want to focus on the ways that distribution technologies can be leveraged to allow for easier creation of a multi-verse of artifacts from single source trees. We also want to continue to highlight the huge efforts being made in shared environments around Build/Test/Release cycles. Hot topics related to the delivery problem as it impacts updates in terms of both size and rollback/reliability are expected to be featured."
+ ],
+ "organizers": [
+  {
+   "name": "Brian Exelbierd",
+   "source": "Call for participation",
+   "source_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/6DEDWF6W4DZ3J2HJQCIMX76CZX4J3J73/"
+  },
+  {
+   "name": "Brian Stinson",
+   "source": "Call for participation",
+   "source_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/6DEDWF6W4DZ3J2HJQCIMX76CZX4J3J73/"
+  }
+ ],
+ "organizer_note": "",
+ "photos": [],
+ "talks": [
+  {
+   "date": "2018-02-04",
+   "start": "09:00",
+   "end": "09:25",
+   "room": "K.3.201",
+   "title": "Managing build infrastructure of a Debian derivative",
+   "subtitle": "",
+   "speakers": [
+    "Andrew Shadura"
+   ],
+   "url": "https://archive.fosdem.org/2018/schedule/event/managing_build_infrastructure_of_debian_derivative/",
+   "video": "https://video.fosdem.org/2018/K.3.201/managing_build_infrastructure_of_debian_derivative.mp4",
+   "slides": []
+  },
+  {
+   "date": "2018-02-04",
+   "start": "09:30",
+   "end": "09:55",
+   "room": "K.3.201",
+   "title": "GRUB upstream and distros cooperation",
+   "subtitle": "",
+   "speakers": [
+    "Daniel Kiper"
+   ],
+   "url": "https://archive.fosdem.org/2018/schedule/event/grub_upstream_and_distros_cooperation/",
+   "video": "https://video.fosdem.org/2018/K.3.201/grub_upstream_and_distros_cooperation.mp4",
+   "slides": []
+  },
+  {
+   "date": "2018-02-04",
+   "start": "10:00",
+   "end": "10:55",
+   "room": "K.3.201",
+   "title": "Distributions are not democracies",
+   "subtitle": "and that's okay",
+   "speakers": [
+    "Richard Brown"
+   ],
+   "url": "https://archive.fosdem.org/2018/schedule/event/distributions_are_not_democracies/",
+   "video": "https://video.fosdem.org/2018/K.3.201/distributions_are_not_democracies.mp4",
+   "slides": []
+  },
+  {
+   "date": "2018-02-04",
+   "start": "11:00",
+   "end": "11:55",
+   "room": "K.3.201",
+   "title": "Developing Enterprise and Community distributions at the same time, impossible ?",
+   "subtitle": "openSUSE / SUSE example: Tumbleweed / Leap and SLE",
+   "speakers": [
+    "Frederic Crozat"
+   ],
+   "url": "https://archive.fosdem.org/2018/schedule/event/developing_enterprise_and_community_distros/",
+   "video": "https://video.fosdem.org/2018/K.3.201/developing_enterprise_and_community_distros.mp4",
+   "slides": []
+  },
+  {
+   "date": "2018-02-04",
+   "start": "12:00",
+   "end": "12:50",
+   "room": "K.3.201",
+   "title": "Introducing BuildStream",
+   "subtitle": "A distribution agnostic build tool",
+   "speakers": [
+    "Tristan Van Berkom"
+   ],
+   "url": "https://archive.fosdem.org/2018/schedule/event/introducing_buildstream/",
+   "video": "https://video.fosdem.org/2018/K.3.201/introducing_buildstream.mp4",
+   "slides": []
+  },
+  {
+   "date": "2018-02-04",
+   "start": "13:00",
+   "end": "13:25",
+   "room": "K.3.201",
+   "title": "Flatpak and your distribution",
+   "subtitle": "",
+   "speakers": [
+    "Simon McVittie"
+   ],
+   "url": "https://archive.fosdem.org/2018/schedule/event/flatpak_and_your_distribution/",
+   "video": "https://video.fosdem.org/2018/K.3.201/flatpak_and_your_distribution.mp4",
+   "slides": []
+  },
+  {
+   "date": "2018-02-04",
+   "start": "13:30",
+   "end": "14:25",
+   "room": "K.3.201",
+   "title": "Unix? Windows? Gentoo!",
+   "subtitle": "POSIX? Win32? Native Portability to the max!",
+   "speakers": [
+    "Michael Haubenwallner"
+   ],
+   "url": "https://archive.fosdem.org/2018/schedule/event/unix_windows_gentoo/",
+   "video": "https://video.fosdem.org/2018/K.3.201/unix_windows_gentoo.mp4",
+   "slides": [
+    {
+     "label": "Slides",
+     "url": "https://dev.gentoo.org/~haubi/fosdem_2018_talk_unix_windows_gentoo.odp"
+    }
+   ]
+  },
+  {
+   "date": "2018-02-04",
+   "start": "14:30",
+   "end": "15:25",
+   "room": "K.3.201",
+   "title": "Distributing OS Images with casync",
+   "subtitle": "",
+   "speakers": [
+    "Lennart Poettering"
+   ],
+   "url": "https://archive.fosdem.org/2018/schedule/event/distributing_os_images_with_casync/",
+   "video": "https://video.fosdem.org/2018/K.3.201/distributing_os_images_with_casync.mp4",
+   "slides": []
+  },
+  {
+   "date": "2018-02-04",
+   "start": "16:30",
+   "end": "16:45",
+   "room": "K.3.201",
+   "title": "The half rolling repository model",
+   "subtitle": "The golden intersection for desktop users?",
+   "speakers": [
+    "Neofytos Kolokotronis"
+   ],
+   "url": "https://archive.fosdem.org/2018/schedule/event/half_rolling_repository_model/",
+   "video": "https://video.fosdem.org/2018/K.3.201/half_rolling_repository_model.mp4",
+   "slides": []
+  },
+  {
+   "date": "2018-02-04",
+   "start": "16:50",
+   "end": "17:00",
+   "room": "K.3.201",
+   "title": "Spawny",
+   "subtitle": "A different approach on logging in",
+   "speakers": [
+    "Marcel Hollerbach"
+   ],
+   "url": "https://archive.fosdem.org/2018/schedule/event/spawny_a_different_approach/",
+   "video": "https://video.fosdem.org/2018/K.3.201/spawny_a_different_approach.mp4",
+   "slides": []
+  }
+ ],
+ "talk_count": 10,
+ "video_count": 10,
+ "slides_count": 1
+}

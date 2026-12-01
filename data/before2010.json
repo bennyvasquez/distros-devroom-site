@@ -1,0 +1,8 @@
+{
+  "intro": "Before 2010, distributions at FOSDEM mostly had their own developer rooms. The archive shows separate rooms for individual distributions in 2007, 2008, and 2009. In 2009 there was also a Distributions main track in the Janson auditorium, with talks that included openSUSE, the Fedora Project, and Exherbo. In 2010 the separate rooms were replaced by one shared Distributions Developer Room, which is where this site's history starts.",
+  "years": [
+    { "year": 2007, "rooms": ["openSUSE", "CentOS+Fedora", "Gentoo", "Debian"], "url": "https://archive.fosdem.org/2007/schedule/tracks.html" },
+    { "year": 2008, "rooms": ["openSUSE", "CentOS+Fedora", "Debian"], "url": "https://archive.fosdem.org/2008/schedule/tracks.html" },
+    { "year": 2009, "rooms": ["Fedora+CentOS", "Debian", "openSUSE"], "url": "https://archive.fosdem.org/2009/schedule/tracks.html", "note": "Plus a Distributions main track in Janson." }
+  ]
+}

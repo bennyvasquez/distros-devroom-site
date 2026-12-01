@@ -1,0 +1,190 @@
+{
+ "year": 2019,
+ "name": "Distributions devroom",
+ "format": "in person",
+ "dates": [
+  "2019-02-03"
+ ],
+ "rooms": [
+  "K.3.401"
+ ],
+ "track_url": "https://archive.fosdem.org/2019/schedule/track/distributions/",
+ "cfp_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/6HTWMVE3GBGJJCAHHUX64KGTUUJYJ7TY/",
+ "description": [
+  "As more and more workloads are being considered for containerization in the future and are finally landing in virtualized environments today, distributions remain a critical success factor and are more important than ever. Containers, like virtual machines, are not magical and rely on piles of software being assembled in a way that is repeatable, reliable, and functional. This is at the very heart of the problem that distributions have always solved.",
+  "Each distribution is responsible for building, testing, and releasing software as well as managing the lifecycle of each application in the collection. Additionally, distributions do very important work in ensuring that various versions of upstream software work well together and can co-exist. Distributions are also, often responsible, for \"de-vendoring\" upstream software so that security fixes can be applied more quickly."
+ ],
+ "organizers": [
+  {
+   "name": "Brian Exelbierd",
+   "source": "Call for participation",
+   "source_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/6HTWMVE3GBGJJCAHHUX64KGTUUJYJ7TY/"
+  },
+  {
+   "name": "Brian Stinson",
+   "source": "Call for participation",
+   "source_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/6HTWMVE3GBGJJCAHHUX64KGTUUJYJ7TY/"
+  }
+ ],
+ "organizer_note": "",
+ "photos": [],
+ "talks": [
+  {
+   "date": "2019-02-03",
+   "start": "09:00",
+   "end": "09:50",
+   "room": "K.3.401",
+   "title": "AMENDMENT Packaging for Mageia Linux with Docker containers",
+   "subtitle": "",
+   "speakers": [
+    "Bruno Cornec"
+   ],
+   "url": "https://archive.fosdem.org/2019/schedule/event/packaging_for_mageia_with_docker/",
+   "video": "https://video.fosdem.org/2019/K.3.401/packaging_for_mageia_with_docker.mp4",
+   "slides": []
+  },
+  {
+   "date": "2019-02-03",
+   "start": "09:55",
+   "end": "10:45",
+   "room": "K.3.401",
+   "title": "Linux distributions, lifecycles, and containers",
+   "subtitle": "",
+   "speakers": [
+    "Adam Samalik"
+   ],
+   "url": "https://archive.fosdem.org/2019/schedule/event/linux_distributions_lifecycles_containers/",
+   "video": "https://video.fosdem.org/2019/K.3.401/linux_distributions_lifecycles_containers.mp4",
+   "slides": []
+  },
+  {
+   "date": "2019-02-03",
+   "start": "10:50",
+   "end": "11:20",
+   "room": "K.3.401",
+   "title": "GRUB upstream and distros cooperation",
+   "subtitle": "",
+   "speakers": [
+    "Daniel Kiper"
+   ],
+   "url": "https://archive.fosdem.org/2019/schedule/event/grub_upstream_and_distros/",
+   "video": "https://video.fosdem.org/2019/K.3.401/grub_upstream_and_distros.mp4",
+   "slides": []
+  },
+  {
+   "date": "2019-02-03",
+   "start": "11:20",
+   "end": "11:50",
+   "room": "K.3.401",
+   "title": "Package software for any distribution with upt",
+   "subtitle": "",
+   "speakers": [
+    "Cyril Roelandt"
+   ],
+   "url": "https://archive.fosdem.org/2019/schedule/event/package_software_with_upt/",
+   "video": "https://video.fosdem.org/2019/K.3.401/package_software_with_upt.mp4",
+   "slides": []
+  },
+  {
+   "date": "2019-02-03",
+   "start": "11:55",
+   "end": "12:45",
+   "room": "K.3.401",
+   "title": "openSUSE Kubic for Distro People",
+   "subtitle": "exploring the containerised frontiers",
+   "speakers": [
+    "Richard Brown"
+   ],
+   "url": "https://archive.fosdem.org/2019/schedule/event/opensuse_kubic/",
+   "video": "https://video.fosdem.org/2019/K.3.401/opensuse_kubic.mp4",
+   "slides": []
+  },
+  {
+   "date": "2019-02-03",
+   "start": "12:50",
+   "end": "13:40",
+   "room": "K.3.401",
+   "title": "Portable Services are Ready to Use",
+   "subtitle": "Portable Services bring some container features to classic service management",
+   "speakers": [
+    "Lennart Poettering"
+   ],
+   "url": "https://archive.fosdem.org/2019/schedule/event/portable_services_ready_to_use/",
+   "video": "https://video.fosdem.org/2019/K.3.401/portable_services_ready_to_use.mp4",
+   "slides": []
+  },
+  {
+   "date": "2019-02-03",
+   "start": "13:45",
+   "end": "14:15",
+   "room": "K.3.401",
+   "title": "Homebrew 2.0.0",
+   "subtitle": "",
+   "speakers": [
+    "Mike McQuaid"
+   ],
+   "url": "https://archive.fosdem.org/2019/schedule/event/homebrew_2/",
+   "video": "https://video.fosdem.org/2019/K.3.401/homebrew_2.mp4",
+   "slides": []
+  },
+  {
+   "date": "2019-02-03",
+   "start": "14:15",
+   "end": "14:45",
+   "room": "K.3.401",
+   "title": "Set-versioned package dependencies",
+   "subtitle": "addressing the problem of shared library updates",
+   "speakers": [
+    "Dmitry Levin"
+   ],
+   "url": "https://archive.fosdem.org/2019/schedule/event/set_versioned_package_dependencies/",
+   "video": "https://video.fosdem.org/2019/K.3.401/set_versioned_package_dependencies.mp4",
+   "slides": []
+  },
+  {
+   "date": "2019-02-03",
+   "start": "14:50",
+   "end": "15:40",
+   "room": "K.3.401",
+   "title": "FreeIPA and cross-distribution packaging experience",
+   "subtitle": "",
+   "speakers": [
+    "Alexander Bokovoy"
+   ],
+   "url": "https://archive.fosdem.org/2019/schedule/event/freeipa_cross_distrbution_packaging_experience/",
+   "video": "https://video.fosdem.org/2019/K.3.401/freeipa_cross_distrbution_packaging_experience.mp4",
+   "slides": []
+  },
+  {
+   "date": "2019-02-03",
+   "start": "15:40",
+   "end": "16:30",
+   "room": "K.3.401",
+   "title": "Distribution build / delivery styles, one style to rule them all ?",
+   "subtitle": "Is rolling release the answer for everything ? Or Service Pack ? SUSE and openSUSE experience",
+   "speakers": [
+    "Frederic Crozat"
+   ],
+   "url": "https://archive.fosdem.org/2019/schedule/event/distribution_build_delivery_styles/",
+   "video": "https://video.fosdem.org/2019/K.3.401/distribution_build_delivery_styles.mp4",
+   "slides": []
+  },
+  {
+   "date": "2019-02-03",
+   "start": "16:30",
+   "end": "17:00",
+   "room": "K.3.401",
+   "title": "GNU Guix’s take on a new approach to software distribution",
+   "subtitle": "",
+   "speakers": [
+    "Ludovic Courtès"
+   ],
+   "url": "https://archive.fosdem.org/2019/schedule/event/gnu_guix_new_approach_to_software_distribution/",
+   "video": "https://video.fosdem.org/2019/K.3.401/gnu_guix_new_approach_to_software_distribution.mp4",
+   "slides": []
+  }
+ ],
+ "talk_count": 11,
+ "video_count": 11,
+ "slides_count": 0
+}

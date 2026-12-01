@@ -1,0 +1,222 @@
+{
+ "year": 2017,
+ "name": "Distributions devroom",
+ "format": "in person",
+ "dates": [
+  "2017-02-04"
+ ],
+ "rooms": [
+  "K.4.601"
+ ],
+ "track_url": "https://archive.fosdem.org/2017/schedule/track/distributions/",
+ "cfp_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/LUYR55BNVQHV2XTWPP62Z2XYHSFLOMV4/",
+ "description": [],
+ "organizers": [
+  {
+   "name": "Brian Exelbierd",
+   "source": "Call for participation",
+   "source_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/LUYR55BNVQHV2XTWPP62Z2XYHSFLOMV4/"
+  },
+  {
+   "name": "Brian Stinson",
+   "source": "Call for participation",
+   "source_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/LUYR55BNVQHV2XTWPP62Z2XYHSFLOMV4/"
+  }
+ ],
+ "organizer_note": "",
+ "photos": [],
+ "talks": [
+  {
+   "date": "2017-02-04",
+   "start": "10:30",
+   "end": "11:20",
+   "room": "K.4.601",
+   "title": "How I Learned to Stop Worrying and Love Tumbleweed",
+   "subtitle": "Why everyone should be running a rolling release",
+   "speakers": [
+    "Richard Brown"
+   ],
+   "url": "https://archive.fosdem.org/2017/schedule/event/how_i_learned_to_stop_worrying_and_love_tumbleweed/",
+   "video": "https://video.fosdem.org/2017/K.4.601/how_i_learned_to_stop_worrying_and_love_tumbleweed.mp4",
+   "slides": []
+  },
+  {
+   "date": "2017-02-04",
+   "start": "11:30",
+   "end": "11:55",
+   "room": "K.4.601",
+   "title": "Homebrew: getting to 1.0.0",
+   "subtitle": "Learn about what went into, how we did it and why we released Homebrew 1.0.0.",
+   "speakers": [
+    "Mike McQuaid"
+   ],
+   "url": "https://archive.fosdem.org/2017/schedule/event/homebrew_getting_to_1/",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2017-02-04",
+   "start": "12:00",
+   "end": "12:25",
+   "room": "K.4.601",
+   "title": "Mageia, successes and lessons learned 6 years after forking",
+   "subtitle": "Retrospective and future plans from the community-driven distribution",
+   "speakers": [
+    "Anne Nicolas",
+    "Samuel Verschelde"
+   ],
+   "url": "https://archive.fosdem.org/2017/schedule/event/mageia_successes_and_lessons/",
+   "video": "https://video.fosdem.org/2017/K.4.601/mageia_successes_and_lessons.mp4",
+   "slides": []
+  },
+  {
+   "date": "2017-02-04",
+   "start": "12:30",
+   "end": "13:20",
+   "room": "K.4.601",
+   "title": "Writing Open Source Documentation for Open Source Projects",
+   "subtitle": "How SUSE is documented and what we can learn from it",
+   "speakers": [
+    "Christoph Wickert"
+   ],
+   "url": "https://archive.fosdem.org/2017/schedule/event/writing_open_source_documentation/",
+   "video": "https://video.fosdem.org/2017/K.4.601/writing_open_source_documentation.mp4",
+   "slides": []
+  },
+  {
+   "date": "2017-02-04",
+   "start": "13:30",
+   "end": "13:55",
+   "room": "K.4.601",
+   "title": "Continuous Integration with the Open Build Service",
+   "subtitle": "",
+   "speakers": [
+    "Christian Bruckmayer"
+   ],
+   "url": "https://archive.fosdem.org/2017/schedule/event/continuous_integration_with_obs/",
+   "video": "https://video.fosdem.org/2017/K.4.601/continuous_integration_with_obs.mp4",
+   "slides": []
+  },
+  {
+   "date": "2017-02-04",
+   "start": "14:00",
+   "end": "14:25",
+   "room": "K.4.601",
+   "title": "RDO's continuous packaging platform",
+   "subtitle": "How to continuously package OpenStack (or other things) for CentOS",
+   "speakers": [
+    "Matthieu Huin"
+   ],
+   "url": "https://archive.fosdem.org/2017/schedule/event/rdo_continuous_packaging_platform/",
+   "video": "https://video.fosdem.org/2017/K.4.601/rdo_continuous_packaging_platform.mp4",
+   "slides": [
+    {
+     "label": "Slides",
+     "url": "http://redhat.slides.com/mhuin/sf-continuous-delivery-for-rpm-distro?token=pI8PsUKn"
+    }
+   ]
+  },
+  {
+   "date": "2017-02-04",
+   "start": "14:30",
+   "end": "15:20",
+   "room": "K.4.601",
+   "title": "Modularity & Generational Core",
+   "subtitle": "The future of Fedora?",
+   "speakers": [
+    "Petr Šabata",
+    "Adam Samalik"
+   ],
+   "url": "https://archive.fosdem.org/2017/schedule/event/modularity_and_generational_core/",
+   "video": "https://video.fosdem.org/2017/K.4.601/modularity_and_generational_core.mp4",
+   "slides": []
+  },
+  {
+   "date": "2017-02-04",
+   "start": "15:30",
+   "end": "15:55",
+   "room": "K.4.601",
+   "title": "Transactional Updates with btrfs",
+   "subtitle": "",
+   "speakers": [
+    "Thorsten Kukuk"
+   ],
+   "url": "https://archive.fosdem.org/2017/schedule/event/transactional_update_with_btrfs/",
+   "video": "https://video.fosdem.org/2017/K.4.601/transactional_update_with_btrfs.mp4",
+   "slides": []
+  },
+  {
+   "date": "2017-02-04",
+   "start": "16:00",
+   "end": "16:25",
+   "room": "K.4.601",
+   "title": "Building a distro with musl libc",
+   "subtitle": "Why and how Alpine Linux did it",
+   "speakers": [
+    "Natanael Copa"
+   ],
+   "url": "https://archive.fosdem.org/2017/schedule/event/building_a_distro_with_musl_libc/",
+   "video": "https://video.fosdem.org/2017/K.4.601/building_a_distro_with_musl_libc.mp4",
+   "slides": []
+  },
+  {
+   "date": "2017-02-04",
+   "start": "16:30",
+   "end": "17:20",
+   "room": "K.4.601",
+   "title": "Deploying NPM packages with the Nix package manager",
+   "subtitle": "",
+   "speakers": [
+    "Sander van der Burg"
+   ],
+   "url": "https://archive.fosdem.org/2017/schedule/event/deploying_npm_packages_with_nix/",
+   "video": "https://video.fosdem.org/2017/K.4.601/deploying_npm_packages_with_nix.mp4",
+   "slides": []
+  },
+  {
+   "date": "2017-02-04",
+   "start": "17:30",
+   "end": "17:55",
+   "room": "K.4.601",
+   "title": "Distributions from the view of a package",
+   "subtitle": "",
+   "speakers": [
+    "Colin Charles"
+   ],
+   "url": "https://archive.fosdem.org/2017/schedule/event/distributions_from_the_view_of_a_package/",
+   "video": "https://video.fosdem.org/2017/K.4.601/distributions_from_the_view_of_a_package.mp4",
+   "slides": []
+  },
+  {
+   "date": "2017-02-04",
+   "start": "18:00",
+   "end": "18:25",
+   "room": "K.4.601",
+   "title": "Source code",
+   "subtitle": "Are we not forgetting something?",
+   "speakers": [
+    "Guus Sliepen"
+   ],
+   "url": "https://archive.fosdem.org/2017/schedule/event/source_code_are_we_not_forgetting_something/",
+   "video": "https://video.fosdem.org/2017/K.4.601/source_code_are_we_not_forgetting_something.mp4",
+   "slides": []
+  },
+  {
+   "date": "2017-02-04",
+   "start": "18:30",
+   "end": "18:55",
+   "room": "K.4.601",
+   "title": "Using a generic distro to redefine IoT",
+   "subtitle": "",
+   "speakers": [
+    "Peter Robinson"
+   ],
+   "url": "https://archive.fosdem.org/2017/schedule/event/generic_distro_iot/",
+   "video": "https://video.fosdem.org/2017/K.4.601/generic_distro_iot.mp4",
+   "slides": []
+  }
+ ],
+ "talk_count": 13,
+ "video_count": 12,
+ "slides_count": 1
+}

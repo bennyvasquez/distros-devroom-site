@@ -1,0 +1,230 @@
+{
+ "year": 2022,
+ "name": "Distributions devroom",
+ "format": "online",
+ "dates": [
+  "2022-02-06"
+ ],
+ "rooms": [
+  "D.distributions"
+ ],
+ "track_url": "https://archive.fosdem.org/2022/schedule/track/distributions/",
+ "cfp_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/LZYVSZHJYUGQ7XXY5BMM5JXP4QZPZQWD/",
+ "description": [
+  "As more and more workloads are being considered for containerization in the future and are finally landing in virtualized environments today, distributions remain a critical success factor and are more important than ever. Containers, like virtual machines, are not magical and rely on piles of software being assembled in a way that is repeatable, reliable, and functional. This is at the very heart of the problem that distributions have always solved.",
+  "Each distribution is responsible for building, testing, and releasing software as well as managing the lifecycle of each application in the collection. Additionally, distributions do very important work in ensuring that various versions of upstream software work well together and can co-exist. Distributions are also, often responsible, for \"de-vendoring\" upstream software so that security fixes can be applied more quickly."
+ ],
+ "organizers": [
+  {
+   "name": "Ben Cotton",
+   "source": "Signed the call for participation as devroom managers",
+   "source_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/LZYVSZHJYUGQ7XXY5BMM5JXP4QZPZQWD/"
+  },
+  {
+   "name": "Vipul Siddharth",
+   "source": "Signed the call for participation as devroom managers",
+   "source_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/LZYVSZHJYUGQ7XXY5BMM5JXP4QZPZQWD/"
+  }
+ ],
+ "organizer_note": "",
+ "photos": [],
+ "talks": [
+  {
+   "date": "2022-02-06",
+   "start": "10:00",
+   "end": "10:30",
+   "room": "D.distributions",
+   "title": "Unify your distributions",
+   "subtitle": "How GNU Guix can run on any of your hardware",
+   "speakers": [
+    "Mathieu Othacehe"
+   ],
+   "url": "https://archive.fosdem.org/2022/schedule/event/unify_your_distributions/",
+   "video": "",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2022/schedule/event/unify_your_distributions/attachments/slides/4825/export/events/attachments/unify_your_distributions/slides/4825/talk_distribution_2022.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2022-02-06",
+   "start": "10:30",
+   "end": "11:00",
+   "room": "D.distributions",
+   "title": "All's well that tests well",
+   "subtitle": "An overview of Flatcar Container Linux test framework",
+   "speakers": [
+    "Mathieu Tortuyaux"
+   ],
+   "url": "https://archive.fosdem.org/2022/schedule/event/overview_of_flatcar_container_linux_test_framework/",
+   "video": "https://video.fosdem.org/2022/D.distributions/overview_of_flatcar_container_linux_test_framework.mp4",
+   "slides": []
+  },
+  {
+   "date": "2022-02-06",
+   "start": "11:00",
+   "end": "11:30",
+   "room": "D.distributions",
+   "title": "Modding the Immutable – how to extend Flatcar, an immutable image-based OS",
+   "subtitle": "",
+   "speakers": [
+    "Thilo Fromm"
+   ],
+   "url": "https://archive.fosdem.org/2022/schedule/event/modding_the_immutable_how_to_extend_flatcar/",
+   "video": "https://video.fosdem.org/2022/D.distributions/modding_the_immutable_how_to_extend_flatcar.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2022/schedule/event/modding_the_immutable_how_to_extend_flatcar/attachments/slides/5091/export/events/attachments/modding_the_immutable_how_to_extend_flatcar/slides/5091/FOSDEM_distributions_modifying_flatcar.pdf"
+    },
+    {
+     "label": "Slides PPTX",
+     "url": "https://archive.fosdem.org/2022/schedule/event/modding_the_immutable_how_to_extend_flatcar/attachments/slides/5092/export/events/attachments/modding_the_immutable_how_to_extend_flatcar/slides/5092/FOSDEM_distributions_modifying_flatcar.pptx"
+    }
+   ]
+  },
+  {
+   "date": "2022-02-06",
+   "start": "11:30",
+   "end": "12:10",
+   "room": "D.distributions",
+   "title": "Securing and Hardening a container host",
+   "subtitle": "",
+   "speakers": [
+    "Sayan Chowdhury"
+   ],
+   "url": "https://archive.fosdem.org/2022/schedule/event/securing_and_hardening_a_container_host/",
+   "video": "https://video.fosdem.org/2022/D.distributions/securing_and_hardening_a_container_host.mp4",
+   "slides": [
+    {
+     "label": "Paper",
+     "url": "https://archive.fosdem.org/2022/schedule/event/securing_and_hardening_a_container_host/attachments/paper/5222/export/events/attachments/securing_and_hardening_a_container_host/paper/5222/Securing_and_hardening_container_hosts.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2022-02-06",
+   "start": "12:30",
+   "end": "13:30",
+   "room": "D.distributions",
+   "title": "How The Distro Needs Change to Help FOSS on Embedded Linux",
+   "subtitle": "",
+   "speakers": [
+    "Alexander Sack"
+   ],
+   "url": "https://archive.fosdem.org/2022/schedule/event/how_the_distro_needs_change_to_help_foss_on_embedded_linux/",
+   "video": "https://video.fosdem.org/2022/D.distributions/how_the_distro_needs_change_to_help_foss_on_embedded_linux.mp4",
+   "slides": []
+  },
+  {
+   "date": "2022-02-06",
+   "start": "13:30",
+   "end": "14:15",
+   "room": "D.distributions",
+   "title": "Eclipse Oniro: A production OS",
+   "subtitle": "Focus on your applications again",
+   "speakers": [
+    "Amit Kucheria"
+   ],
+   "url": "https://archive.fosdem.org/2022/schedule/event/eclipse_oniro_a_production_os/",
+   "video": "https://video.fosdem.org/2022/D.distributions/eclipse_oniro_a_production_os.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2022/schedule/event/eclipse_oniro_a_production_os/attachments/slides/5040/export/events/attachments/eclipse_oniro_a_production_os/slides/5040/Amit_Kucheria_Oniro_Slides.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2022-02-06",
+   "start": "14:15",
+   "end": "14:55",
+   "room": "D.distributions",
+   "title": "Build and release tools tailored to building, releasing and maintaining Linux distributions and forks",
+   "subtitle": "",
+   "speakers": [
+    "Mustafa Gezen"
+   ],
+   "url": "https://archive.fosdem.org/2022/schedule/event/tailored_build_and_release_tools_for_linux_distro_and_forks/",
+   "video": "https://video.fosdem.org/2022/D.distributions/tailored_build_and_release_tools_for_linux_distro_and_forks.mp4",
+   "slides": []
+  },
+  {
+   "date": "2022-02-06",
+   "start": "15:00",
+   "end": "15:40",
+   "room": "D.distributions",
+   "title": "CentOS Stream: stable and continuous",
+   "subtitle": "",
+   "speakers": [
+    "Aleksandra Fedorova"
+   ],
+   "url": "https://archive.fosdem.org/2022/schedule/event/centos_stream_stable_and_continuous/",
+   "video": "https://video.fosdem.org/2022/D.distributions/centos_stream_stable_and_continuous.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2022/schedule/event/centos_stream_stable_and_continuous/attachments/slides/5182/export/events/attachments/centos_stream_stable_and_continuous/slides/5182/centos_stream_slides.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2022-02-06",
+   "start": "15:45",
+   "end": "16:10",
+   "room": "D.distributions",
+   "title": "DOs and DON'Ts when building a Yocto based distribution",
+   "subtitle": "What we have learned in a year of building Oniro",
+   "speakers": [
+    "Bernhard Rosenkränzer",
+    "Andrei Gherzan"
+   ],
+   "url": "https://archive.fosdem.org/2022/schedule/event/dos_and_donts_when_building_yocto_based_distro/",
+   "video": "https://video.fosdem.org/2022/D.distributions/dos_and_donts_when_building_yocto_based_distro.mp4",
+   "slides": []
+  },
+  {
+   "date": "2022-02-06",
+   "start": "16:15",
+   "end": "17:00",
+   "room": "D.distributions",
+   "title": "Chimera Linux",
+   "subtitle": "A BSD/LLVM distro from scratch",
+   "speakers": [
+    "Daniel Kolesa"
+   ],
+   "url": "https://archive.fosdem.org/2022/schedule/event/chimera_linux/",
+   "video": "https://video.fosdem.org/2022/D.distributions/chimera_linux.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2022/schedule/event/chimera_linux/attachments/slides/4838/export/events/attachments/chimera_linux/slides/4838/chimera_linux_fosdem2022.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2022-02-06",
+   "start": "17:00",
+   "end": "17:45",
+   "room": "D.distributions",
+   "title": "Collaboration instead of Competition",
+   "subtitle": "The Linux Distributions Working Group at the Open Mainframe Project",
+   "speakers": [
+    "Sarah Julia Kriesch"
+   ],
+   "url": "https://archive.fosdem.org/2022/schedule/event/collaboration_instead_of_competition/",
+   "video": "https://video.fosdem.org/2022/D.distributions/collaboration_instead_of_competition.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2022/schedule/event/collaboration_instead_of_competition/attachments/slides/5243/export/events/attachments/collaboration_instead_of_competition/slides/5243/CollaborationInsteadOfCompetition_SarahJuliaKriesch.pdf"
+    }
+   ]
+  }
+ ],
+ "talk_count": 11,
+ "video_count": 10,
+ "slides_count": 7
+}

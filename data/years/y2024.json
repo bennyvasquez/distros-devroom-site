@@ -1,0 +1,327 @@
+{
+ "year": 2024,
+ "name": "Distributions devroom",
+ "format": "in person",
+ "dates": [
+  "2024-02-04"
+ ],
+ "rooms": [
+  "UA2.118 (Henriot)"
+ ],
+ "track_url": "https://archive.fosdem.org/2024/schedule/track/distributions/",
+ "cfp_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/BDFNPPKWCZM2KFK5ZTHNIUVH5EO2SFKD/",
+ "description": [
+  "Linux distributions are critical digital infrastructure in the 2020s. In addition to their relevance today, they are some of the oldest and most historic Free and Open Source Software communities still in existence. As the context of Linux distributions changes and evolves since their origin in 1991, they remain an important fixture in digital infrastructure.",
+  "Linux distributions do important work in ensuring various versions of upstream software work well together and can co-exist. They are also often responsible for “de-vendoring” upstream software so that security fixes can be applied more quickly. Additionally, Linux distributions have become the centerpiece of other important infrastructure projects like containers and container orchestration software.",
+  "This DevRoom provides a unique home for the convergence of several different Linux distribution communities to share ideas and start conversations that matter to all of us. Although there are several different distributions that have different approaches to software packaging, choice of desktop environments, and various use cases, this DevRoom is a historic open forum that is unique to FOSDEM in making a space for all of our communities to share and learn from each other."
+ ],
+ "organizers": [
+  {
+   "name": "Justin Wheeler",
+   "source": "Devroom proposal organizer list",
+   "source_url": "https://hackmd.io/@fedora-mindshare/Bk7QOwEbp"
+  },
+  {
+   "name": "Shaun McCance",
+   "source": "Devroom proposal organizer list",
+   "source_url": "https://hackmd.io/@fedora-mindshare/Bk7QOwEbp"
+  },
+  {
+   "name": "Philipp Kewisch",
+   "source": "Devroom proposal organizer list",
+   "source_url": "https://hackmd.io/@fedora-mindshare/Bk7QOwEbp"
+  },
+  {
+   "name": "Richard Brown",
+   "source": "Devroom proposal organizer list",
+   "source_url": "https://hackmd.io/@fedora-mindshare/Bk7QOwEbp"
+  },
+  {
+   "name": "benny Vasquez",
+   "source": "Devroom proposal organizer list",
+   "source_url": "https://hackmd.io/@fedora-mindshare/Bk7QOwEbp"
+  }
+ ],
+ "organizer_note": "",
+ "photos": [],
+ "talks": [
+  {
+   "date": "2024-02-04",
+   "start": "09:00",
+   "end": "09:55",
+   "room": "UA2.118 (Henriot)",
+   "title": "UKIs, TPMs, immutable initrds and full disk encryption – What Distributions Should Keep in Mind when Hopping onto the System Integrity Train",
+   "subtitle": "",
+   "speakers": [
+    "Lennart Poettering"
+   ],
+   "url": "https://archive.fosdem.org/2024/schedule/event/fosdem-2024-1985-ukis-tpms-immutable-initrds-and-full-disk-encryption-what-distributions-should-keep-in-mind-when-hopping-onto-the-system-integrity-train/",
+   "video": "https://video.fosdem.org/2024/ua2118/fosdem-2024-1985-ukis-tpms-immutable-initrds-and-full-disk-encryption-what-distributions-should-keep-in-mind-when-hopping-onto-the-system-integrity-train.mp4",
+   "slides": []
+  },
+  {
+   "date": "2024-02-04",
+   "start": "10:00",
+   "end": "10:25",
+   "room": "UA2.118 (Henriot)",
+   "title": "Adapting Your Project: Making Changes Without Breaking Linux Distributions",
+   "subtitle": "",
+   "speakers": [
+    "Fernando Fernandez Mancera"
+   ],
+   "url": "https://archive.fosdem.org/2024/schedule/event/fosdem-2024-2921-adapting-your-project-making-changes-without-breaking-linux-distributions/",
+   "video": "https://video.fosdem.org/2024/ua2118/fosdem-2024-2921-adapting-your-project-making-changes-without-breaking-linux-distributions.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-2921-adapting-your-project-making-changes-without-breaking-linux-distributions/slides/22569/Adapting_Your_Project_Making_changes_Without_Br_YRYDRVo.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-04",
+   "start": "10:30",
+   "end": "11:25",
+   "room": "UA2.118 (Henriot)",
+   "title": "Enhancing Linux Accessibility: A Unified Approach",
+   "subtitle": "",
+   "speakers": [
+    "Vojtech Polasek",
+    "Lukáš Tyrychtr"
+   ],
+   "url": "https://archive.fosdem.org/2024/schedule/event/fosdem-2024-2949-enhancing-linux-accessibility-a-unified-approach/",
+   "video": "https://video.fosdem.org/2024/ua2118/fosdem-2024-2949-enhancing-linux-accessibility-a-unified-approach.mp4",
+   "slides": [
+    {
+     "label": "Slides ODP",
+     "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-2949-enhancing-linux-accessibility-a-unified-approach/slides/22597/Final_-_Enhancing_Linux_Accessibility_A_Unified_YNl3d5g.odp"
+    },
+    {
+     "label": "Demo video",
+     "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-2949-enhancing-linux-accessibility-a-unified-approach/slides/22597/Fedora_gnome_demo_NQewC2i.mkv"
+    },
+    {
+     "label": "Demo video",
+     "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-2949-enhancing-linux-accessibility-a-unified-approach/slides/22597/Fedora_cinnamon_demo_KNhFPOa.mkv"
+    },
+    {
+     "label": "Demo video",
+     "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-2949-enhancing-linux-accessibility-a-unified-approach/slides/22597/Fedora_Mate_demo_Nm7IONw.mkv"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-04",
+   "start": "11:30",
+   "end": "11:55",
+   "room": "UA2.118 (Henriot)",
+   "title": "The State of Enterprise Linux 2024",
+   "subtitle": "",
+   "speakers": [
+    "Scott McCarty"
+   ],
+   "url": "https://archive.fosdem.org/2024/schedule/event/fosdem-2024-2995-the-state-of-enterprise-linux-2024/",
+   "video": "https://video.fosdem.org/2024/ua2118/fosdem-2024-2995-the-state-of-enterprise-linux-2024.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-2995-the-state-of-enterprise-linux-2024/slides/22663/State_of_Enterprise_Linux_2024_89wyMvW.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-04",
+   "start": "12:00",
+   "end": "12:25",
+   "room": "UA2.118 (Henriot)",
+   "title": "AlmaLinux: How to make a RHEL compatible distribution",
+   "subtitle": "",
+   "speakers": [
+    "Andrew Lukoshko"
+   ],
+   "url": "https://archive.fosdem.org/2024/schedule/event/fosdem-2024-3161-almalinux-how-to-make-a-rhel-compatible-distribution/",
+   "video": "https://video.fosdem.org/2024/ua2118/fosdem-2024-3161-almalinux-how-to-make-a-rhel-compatible-distribution.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-3161-almalinux-how-to-make-a-rhel-compatible-distribution/slides/22683/FOSDEM_AlmaLinux_How_to_make_a_RHEL_compatible_bEPlitb.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-04",
+   "start": "12:30",
+   "end": "12:55",
+   "room": "UA2.118 (Henriot)",
+   "title": "mkosi-initrd: Building initrds out of distribution packages",
+   "subtitle": "",
+   "speakers": [
+    "Zbigniew Jędrzejewski-Szmek",
+    "Daan De Meyer"
+   ],
+   "url": "https://archive.fosdem.org/2024/schedule/event/fosdem-2024-2888-mkosi-initrd-building-initrds-out-of-distribution-packages/",
+   "video": "https://video.fosdem.org/2024/ua2118/fosdem-2024-2888-mkosi-initrd-building-initrds-out-of-distribution-packages.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-2888-mkosi-initrd-building-initrds-out-of-distribution-packages/slides/22715/mkosi-initrd_Building_initrds_out_of_distribut_JSyk8zk.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-04",
+   "start": "13:00",
+   "end": "13:25",
+   "room": "UA2.118 (Henriot)",
+   "title": "The Monolith versus the Swarm - A Comparison of openSUSE’s and Fedora’s Build Infrastructures",
+   "subtitle": "",
+   "speakers": [
+    "Dan Čermák"
+   ],
+   "url": "https://archive.fosdem.org/2024/schedule/event/fosdem-2024-2945-the-monolith-versus-the-swarm-a-comparison-of-opensuse-s-and-fedora-s-build-infrastructures/",
+   "video": "https://video.fosdem.org/2024/ua2118/fosdem-2024-2945-the-monolith-versus-the-swarm-a-comparison-of-opensuse-s-and-fedora-s-build-infrastructures.mp4",
+   "slides": []
+  },
+  {
+   "date": "2024-02-04",
+   "start": "13:30",
+   "end": "13:55",
+   "room": "UA2.118 (Henriot)",
+   "title": "Desktop Linux, as easy as a smartphone! Just in a Snap!",
+   "subtitle": "",
+   "speakers": [
+    "Till Kamppeter"
+   ],
+   "url": "https://archive.fosdem.org/2024/schedule/event/fosdem-2024-1860-desktop-linux-as-easy-as-a-smartphone-just-in-a-snap-/",
+   "video": "https://video.fosdem.org/2024/ua2118/fosdem-2024-1860-desktop-linux-as-easy-as-a-smartphone-just-in-a-snap-.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-1860-desktop-linux-as-easy-as-a-smartphone-just-in-a-snap-/slides/22758/talk-snap-2024_XNtSTSC.pdf"
+    },
+    {
+     "label": "Slides ODP",
+     "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-1860-desktop-linux-as-easy-as-a-smartphone-just-in-a-snap-/slides/22758/talk-snap-2024_21lkNpA.odp"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-04",
+   "start": "14:00",
+   "end": "14:25",
+   "room": "UA2.118 (Henriot)",
+   "title": "Upstream and downstream, best friends forever?",
+   "subtitle": "",
+   "speakers": [
+    "František Lachman"
+   ],
+   "url": "https://archive.fosdem.org/2024/schedule/event/fosdem-2024-2881-upstream-and-downstream-best-friends-forever-/",
+   "video": "https://video.fosdem.org/2024/ua2118/fosdem-2024-2881-upstream-and-downstream-best-friends-forever-.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-2881-upstream-and-downstream-best-friends-forever-/slides/22796/Upstream_and_downstream_best_friends_forever_re_OfEr3Xy.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-04",
+   "start": "14:30",
+   "end": "14:55",
+   "room": "UA2.118 (Henriot)",
+   "title": "Supporting architecture psABIs with GNU Guix",
+   "subtitle": "",
+   "speakers": [
+    "Efraim Flashner"
+   ],
+   "url": "https://archive.fosdem.org/2024/schedule/event/fosdem-2024-2927-supporting-architecture-psabis-with-gnu-guix/",
+   "video": "https://video.fosdem.org/2024/ua2118/fosdem-2024-2927-supporting-architecture-psabis-with-gnu-guix.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-2927-supporting-architecture-psabis-with-gnu-guix/slides/22819/Supporting_architecture_psABIs_with_GNU_Guix_JltF4oh.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-04",
+   "start": "15:00",
+   "end": "15:25",
+   "room": "UA2.118 (Henriot)",
+   "title": "Releasing a Linux based OS: an overview of Flatcar release cycle",
+   "subtitle": "",
+   "speakers": [
+    "Mathieu Tortuyaux",
+    "Sayan Chowdhury"
+   ],
+   "url": "https://archive.fosdem.org/2024/schedule/event/fosdem-2024-2951-releasing-a-linux-based-os-an-overview-of-flatcar-release-cycle/",
+   "video": "https://video.fosdem.org/2024/ua2118/fosdem-2024-2951-releasing-a-linux-based-os-an-overview-of-flatcar-release-cycle.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-2951-releasing-a-linux-based-os-an-overview-of-flatcar-release-cycle/slides/22842/flatcar-release-cycle-fosdem-2024_aP6cciY.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-04",
+   "start": "15:30",
+   "end": "15:55",
+   "room": "UA2.118 (Henriot)",
+   "title": "An introduction to Image Builder: building up-to-date, customised operating system images the easy way",
+   "subtitle": "",
+   "speakers": [
+    "Sanne Raymaekers"
+   ],
+   "url": "https://archive.fosdem.org/2024/schedule/event/fosdem-2024-2678-an-introduction-to-image-builder-building-up-to-date-customised-operating-system-images-the-easy-way/",
+   "video": "https://video.fosdem.org/2024/ua2118/fosdem-2024-2678-an-introduction-to-image-builder-building-up-to-date-customised-operating-system-images-the-easy-way.mp4",
+   "slides": [
+    {
+     "label": "Slides",
+     "url": "https://github.com/croissanne/fosdem-image-builder"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-04",
+   "start": "16:00",
+   "end": "16:25",
+   "room": "UA2.118 (Henriot)",
+   "title": "2023 in Chimera Linux",
+   "subtitle": "",
+   "speakers": [
+    "q66"
+   ],
+   "url": "https://archive.fosdem.org/2024/schedule/event/fosdem-2024-2524-2023-in-chimera-linux/",
+   "video": "https://video.fosdem.org/2024/ua2118/fosdem-2024-2524-2023-in-chimera-linux.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-2524-2023-in-chimera-linux/slides/22901/chimera_fosdem_2024_distros_9qKp35U.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-04",
+   "start": "16:30",
+   "end": "16:55",
+   "room": "UA2.118 (Henriot)",
+   "title": "Homebrew's Evolution",
+   "subtitle": "",
+   "speakers": [
+    "Mike McQuaid"
+   ],
+   "url": "https://archive.fosdem.org/2024/schedule/event/fosdem-2024-2028-homebrew-s-evolution/",
+   "video": "https://video.fosdem.org/2024/ua2118/fosdem-2024-2028-homebrew-s-evolution.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-2028-homebrew-s-evolution/slides/22922/Homebrews_Evolution_FLa3lWJ.pdf"
+    }
+   ]
+  }
+ ],
+ "talk_count": 14,
+ "video_count": 14,
+ "slides_count": 12
+}

@@ -1,0 +1,8 @@
+{{ $current := .current }}
+<nav class="year-nav" aria-label="Years">
+  <a href="{{ "history/" | relURL }}"{{ if eq $current "overview" }} aria-current="page"{{ end }}>Overview</a>
+  {{ range sort site.Data.years "year" "desc" }}
+  <a href="{{ printf "history/%v/" .year | relURL }}"{{ if eq $current (string .year) }} aria-current="page"{{ end }}>{{ .year }}{{ if .upcoming }} <span class="tag">next</span>{{ end }}</a>
+  {{ end }}
+  <a href="{{ "history/before-2010/" | relURL }}"{{ if eq $current "before-2010" }} aria-current="page"{{ end }}>Before 2010</a>
+</nav>

@@ -1,0 +1,26 @@
+{{ define "main" }}
+<div class="wrap history">
+  {{ partial "year-nav.html" (dict "current" "overview") }}
+  <article class="content">
+    <h1>History</h1>
+    <p>The Distributions devroom has met at every FOSDEM since 2010. Its name has changed a few times (the Distributions Developer Room, the CrossDistro devroom, the Cross distro devroom), but it has always been one shared room for many distributions. Pick a year to see that year's schedule, the people who coordinated it, and recordings and slides where they exist.</p>
+    <div class="table-scroll">
+    <table class="overview">
+      <thead><tr><th scope="col">Year</th><th scope="col">Date</th><th scope="col">Room</th><th scope="col">Sessions</th><th scope="col">Recorded</th></tr></thead>
+      <tbody>
+      {{ range sort site.Data.years "year" "desc" }}
+        <tr>
+          <th scope="row"><a href="{{ printf "history/%v/" .year | relURL }}">{{ .year }}</a></th>
+          <td>{{ range $i, $d := .dates }}{{ if $i }}, {{ end }}{{ time.Format "2 Jan" $d }}{{ end }}</td>
+          <td>{{ if eq .format "online" }}Online{{ else }}{{ delimit .rooms ", " }}{{ end }}</td>
+          <td>{{ if .upcoming }}Coming soon{{ else }}{{ .talk_count }}{{ end }}</td>
+          <td>{{ if not .upcoming }}{{ .video_count }}{{ end }}</td>
+        </tr>
+      {{ end }}
+      </tbody>
+    </table>
+    </div>
+    <p class="note">Rooms and session counts come from the FOSDEM archive. "Recorded" counts sessions with a video link in the archive.</p>
+  </article>
+</div>
+{{ end }}

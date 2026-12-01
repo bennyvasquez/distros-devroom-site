@@ -1,0 +1,19 @@
+# Site configuration for the Distributions devroom history site.
+# baseURL is overridden at build time by the GitHub Pages workflow.
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Distributions devroom at FOSDEM"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  description = "The history and current plans of the Distributions devroom at FOSDEM, the cross-distribution developer room that has met in Brussels since 2010."
+  mailingList = "https://lists.fosdem.org/postorius/lists/distributions-devroom.lists.fosdem.org/"
+  mailingListArchive = "https://lists.fosdem.org/hyperkitty/list/distributions-devroom@lists.fosdem.org/"
+  mailingListAddress = "distributions-devroom@lists.fosdem.org"
+  matrixSpace = "https://matrix.to/#/#fosdem-space:fosdem.org"
+  matrixSpaceName = "#fosdem-space:fosdem.org"
+  sourceRepo = ""
+
+[markup.goldmark.renderer]
+  unsafe = false

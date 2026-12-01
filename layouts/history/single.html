@@ -1,0 +1,97 @@
+{{ define "main" }}
+{{ if .Params.before2010 }}
+<div class="wrap history">
+  {{ partial "year-nav.html" (dict "current" "before-2010") }}
+  <article class="content">
+    {{ $b := site.Data.before2010 }}
+    <h1>Before 2010</h1>
+    <p>{{ $b.intro }}</p>
+    <ul class="plain spaced">
+      {{ range $b.years }}
+      <li><strong>{{ .year }}:</strong> {{ delimit .rooms ", " }} developer rooms.{{ with .note }} {{ . }}{{ end }} <a href="{{ .url }}">See the {{ .year }} tracks</a>.</li>
+      {{ end }}
+    </ul>
+  </article>
+</div>
+{{ else }}
+{{ $y := index site.Data.years (printf "y%v" .Params.year) }}
+<div class="wrap history">
+  {{ partial "year-nav.html" (dict "current" (string $y.year)) }}
+  <article class="content">
+    <p class="kicker">FOSDEM {{ $y.year }}</p>
+    <h1>{{ $y.name }}</h1>
+    <dl class="facts">
+      <div><dt>Date</dt><dd>{{ range $i, $d := $y.dates }}{{ if $i }} and {{ end }}{{ time.Format "Monday 2 January 2006" $d }}{{ end }}</dd></div>
+      <div><dt>Where</dt><dd>{{ if eq $y.format "online" }}Online, on FOSDEM's Matrix-based platform{{ else if $y.rooms }}ULB Campus Solbosch, {{ delimit $y.rooms " and " }}{{ else }}ULB Campus Solbosch, Brussels{{ end }}</dd></div>
+      {{ if not $y.upcoming }}<div><dt>Sessions</dt><dd>{{ $y.talk_count }} ({{ $y.video_count }} recorded)</dd></div>{{ end }}
+      <div><dt>Sources</dt><dd>{{ with $y.track_url }}<a href="{{ . }}">FOSDEM devroom page</a>{{ end }}{{ with $y.cfp_url }}<a href="{{ . }}">Call for proposals</a>{{ end }}</dd></div>
+    </dl>
+
+    {{ with $y.description }}
+    <section>
+      <h2>About this year's devroom</h2>
+      <div class="quoted">{{ range . }}<p>{{ . }}</p>{{ end }}</div>
+      <p class="note">From the devroom's description on the FOSDEM {{ $y.year }} schedule.</p>
+    </section>
+    {{ end }}
+
+    {{ with $y.participants }}
+    <section>
+      <h2>Participating projects</h2>
+      <p>The devroom page listed these projects as taking part: {{ delimit . ", " ", and " }}.</p>
+    </section>
+    {{ end }}
+
+    <section>
+      <h2>Coordinators</h2>
+      {{ with $y.organizers }}
+      <ul class="people">
+        {{ range . }}<li><span class="person">{{ .name }}</span><span class="source">{{ if .source_url }}<a href="{{ .source_url }}">{{ .source }}</a>{{ else }}{{ .source }}{{ end }}</span></li>{{ end }}
+      </ul>
+      {{ end }}
+      {{ with $y.organizer_note }}<p class="note">{{ . }} If you know more, <a href="mailto:{{ site.Params.mailingListAddress }}">please let us know</a>.</p>{{ end }}
+    </section>
+
+    {{ with $y.photos }}
+    <section>
+      <h2>Photos</h2>
+      <div class="photos">
+        {{ range . }}
+        <figure>
+          <img src="{{ .src | relURL }}" alt="{{ .alt }}" loading="lazy">
+          <figcaption>{{ .caption }}. Photo: {{ if .credit_url }}<a href="{{ .credit_url }}">{{ .credit }}</a>{{ else }}{{ .credit }}{{ end }}.</figcaption>
+        </figure>
+        {{ end }}
+      </div>
+    </section>
+    {{ end }}
+
+    <section>
+      <h2>Schedule</h2>
+      {{ if $y.upcoming }}
+      <p>{{ $y.schedule_note }}</p>
+      {{ else }}
+      {{ $prev := "" }}
+      {{ range $y.talks }}
+        {{ if ne .date $prev }}
+          {{ if ne $prev "" }}</tbody></table></div>{{ end }}
+          <h3 class="day">{{ time.Format "Monday 2 January" .date }}</h3>
+          <div class="table-scroll"><table class="schedule">
+          <thead><tr><th scope="col">Time</th><th scope="col">Session</th><th scope="col">Speakers</th><th scope="col">Watch and read</th></tr></thead>
+          <tbody>
+          {{ $prev = .date }}
+        {{ end }}
+        <tr>
+          <td class="time">{{ .start }}{{ with .end }} to {{ . }}{{ end }}{{ if gt (len $y.rooms) 1 }}<span class="room">{{ .room }}</span>{{ end }}</td>
+          <td class="session">{{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}{{ with .subtitle }}<span class="subtitle">{{ . }}</span>{{ end }}</td>
+          <td>{{ delimit .speakers ", " }}</td>
+          <td class="media">{{ with .video }}<a class="pill video" href="{{ . }}">Video</a>{{ end }}{{ range .slides }}<a class="pill slides" href="{{ .url }}">{{ .label }}</a>{{ end }}</td>
+        </tr>
+      {{ end }}
+      {{ if $y.talks }}</tbody></table></div>{{ end }}
+      {{ end }}
+    </section>
+  </article>
+</div>
+{{ end }}
+{{ end }}

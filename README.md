@@ -1,0 +1,75 @@
+# Distributions devroom at FOSDEM
+
+This is the source for a small community website about the Distributions devroom at FOSDEM. It has a landing page with the current year's important dates and a history section with the schedule, coordinators, recordings, and slides for every year since the devroom started in 2010.
+
+It's a static [Hugo](https://gohugo.io/) site with no database. All of the content lives in JSON data files, so updating it mostly means editing data, not templates.
+
+This site is run by the devroom organizers. It isn't an official FOSDEM website.
+
+## Run it locally
+
+Install Hugo (on a Mac, `brew install hugo`; on AlmaLinux and other Enterprise Linux systems, use the release binary from the [Hugo releases page](https://github.com/gohugoio/hugo/releases)), then run this from the repository root:
+
+```
+hugo server
+```
+
+Open http://localhost:1313/ to see the site. Hugo rebuilds the pages as you edit.
+
+## Deploy
+
+The workflow in `.github/workflows/hugo.yml` builds the site and publishes it to GitHub Pages on every push to `main`. In the repository settings, under Pages, set the source to "GitHub Actions". The workflow sets the base URL automatically, so the site works on a project page (`https://<org>.github.io/<repo>/`) or a custom domain.
+
+Once the repository has a public URL, set `sourceRepo` in `hugo.toml` so the footer links to it.
+
+## Where things live
+
+| What | File |
+| --- | --- |
+| Important dates, current call for proposals, and links on the home page | `data/current.json` |
+| One file per year: schedule, coordinators, description, photos | `data/years/yYYYY.json` |
+| The "Before 2010" page | `data/before2010.json` |
+| Mailing list, Matrix space, and other site-wide links | `hugo.toml` under `[params]` |
+| Photos | `static/images/YYYY/` |
+| Page templates | `layouts/` |
+| Styles (dark and light palettes) | `static/css/site.css` |
+
+Each year also needs a small page file at `content/history/YYYY.md` with the year in its front matter. Copy an existing one.
+
+## Updating for a new year
+
+1. Copy `content/history/2027.md` to the new year and change the year.
+2. Copy `data/years/y2027.json` to the new year. Set `"upcoming": true`, fill in the organizers, and leave `talks` empty until the schedule is published.
+3. Update `data/current.json` with the new dates and call for proposals link.
+4. Once FOSDEM publishes the devroom page, set `track_url`. After FOSDEM, fill in the talks from the FOSDEM schedule export (`https://fosdem.org/YYYY/schedule/xml`), remove `"upcoming"`, and add photos with credits.
+
+Each talk looks like this:
+
+```json
+{
+  "date": "2026-02-01",
+  "start": "09:00",
+  "end": "09:05",
+  "room": "UB2.147",
+  "title": "Distributions DevRoom: Opening Remarks",
+  "subtitle": "",
+  "speakers": ["Justin Wheeler", "Shaun McCance"],
+  "url": "https://archive.fosdem.org/2026/schedule/event/LTWUNJ-distro-devroom-opening-remarks/",
+  "video": "https://video.fosdem.org/...",
+  "slides": [{ "label": "Slides", "url": "https://..." }]
+}
+```
+
+## Where the history came from
+
+- **Schedules (2012 to 2026):** FOSDEM's published schedule XML for each year on archive.fosdem.org. Talk links point to each event's page on the archive, and video links point to video.fosdem.org.
+- **Schedules (2010 and 2011):** the devroom pages on archive.fosdem.org, which predate the XML export. The 2010 video links come from video.fosdem.org. No 2011 recordings for this devroom are listed there.
+- **Devroom descriptions:** the description shown on each year's FOSDEM devroom page, which the [FOSDEM website repository](https://github.com/FOSDEM/website) also keeps from 2018 on.
+- **Coordinators:** calls for proposals on the FOSDEM mailing list, the devroom mailing list archive, the devroom's opening and closing remarks sessions, and the 2024 devroom proposal. Each name on the site links to its source.
+- **Names:** speakers are listed under their current names where they've publicly changed them (for example, Justin Wheeler, formerly Justin W. Flory).
+
+The coordinator lists for 2010 and 2021, and possibly 2025, are incomplete. Corrections are welcome on the mailing list or as pull requests.
+
+## Photos
+
+See `PHOTO-PERMISSIONS.md` for every photo on the site, who took it, and whether permission has been confirmed.

@@ -1,0 +1,514 @@
+{
+ "year": 2011,
+ "name": "CrossDistro devroom",
+ "format": "in person",
+ "dates": [
+  "2011-02-05",
+  "2011-02-06"
+ ],
+ "rooms": [
+  "H.1302",
+  "H.1308"
+ ],
+ "track_url": "https://archive.fosdem.org/2011/schedule/track/crossdistro_devroom.html",
+ "cfp_url": "",
+ "description": [],
+ "organizers": [
+  {
+   "name": "Wouter Verhelst",
+   "source": "Call for talks, FOSDEM mailing list, late 2010",
+   "source_url": ""
+  }
+ ],
+ "organizer_note": "",
+ "photos": [],
+ "talks": [
+  {
+   "date": "2011-02-05",
+   "start": "13:30",
+   "end": "14:00",
+   "room": "H.1302",
+   "title": "COMAR",
+   "subtitle": "",
+   "speakers": [
+    "Gökmen Göksel"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_comar.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-05",
+   "start": "13:30",
+   "end": "14:00",
+   "room": "H.1308",
+   "title": "How to be a good downstream",
+   "subtitle": "",
+   "speakers": [
+    "Thomas Weber"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_downstream.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-05",
+   "start": "14:00",
+   "end": "15:00",
+   "room": "H.1302",
+   "title": "Using NixOS for declarative deployment and testing",
+   "subtitle": "",
+   "speakers": [
+    "Sander van der Burg"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_nixos.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-05",
+   "start": "14:00",
+   "end": "15:00",
+   "room": "H.1308",
+   "title": "Swimming Upstream",
+   "subtitle": "",
+   "speakers": [
+    "Jared K. Smith"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_upstream.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-05",
+   "start": "15:00",
+   "end": "16:00",
+   "room": "H.1302",
+   "title": "Amazing openSUSE",
+   "subtitle": "",
+   "speakers": [
+    "Jos Poortvliet"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_opensuse.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-05",
+   "start": "15:00",
+   "end": "16:00",
+   "room": "H.1308",
+   "title": "Downstream packaging collaboration",
+   "subtitle": "",
+   "speakers": [
+    "Hans de Goede",
+    "Michal Hrušecký"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_downstream_packaging.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-05",
+   "start": "16:00",
+   "end": "17:00",
+   "room": "H.1302",
+   "title": "Gentoo's RelEng and catalyst use",
+   "subtitle": "",
+   "speakers": [
+    "Jorge Manuel B. S. Vicetto"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_gentoo_releng.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-05",
+   "start": "16:00",
+   "end": "16:30",
+   "room": "H.1308",
+   "title": "HP and Community Linux distributions",
+   "subtitle": "",
+   "speakers": [
+    "Bdale Garbee"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_hp.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-05",
+   "start": "16:30",
+   "end": "17:00",
+   "room": "H.1308",
+   "title": "Model Checking the Linux Kernel ?",
+   "subtitle": "",
+   "speakers": [
+    "Alexandre Lissy"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_kernel.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-05",
+   "start": "17:00",
+   "end": "18:00",
+   "room": "H.1302",
+   "title": "Gentoo's Reform and Future",
+   "subtitle": "",
+   "speakers": [
+    "Petteri Räty",
+    "Jorge Manuel B. S. Vicetto"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_gentoo_reform.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-05",
+   "start": "17:00",
+   "end": "18:00",
+   "room": "H.1308",
+   "title": "Towards the Comparative Analysis of Evolving Libre Software",
+   "subtitle": "",
+   "speakers": [
+    "Leandro Doctors"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_analysis.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-05",
+   "start": "18:00",
+   "end": "19:00",
+   "room": "H.1302",
+   "title": "Gentoo Q&A session",
+   "subtitle": "",
+   "speakers": [
+    "Petteri Räty"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_gentoo_qa.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-05",
+   "start": "18:00",
+   "end": "19:00",
+   "room": "H.1308",
+   "title": "Mancoosi tools for the analysis and quality assurance of FOSS distributions",
+   "subtitle": "",
+   "speakers": [
+    "Ralf Treinen",
+    "Jaap Boender"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_mancoosi.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-06",
+   "start": "09:00",
+   "end": "10:30",
+   "room": "H.1302",
+   "title": "Ada in Debian and other distributions",
+   "subtitle": "",
+   "speakers": [
+    "Ludovic Brenta",
+    "Miguel Telleria de Esteban"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_ada.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-06",
+   "start": "09:00",
+   "end": "09:30",
+   "room": "H.1308",
+   "title": "Deploying sssd",
+   "subtitle": "",
+   "speakers": [
+    "Marcus Moeller"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_sssd.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-06",
+   "start": "09:30",
+   "end": "10:00",
+   "room": "H.1308",
+   "title": "Improving Rollback in Linux via DSL approach & distributing",
+   "subtitle": "",
+   "speakers": [
+    "John Thomson"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_rollback.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-06",
+   "start": "10:00",
+   "end": "10:30",
+   "room": "H.1308",
+   "title": "Pardus and Pisi",
+   "subtitle": "",
+   "speakers": [
+    "Gökçen Eraslan"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_pardus.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-06",
+   "start": "10:30",
+   "end": "11:00",
+   "room": "H.1302",
+   "title": "The difficulty of forking",
+   "subtitle": "",
+   "speakers": [
+    "Anne Nicolas",
+    "Michael Scherer"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_mageia.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-06",
+   "start": "10:30",
+   "end": "11:00",
+   "room": "H.1308",
+   "title": "Zentyal",
+   "subtitle": "",
+   "speakers": [
+    "Jorge Salamero Sanz"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_zentyal.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-06",
+   "start": "11:00",
+   "end": "12:00",
+   "room": "H.1302",
+   "title": "Can we build a simple, cross-distribution installation framework?",
+   "subtitle": "",
+   "speakers": [
+    "Dieter Plaetinck"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_crossinstall.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-06",
+   "start": "11:00",
+   "end": "12:00",
+   "room": "H.1308",
+   "title": "Debian GNU/kFreeBSD",
+   "subtitle": "",
+   "speakers": [
+    "Axel Beckert"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_freebsd.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-06",
+   "start": "12:30",
+   "end": "13:30",
+   "room": "H.1302",
+   "title": "Sharing package description (and translations) between distros.",
+   "subtitle": "",
+   "speakers": [
+    "Dominique Dumont"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_descriptions.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-06",
+   "start": "12:30",
+   "end": "13:30",
+   "room": "H.1308",
+   "title": "Debian on ARM",
+   "subtitle": "",
+   "speakers": [
+    "Hector Oron"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_armhf.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-06",
+   "start": "13:30",
+   "end": "14:00",
+   "room": "H.1302",
+   "title": "Example of cross-distro collaboration: Application Installer",
+   "subtitle": "",
+   "speakers": [
+    "Vincent Untz"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_example.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-06",
+   "start": "13:30",
+   "end": "14:00",
+   "room": "H.1308",
+   "title": "Distributed Compilation of RPMs",
+   "subtitle": "",
+   "speakers": [
+    "Geerd-Dietger Hoffmann",
+    "Brian Schueler"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_compilation.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-06",
+   "start": "14:00",
+   "end": "14:30",
+   "room": "H.1302",
+   "title": "Distribution collaboration manifesto",
+   "subtitle": "",
+   "speakers": [
+    "Stefano Zacchiroli",
+    "Jared K. Smith"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_collaboration.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-06",
+   "start": "14:00",
+   "end": "15:00",
+   "room": "H.1308",
+   "title": "Configuration data upgrade during package upgrade",
+   "subtitle": "",
+   "speakers": [
+    "Dominique Dumont"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_data_upgrade.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-06",
+   "start": "14:30",
+   "end": "15:00",
+   "room": "H.1302",
+   "title": "Who the bloody hell cares about Debian?",
+   "subtitle": "",
+   "speakers": [
+    "Stefano Zacchiroli"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_debian.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-06",
+   "start": "15:00",
+   "end": "15:30",
+   "room": "H.1302",
+   "title": "ZYpp your distro",
+   "subtitle": "",
+   "speakers": [
+    "Dominik Heidler",
+    "Duncan Mac-Vicar P."
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_zypp.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-06",
+   "start": "15:00",
+   "end": "16:00",
+   "room": "H.1308",
+   "title": "How to make QA-engineers start drooling",
+   "subtitle": "",
+   "speakers": [
+    "Bernhard M. Wiedemann"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_qa.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-06",
+   "start": "15:30",
+   "end": "16:00",
+   "room": "H.1302",
+   "title": "Gumby",
+   "subtitle": "",
+   "speakers": [
+    "André Guerreiro"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_gumby.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-06",
+   "start": "16:00",
+   "end": "16:30",
+   "room": "H.1302",
+   "title": "APT-PBO",
+   "subtitle": "",
+   "speakers": [
+    "Paulo Trezentos"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_pbo.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-06",
+   "start": "16:00",
+   "end": "16:30",
+   "room": "H.1308",
+   "title": "One source to rule all binaries",
+   "subtitle": "",
+   "speakers": [
+    "Sascha Peilicke"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_source.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2011-02-06",
+   "start": "16:30",
+   "end": "17:00",
+   "room": "H.1308",
+   "title": "Introducing the Flexible Worker Pool",
+   "subtitle": "",
+   "speakers": [
+    "Sami Anttila"
+   ],
+   "url": "https://archive.fosdem.org/2011/schedule/event/distro_fwp.html",
+   "video": "",
+   "slides": []
+  }
+ ],
+ "talk_count": 34,
+ "video_count": 0,
+ "slides_count": 0
+}

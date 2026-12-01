@@ -1,0 +1,474 @@
+{
+ "year": 2012,
+ "name": "CrossDistribution devroom",
+ "format": "in person",
+ "dates": [
+  "2012-02-04",
+  "2012-02-05"
+ ],
+ "rooms": [
+  "H.1301",
+  "H.1302"
+ ],
+ "track_url": "https://archive.fosdem.org/2012/schedule/track/crossdistribution_devroom.html",
+ "cfp_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/VYSARD4A3F7K3T66DKGSIPHKPSUUAZBB/",
+ "description": [],
+ "organizers": [
+  {
+   "name": "Wouter Verhelst",
+   "source": "Call for participation",
+   "source_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/VYSARD4A3F7K3T66DKGSIPHKPSUUAZBB/"
+  }
+ ],
+ "organizer_note": "",
+ "photos": [],
+ "talks": [
+  {
+   "date": "2012-02-04",
+   "start": "11:00",
+   "end": "12:00",
+   "room": "H.1301",
+   "title": "Coping with wide-impact changes in a distribution",
+   "subtitle": "",
+   "speakers": [
+    "Frédéric Crozat",
+    "Vincent Untz",
+    "Will Stephenson"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/distro_wide_impact_changes.html",
+   "video": "https://video.fosdem.org/2012/crossdistro/Coping_with_wide_impact_changes_in_a_distribution.webm",
+   "slides": []
+  },
+  {
+   "date": "2012-02-04",
+   "start": "11:00",
+   "end": "11:30",
+   "room": "H.1302",
+   "title": "Embracing Non-Technical Users: Celebrations and Challenges",
+   "subtitle": "",
+   "speakers": [
+    "Allison Randal"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/embracing_nontech.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2012-02-04",
+   "start": "11:30",
+   "end": "12:00",
+   "room": "H.1302",
+   "title": "How to replace a legacy tool with 100k installations",
+   "subtitle": "... and 50 reverse package dependencies in Debian",
+   "speakers": [
+    "Serafeim Zanikolas"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/debian_dep9.html",
+   "video": "https://video.fosdem.org/2012/crossdistro/How_to_replace_a_legacy_tool_with_100k_installations.webm",
+   "slides": []
+  },
+  {
+   "date": "2012-02-04",
+   "start": "13:00",
+   "end": "14:00",
+   "room": "H.1302",
+   "title": "Multiarch - why it's important",
+   "subtitle": "",
+   "speakers": [
+    "Wookey"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/multiarch.html",
+   "video": "https://video.fosdem.org/2012/crossdistro/Multiarch___why_it_s_important.webm",
+   "slides": []
+  },
+  {
+   "date": "2012-02-04",
+   "start": "13:15",
+   "end": "14:00",
+   "room": "H.1301",
+   "title": "Univention Corporate Server",
+   "subtitle": "",
+   "speakers": [
+    "Moritz Muehlenhoff"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/univention_corporate_server.html",
+   "video": "https://video.fosdem.org/2012/crossdistro/Univention_Corporate_Server.webm",
+   "slides": []
+  },
+  {
+   "date": "2012-02-04",
+   "start": "14:00",
+   "end": "15:00",
+   "room": "H.1301",
+   "title": "Illumian, a new illumos based distribution",
+   "subtitle": "",
+   "speakers": [
+    "Linda Kateley"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/illumian.html",
+   "video": "https://video.fosdem.org/2012/crossdistro/Illumian.webm",
+   "slides": []
+  },
+  {
+   "date": "2012-02-04",
+   "start": "14:00",
+   "end": "15:00",
+   "room": "H.1302",
+   "title": "Multi-OS Continuous Packaging with Project-Builder.org",
+   "subtitle": "",
+   "speakers": [
+    "Bruno Cornec"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/projectbuilder.html",
+   "video": "https://video.fosdem.org/2012/crossdistro/Multi_OS_Continuous_Packaging_with_Project_Builder.org.webm",
+   "slides": []
+  },
+  {
+   "date": "2012-02-04",
+   "start": "15:00",
+   "end": "15:45",
+   "room": "H.1301",
+   "title": "Gnuk - OpenPGP USB Token implementation",
+   "subtitle": "",
+   "speakers": [
+    "Niibe Yutaka"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/gnuk.html",
+   "video": "https://video.fosdem.org/2012/crossdistro/Gnuk.webm",
+   "slides": []
+  },
+  {
+   "date": "2012-02-04",
+   "start": "15:00",
+   "end": "15:45",
+   "room": "H.1302",
+   "title": "Debian packaging for beginners",
+   "subtitle": "",
+   "speakers": [
+    "Lior Kaplan"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/debian_packaging.html",
+   "video": "https://video.fosdem.org/2012/crossdistro/Debian_packaging_for_beginners.webm",
+   "slides": []
+  },
+  {
+   "date": "2012-02-04",
+   "start": "15:45",
+   "end": "16:30",
+   "room": "H.1301",
+   "title": "OpenQA",
+   "subtitle": "",
+   "speakers": [
+    "Bernhard M. Wiedemann",
+    "Dominik Heidler"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/openqa.html",
+   "video": "https://video.fosdem.org/2012/crossdistro/OpenQA.webm",
+   "slides": []
+  },
+  {
+   "date": "2012-02-04",
+   "start": "15:45",
+   "end": "16:30",
+   "room": "H.1302",
+   "title": "Succeeding in the Google Summer of Code as a large project",
+   "subtitle": "",
+   "speakers": [
+    "Donnie Berkholz"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/succeeding_gsoc.html",
+   "video": "https://video.fosdem.org/2012/crossdistro/Succeeding_in_the_Google_Summer_of_Code_as_a_large_project.webm",
+   "slides": []
+  },
+  {
+   "date": "2012-02-04",
+   "start": "16:30",
+   "end": "17:30",
+   "room": "H.1301",
+   "title": "QA tools for FOSS distributions",
+   "subtitle": "",
+   "speakers": [
+    "Pietro Abate"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/distro_qa_tools.html",
+   "video": "https://video.fosdem.org/2012/crossdistro/QA_tools_for_FOSS_distributions.webm",
+   "slides": []
+  },
+  {
+   "date": "2012-02-04",
+   "start": "16:30",
+   "end": "17:00",
+   "room": "H.1302",
+   "title": "Gentoo ruby packaging",
+   "subtitle": "",
+   "speakers": [
+    "Hans de Graaff"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/gentoo_ruby.html",
+   "video": "https://video.fosdem.org/2012/crossdistro/Gentoo_ruby_packaging.webm",
+   "slides": []
+  },
+  {
+   "date": "2012-02-04",
+   "start": "17:00",
+   "end": "18:00",
+   "room": "H.1302",
+   "title": "Introduction to hardening, the Gentoo Hardened approach",
+   "subtitle": "",
+   "speakers": [
+    "Francisco Blas Izquierdo Riera"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/gentoo_hardened.html",
+   "video": "https://video.fosdem.org/2012/crossdistro/Introduction_to_hardening,_the_Gentoo_Hardened_approach.webm",
+   "slides": []
+  },
+  {
+   "date": "2012-02-04",
+   "start": "17:30",
+   "end": "18:15",
+   "room": "H.1301",
+   "title": "Btrfs and Snapper - Overview and Future",
+   "subtitle": "",
+   "speakers": [
+    "Arvin Schnell"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/btrfs_snapper.html",
+   "video": "https://video.fosdem.org/2012/crossdistro/Btrfs_and_Snapper.webm",
+   "slides": []
+  },
+  {
+   "date": "2012-02-04",
+   "start": "18:00",
+   "end": "19:00",
+   "room": "H.1302",
+   "title": "Gentoo EAPI 5",
+   "subtitle": "",
+   "speakers": [
+    "Petteri Räty"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/gentoo_eapi5.html",
+   "video": "https://video.fosdem.org/2012/crossdistro/Gentoo_EAPI_5.webm",
+   "slides": []
+  },
+  {
+   "date": "2012-02-04",
+   "start": "18:15",
+   "end": "19:00",
+   "room": "H.1301",
+   "title": "I wrote Distromatch, shall we use it?",
+   "subtitle": "",
+   "speakers": [
+    "Enrico Zini"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/distromatch.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2012-02-05",
+   "start": "10:00",
+   "end": "10:30",
+   "room": "H.1301",
+   "title": "openSUSE on ARM",
+   "subtitle": "",
+   "speakers": [
+    "Michal Hrušecký"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/opensuse_arm.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2012-02-05",
+   "start": "10:00",
+   "end": "11:00",
+   "room": "H.1302",
+   "title": "Debtags.debian.net reloaded!",
+   "subtitle": "",
+   "speakers": [
+    "Enrico Zini"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/debtags_reloaded.html",
+   "video": "https://video.fosdem.org/2012/crossdistro/debtags.debian.net_reloaded.webm",
+   "slides": []
+  },
+  {
+   "date": "2012-02-05",
+   "start": "10:30",
+   "end": "11:30",
+   "room": "H.1301",
+   "title": "OBS Cross Build",
+   "subtitle": "",
+   "speakers": [
+    "Adrian Schröter"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/obs_cross_build.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2012-02-05",
+   "start": "11:00",
+   "end": "11:45",
+   "room": "H.1302",
+   "title": "Being a good upstream - the syslog-ng PoV",
+   "subtitle": "",
+   "speakers": [
+    "Peter Czanik"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/good_upstream_syslogng.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2012-02-05",
+   "start": "11:30",
+   "end": "12:30",
+   "room": "H.1301",
+   "title": "Working with contributor communities (round table)",
+   "subtitle": "",
+   "speakers": [
+    "Christoph Wickert",
+    "Donnie Berkholz",
+    "Kostas Koudaras",
+    "Laura Czajkowski",
+    "Oliver Burger",
+    "Petteri Räty",
+    "Stefano Zacchiroli"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/contributor_communities.html",
+   "video": "https://video.fosdem.org/2012/crossdistro/Working_with_contributor_communities__round_table_.webm",
+   "slides": []
+  },
+  {
+   "date": "2012-02-05",
+   "start": "12:15",
+   "end": "13:00",
+   "room": "H.1302",
+   "title": "29,000 packages in 24 hours - Releasing Debian",
+   "subtitle": "",
+   "speakers": [
+    "Neil McGovern"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/releasing_debian.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2012-02-05",
+   "start": "13:00",
+   "end": "14:00",
+   "room": "H.1301",
+   "title": "Distributions' infrastructure system administration (round table/Q&A)",
+   "subtitle": "",
+   "speakers": [
+    "Martin Zobel-Helas",
+    "Michael Scherer"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/distro_sysadmin.html",
+   "video": "https://video.fosdem.org/2012/crossdistro/Distributions__infrastructure_system_administration__round_table_Q_A_.webm",
+   "slides": []
+  },
+  {
+   "date": "2012-02-05",
+   "start": "13:00",
+   "end": "14:00",
+   "room": "H.1302",
+   "title": "CentOS Distribution Engineering and how you can help",
+   "subtitle": "",
+   "speakers": [
+    "Karanbir Singh"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/centos_dist_engineering.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2012-02-05",
+   "start": "14:00",
+   "end": "15:00",
+   "room": "H.1301",
+   "title": "Adventure of setting common account database for a distribution infrastructure",
+   "subtitle": "",
+   "speakers": [
+    "Michael Scherer"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/account_database_for_distro.html",
+   "video": "https://video.fosdem.org/2012/crossdistro/Adventure_of_setting_common_account_database_for_a_distribution_infrastructure.webm",
+   "slides": []
+  },
+  {
+   "date": "2012-02-05",
+   "start": "14:00",
+   "end": "15:00",
+   "room": "H.1302",
+   "title": "Automated Distribution Development and Maintenance",
+   "subtitle": "",
+   "speakers": [
+    "Adrian Schröter"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/automated_distro_dev.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2012-02-05",
+   "start": "15:00",
+   "end": "16:00",
+   "room": "H.1301",
+   "title": "ARM BoF",
+   "subtitle": "",
+   "speakers": [
+    "Steve McIntyre"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/arm_bof.html",
+   "video": "https://video.fosdem.org/2012/crossdistro/ARM_BoF.webm",
+   "slides": []
+  },
+  {
+   "date": "2012-02-05",
+   "start": "15:00",
+   "end": "16:00",
+   "room": "H.1302",
+   "title": "Submission Review with Open Build Service",
+   "subtitle": "",
+   "speakers": [
+    "Jürgen Weigert"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/obs_sub_review.html",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2012-02-05",
+   "start": "16:00",
+   "end": "17:00",
+   "room": "H.1301",
+   "title": "Debian Secrets - what I wish I knew before joining Debian",
+   "subtitle": "",
+   "speakers": [
+    "Lucas Nussbaum"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/debian_secrets.html",
+   "video": "https://video.fosdem.org/2012/crossdistro/Debian_Secrets___what_I_wish_I_knew_before_joining_Debian.webm",
+   "slides": []
+  },
+  {
+   "date": "2012-02-05",
+   "start": "16:00",
+   "end": "17:00",
+   "room": "H.1302",
+   "title": "Continuous Integration / Continuous Delivery within a Linux Distribution",
+   "subtitle": "",
+   "speakers": [
+    "Karanbir Singh"
+   ],
+   "url": "https://archive.fosdem.org/2012/schedule/event/ci_distro.html",
+   "video": "",
+   "slides": []
+  }
+ ],
+ "talk_count": 31,
+ "video_count": 21,
+ "slides_count": 0
+}

@@ -1,0 +1,240 @@
+{
+ "year": 2014,
+ "name": "Distributions devroom",
+ "format": "in person",
+ "dates": [
+  "2014-02-01",
+  "2014-02-02"
+ ],
+ "rooms": [
+  "H.1302 (Depage)"
+ ],
+ "track_url": "https://archive.fosdem.org/2014/schedule/track/distributions/",
+ "cfp_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/NPZLX6QWYNLOXQBQNRSI5MPBATBXEIAQ/",
+ "description": [],
+ "organizers": [
+  {
+   "name": "Joe Brockmeier",
+   "source": "Call for participation",
+   "source_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/NPZLX6QWYNLOXQBQNRSI5MPBATBXEIAQ/"
+  }
+ ],
+ "organizer_note": "",
+ "photos": [],
+ "talks": [
+  {
+   "date": "2014-02-01",
+   "start": "11:00",
+   "end": "11:50",
+   "room": "H.1302 (Depage)",
+   "title": "Reproducible Builds for Debian",
+   "subtitle": "",
+   "speakers": [
+    "Jérémy Bobbio (Lunar)"
+   ],
+   "url": "https://archive.fosdem.org/2014/schedule/event/reproducibledebian/",
+   "video": "https://video.fosdem.org/2014/H1302_Depage/Saturday/Reproducible_Builds_for_Debian.webm",
+   "slides": []
+  },
+  {
+   "date": "2014-02-01",
+   "start": "12:00",
+   "end": "12:50",
+   "room": "H.1302 (Depage)",
+   "title": "Is distribution-level package management obsolete?",
+   "subtitle": "",
+   "speakers": [
+    "Donnie Berkholz"
+   ],
+   "url": "https://archive.fosdem.org/2014/schedule/event/obsolete/",
+   "video": "https://video.fosdem.org/2014/H1302_Depage/Saturday/Is_distributionlevel_package_management_obsolete.webm",
+   "slides": []
+  },
+  {
+   "date": "2014-02-01",
+   "start": "13:00",
+   "end": "13:50",
+   "room": "H.1302 (Depage)",
+   "title": "Do you have to be brain damaged to care about desktop Linux?",
+   "subtitle": "A personal account of severe head trauma and distro development",
+   "speakers": [
+    "Jonathan Riddell"
+   ],
+   "url": "https://archive.fosdem.org/2014/schedule/event/braindamaged_desktop_linux/",
+   "video": "https://video.fosdem.org/2014/H1302_Depage/Saturday/Do_you_have_to_be_brain_damaged_to_care_about_desktop_Linux.webm",
+   "slides": []
+  },
+  {
+   "date": "2014-02-01",
+   "start": "14:00",
+   "end": "14:50",
+   "room": "H.1302 (Depage)",
+   "title": "A Method for Distributing Applications Independent from the Distro",
+   "subtitle": "",
+   "speakers": [
+    "Langdon White"
+   ],
+   "url": "https://archive.fosdem.org/2014/schedule/event/methodsapplications/",
+   "video": "https://video.fosdem.org/2014/H1302_Depage/Saturday/A_Method_for_Distributing_Applications_Independent_from_the_Distro.webm",
+   "slides": []
+  },
+  {
+   "date": "2014-02-01",
+   "start": "15:00",
+   "end": "15:50",
+   "room": "H.1302 (Depage)",
+   "title": "CentOS: Planning for Variants and the Next Chapter",
+   "subtitle": "A Broader, Faster, Easier Route to Contributions in CentOS",
+   "speakers": [
+    "Karanbir Singh"
+   ],
+   "url": "https://archive.fosdem.org/2014/schedule/event/centos/",
+   "video": "https://video.fosdem.org/2014/H1302_Depage/Saturday/CentOS_Planning_for_Variants_and_the_Next_Chapter.webm",
+   "slides": []
+  },
+  {
+   "date": "2014-02-01",
+   "start": "16:00",
+   "end": "16:50",
+   "room": "H.1302 (Depage)",
+   "title": "Fedora.NEXT",
+   "subtitle": "Developing the Fedora Server, Workstation and Cloud",
+   "speakers": [
+    "Stephen Gallagher"
+   ],
+   "url": "https://archive.fosdem.org/2014/schedule/event/fednext/",
+   "video": "https://video.fosdem.org/2014/H1302_Depage/Saturday/FedoraNEXT.webm",
+   "slides": []
+  },
+  {
+   "date": "2014-02-01",
+   "start": "17:00",
+   "end": "17:50",
+   "room": "H.1302 (Depage)",
+   "title": "Debian Contributors",
+   "subtitle": "A new, automatic, doocratic membership to change the face of Debian",
+   "speakers": [
+    "Enrico Zini"
+   ],
+   "url": "https://archive.fosdem.org/2014/schedule/event/debicancontribs/",
+   "video": "https://video.fosdem.org/2014/H1302_Depage/Saturday/Debian_Contributors.webm",
+   "slides": []
+  },
+  {
+   "date": "2014-02-02",
+   "start": "10:00",
+   "end": "10:55",
+   "room": "H.1302 (Depage)",
+   "title": "AppStream & Listaller",
+   "subtitle": "The next step in application management and deployment on Linux",
+   "speakers": [
+    "Matthias Klumpp"
+   ],
+   "url": "https://archive.fosdem.org/2014/schedule/event/appstreamandlistaller/",
+   "video": "https://video.fosdem.org/2014/H1302_Depage/Sunday/AppStream_Listaller.webm",
+   "slides": []
+  },
+  {
+   "date": "2014-02-02",
+   "start": "11:00",
+   "end": "11:50",
+   "room": "H.1302 (Depage)",
+   "title": "Cross Distro Automation",
+   "subtitle": "",
+   "speakers": [
+    "Michael Ducy"
+   ],
+   "url": "https://archive.fosdem.org/2014/schedule/event/crossdistroauto/",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2014-02-02",
+   "start": "12:00",
+   "end": "12:50",
+   "room": "H.1302 (Depage)",
+   "title": "Growing a GNU with Guix",
+   "subtitle": "A Foundation for the GNU System",
+   "speakers": [
+    "Ludovic Courtès"
+   ],
+   "url": "https://archive.fosdem.org/2014/schedule/event/gnuguix/",
+   "video": "https://video.fosdem.org/2014/H1302_Depage/Sunday/Growing_a_GNU_with_Guix.webm",
+   "slides": []
+  },
+  {
+   "date": "2014-02-02",
+   "start": "13:00",
+   "end": "13:50",
+   "room": "H.1302 (Depage)",
+   "title": "DevAssistant - What's in it for You?",
+   "subtitle": "A brief introduction of DevAssistant project",
+   "speakers": [
+    "Slavek Kabrda"
+   ],
+   "url": "https://archive.fosdem.org/2014/schedule/event/devassistant/",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2014-02-02",
+   "start": "14:00",
+   "end": "14:50",
+   "room": "H.1302 (Depage)",
+   "title": "See Your Project Pulse in Real-Time with Fedmsg",
+   "subtitle": "",
+   "speakers": [
+    "Nicolas Dandrimont",
+    "Pierre-Yves Chibon"
+   ],
+   "url": "https://archive.fosdem.org/2014/schedule/event/fedmsg/",
+   "video": "https://video.fosdem.org/2014/H1302_Depage/Sunday/See_Your_Project_Pulse_in_RealTime_with_Fedmsg.webm",
+   "slides": []
+  },
+  {
+   "date": "2014-02-02",
+   "start": "15:00",
+   "end": "15:50",
+   "room": "H.1302 (Depage)",
+   "title": "Non-Coders Wanted",
+   "subtitle": "How to Get and Keep Non-technical Volunteers",
+   "speakers": [
+    "Deb Nicholson"
+   ],
+   "url": "https://archive.fosdem.org/2014/schedule/event/noncoders/",
+   "video": "https://video.fosdem.org/2014/H1302_Depage/Sunday/NonCoders_Wanted.webm",
+   "slides": []
+  },
+  {
+   "date": "2014-02-02",
+   "start": "16:00",
+   "end": "16:50",
+   "room": "H.1302 (Depage)",
+   "title": "UEFI is not your enemy",
+   "subtitle": "",
+   "speakers": [
+    "Leif Lindholm"
+   ],
+   "url": "https://archive.fosdem.org/2014/schedule/event/uefienemy/",
+   "video": "https://video.fosdem.org/2014/H1302_Depage/Sunday/UEFI_is_not_your_enemy.webm",
+   "slides": []
+  },
+  {
+   "date": "2014-02-02",
+   "start": "17:00",
+   "end": "17:50",
+   "room": "H.1302 (Depage)",
+   "title": "What Ubuntu Does to Help Users",
+   "subtitle": "And What other Distros Can Learn from Ubuntu",
+   "speakers": [
+    "Philip Ballew"
+   ],
+   "url": "https://archive.fosdem.org/2014/schedule/event/ubuhelp/",
+   "video": "",
+   "slides": []
+  }
+ ],
+ "talk_count": 15,
+ "video_count": 12,
+ "slides_count": 0
+}

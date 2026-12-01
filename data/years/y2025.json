@@ -1,0 +1,364 @@
+{
+ "year": 2025,
+ "name": "Distributions devroom",
+ "format": "in person",
+ "dates": [
+  "2025-02-02"
+ ],
+ "rooms": [
+  "H.1302 (Depage)"
+ ],
+ "track_url": "https://archive.fosdem.org/2025/schedule/track/distributions/",
+ "cfp_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/PV6J5OOZHOW7ONIHUMKOO32EG6CHPLNY/",
+ "description": [
+  "Linux distributions are critical digital infrastructure in the 2020s. In addition to their relevance today, they are some of the oldest and most historic Free and Open Source Software communities still in existence. As the context of Linux distributions changes and evolves since their origin in 1991, they remain an important fixture in digital infrastructure.",
+  "Linux distributions do important work in ensuring various versions of upstream software work well together and can co-exist. They are also often responsible for “de-vendoring” upstream software so that security fixes can be applied more quickly. Additionally, Linux distributions have become the centerpiece of other important infrastructure projects like containers and container orchestration software.",
+  "This DevRoom provides a unique home for the convergence of several different Linux distribution communities to share ideas and start conversations that matter to all of us. Although different distributions have different approaches to software packaging, choice of desktop environments, and various use cases, this DevRoom is a historic open forum that is unique to FOSDEM by making a space for all of our communities to share and learn from each other."
+ ],
+ "organizers": [
+  {
+   "name": "benny Vasquez",
+   "source": "Call for participation",
+   "source_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/PV6J5OOZHOW7ONIHUMKOO32EG6CHPLNY/"
+  },
+  {
+   "name": "Justin Wheeler",
+   "source": "Day-of coordination on the devroom mailing list",
+   "source_url": "https://lists.fosdem.org/hyperkitty/list/distributions-devroom@lists.fosdem.org/"
+  }
+ ],
+ "organizer_note": "This list may be incomplete.",
+ "photos": [],
+ "talks": [
+  {
+   "date": "2025-02-02",
+   "start": "09:00",
+   "end": "09:30",
+   "room": "H.1302 (Depage)",
+   "title": "Boot from network attached devices using mkosi-initrd (or why systemd distributions should really start considering mkosi-initrd)",
+   "subtitle": "",
+   "speakers": [
+    "Antonio Alvarez Feijoo"
+   ],
+   "url": "https://archive.fosdem.org/2025/schedule/event/fosdem-2025-4644-boot-from-network-attached-devices-using-mkosi-initrd-or-why-systemd-distributions-should-really-start-considering-mkosi-initrd-/",
+   "video": "https://video.fosdem.org/2025/h1302/fosdem-2025-4644-boot-from-network-attached-devices-using-mkosi-initrd-or-why-systemd-distributions-should-really-start-considering-mkosi-initrd-.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-4644-boot-from-network-attached-devices-using-mkosi-initrd-or-why-systemd-distributions-should-really-start-considering-mkosi-initrd-/slides/238338/boot-from_UQv9hsF.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-02",
+   "start": "09:30",
+   "end": "10:00",
+   "room": "H.1302 (Depage)",
+   "title": "Flatcar and Gentoo sitting in a tree - A collaboration of distributions",
+   "subtitle": "",
+   "speakers": [
+    "James \"Chewi\" Le Cuirot"
+   ],
+   "url": "https://archive.fosdem.org/2025/schedule/event/fosdem-2025-4763-flatcar-and-gentoo-sitting-in-a-tree-a-collaboration-of-distributions/",
+   "video": "https://video.fosdem.org/2025/h1302/fosdem-2025-4763-flatcar-and-gentoo-sitting-in-a-tree-a-collaboration-of-distributions.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-4763-flatcar-and-gentoo-sitting-in-a-tree-a-collaboration-of-distributions/slides/238382/Flatcar_a_dGJELLG.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-02",
+   "start": "10:00",
+   "end": "10:30",
+   "room": "H.1302 (Depage)",
+   "title": "Rust, RPMs, and the Fine Art of Dependency Bundling",
+   "subtitle": "",
+   "speakers": [
+    "Daniel Mellado",
+    "Mikel Olasagasti"
+   ],
+   "url": "https://archive.fosdem.org/2025/schedule/event/fosdem-2025-5570-rust-rpms-and-the-fine-art-of-dependency-bundling/",
+   "video": "https://video.fosdem.org/2025/h1302/fosdem-2025-5570-rust-rpms-and-the-fine-art-of-dependency-bundling.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-5570-rust-rpms-and-the-fine-art-of-dependency-bundling/slides/238412/Rust_RPM_zx58Cgq.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-02",
+   "start": "10:30",
+   "end": "11:00",
+   "room": "H.1302 (Depage)",
+   "title": "Fedora Silverblue With Disk Encryption: How I Almost Lost Everything But Gained Much Wisdom (Side Story: Bmaptool And Ddrescue: Why One Should Never Ever Use Dd)",
+   "subtitle": "",
+   "speakers": [
+    "Marcel Ziswiler"
+   ],
+   "url": "https://archive.fosdem.org/2025/schedule/event/fosdem-2025-6348-fedora-silverblue-with-disk-encryption-how-i-almost-lost-everything-but-gained-much-wisdom-side-story-bmaptool-and-ddrescue-why-one-should-never-ever-use-dd-/",
+   "video": "https://video.fosdem.org/2025/h1302/fosdem-2025-6348-fedora-silverblue-with-disk-encryption-how-i-almost-lost-everything-but-gained-much-wisdom-side-story-bmaptool-and-ddrescue-why-one-should-never-ever-use-dd-.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-6348-fedora-silverblue-with-disk-encryption-how-i-almost-lost-everything-but-gained-much-wisdom-side-story-bmaptool-and-ddrescue-why-one-should-never-ever-use-dd-/slides/238444/Fedora_Si_kkhJAM1.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-02",
+   "start": "11:00",
+   "end": "11:30",
+   "room": "H.1302 (Depage)",
+   "title": "Packit: Bridging the Gap Between Fedora and openSUSE",
+   "subtitle": "",
+   "speakers": [
+    "František Lachman",
+    "Dan Čermák"
+   ],
+   "url": "https://archive.fosdem.org/2025/schedule/event/fosdem-2025-5794-packit-bridging-the-gap-between-fedora-and-opensuse/",
+   "video": "https://video.fosdem.org/2025/h1302/fosdem-2025-5794-packit-bridging-the-gap-between-fedora-and-opensuse.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-5794-packit-bridging-the-gap-between-fedora-and-opensuse/slides/238483/Packit_B_oR2EmO3.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-02",
+   "start": "11:30",
+   "end": "12:00",
+   "room": "H.1302 (Depage)",
+   "title": "CentOS Stream and the Power of SIGs: KDE, Hyperscale, and Beyond",
+   "subtitle": "",
+   "speakers": [
+    "Troy Dawson"
+   ],
+   "url": "https://archive.fosdem.org/2025/schedule/event/fosdem-2025-5616-centos-stream-and-the-power-of-sigs-kde-hyperscale-and-beyond/",
+   "video": "https://video.fosdem.org/2025/h1302/fosdem-2025-5616-centos-stream-and-the-power-of-sigs-kde-hyperscale-and-beyond.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-5616-centos-stream-and-the-power-of-sigs-kde-hyperscale-and-beyond/slides/238512/2025-FOSD_BxjmNaw.pdf"
+    },
+    {
+     "label": "Slides ODP",
+     "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-5616-centos-stream-and-the-power-of-sigs-kde-hyperscale-and-beyond/slides/238512/2025-FOSD_Pn9EaaB.odp"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-02",
+   "start": "12:00",
+   "end": "12:30",
+   "room": "H.1302 (Depage)",
+   "title": "From Manul to Kitten: 4 years of AlmaLinux development evolution",
+   "subtitle": "",
+   "speakers": [
+    "Andrew Lukoshko"
+   ],
+   "url": "https://archive.fosdem.org/2025/schedule/event/fosdem-2025-5472-from-manul-to-kitten-4-years-of-almalinux-development-evolution/",
+   "video": "https://video.fosdem.org/2025/h1302/fosdem-2025-5472-from-manul-to-kitten-4-years-of-almalinux-development-evolution.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-5472-from-manul-to-kitten-4-years-of-almalinux-development-evolution/slides/238553/AlmaLinux_t8Kr8yL.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-02",
+   "start": "12:30",
+   "end": "13:00",
+   "room": "H.1302 (Depage)",
+   "title": "a tale of several distros joining forces for a common goal: reproducible builds",
+   "subtitle": "",
+   "speakers": [
+    "Jelle van der Waa",
+    "Holger Levsen",
+    "kpcyrd"
+   ],
+   "url": "https://archive.fosdem.org/2025/schedule/event/fosdem-2025-6479-a-tale-of-several-distros-joining-forces-for-a-common-goal-reproducible-builds/",
+   "video": "https://video.fosdem.org/2025/h1302/fosdem-2025-6479-a-tale-of-several-distros-joining-forces-for-a-common-goal-reproducible-builds.mp4",
+   "slides": [
+    {
+     "label": "Slides",
+     "url": "https://reproducible-builds.org/_lfs/presentations/2025-02-02-a-tale-of-several-distros-joining-forces-for-a-common-goal-reproducible-builds/"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-02",
+   "start": "13:00",
+   "end": "13:30",
+   "room": "H.1302 (Depage)",
+   "title": "The Road to EPEL 10",
+   "subtitle": "",
+   "speakers": [
+    "Carl George"
+   ],
+   "url": "https://archive.fosdem.org/2025/schedule/event/fosdem-2025-6844-the-road-to-epel-10/",
+   "video": "https://video.fosdem.org/2025/h1302/fosdem-2025-6844-the-road-to-epel-10.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-6844-the-road-to-epel-10/slides/238616/the-road-_Ny3Et4L.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-02",
+   "start": "13:30",
+   "end": "14:00",
+   "room": "H.1302 (Depage)",
+   "title": "Being different takes Aeons - a tale of the endless RC?",
+   "subtitle": "",
+   "speakers": [
+    "Richard Brown"
+   ],
+   "url": "https://archive.fosdem.org/2025/schedule/event/fosdem-2025-5895-being-different-takes-aeons-a-tale-of-the-endless-rc-/",
+   "video": "https://video.fosdem.org/2025/h1302/fosdem-2025-5895-being-different-takes-aeons-a-tale-of-the-endless-rc-.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-5895-being-different-takes-aeons-a-tale-of-the-endless-rc-/slides/238657/FOSDEM_20_LKnvG5s.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-02",
+   "start": "14:00",
+   "end": "14:30",
+   "room": "H.1302 (Depage)",
+   "title": "How to push your testing upstream",
+   "subtitle": "",
+   "speakers": [
+    "Sam Thursfield"
+   ],
+   "url": "https://archive.fosdem.org/2025/schedule/event/fosdem-2025-4805-how-to-push-your-testing-upstream/",
+   "video": "https://video.fosdem.org/2025/h1302/fosdem-2025-4805-how-to-push-your-testing-upstream.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-4805-how-to-push-your-testing-upstream/slides/238696/FOSDEM_25_T0tjR83.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-02",
+   "start": "14:30",
+   "end": "15:00",
+   "room": "H.1302 (Depage)",
+   "title": "Fixing CVEs on Debian: _almost_ everything you should know about it",
+   "subtitle": "",
+   "speakers": [
+    "Carlos Henrique Lima Melara"
+   ],
+   "url": "https://archive.fosdem.org/2025/schedule/event/fosdem-2025-6354-fixing-cves-on-debian-almost-everything-you-should-know-about-it/",
+   "video": "https://video.fosdem.org/2025/h1302/fosdem-2025-6354-fixing-cves-on-debian-almost-everything-you-should-know-about-it.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-6354-fixing-cves-on-debian-almost-everything-you-should-know-about-it/slides/238724/2025-02-0_mZJW2FM.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-02",
+   "start": "15:00",
+   "end": "15:30",
+   "room": "H.1302 (Depage)",
+   "title": "Enabling Architectural Features in Debian: PAC and BTI on arm64",
+   "subtitle": "",
+   "speakers": [
+    "Emanuele Rocca"
+   ],
+   "url": "https://archive.fosdem.org/2025/schedule/event/fosdem-2025-5517-enabling-architectural-features-in-debian-pac-and-bti-on-arm64/",
+   "video": "https://video.fosdem.org/2025/h1302/fosdem-2025-5517-enabling-architectural-features-in-debian-pac-and-bti-on-arm64.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-5517-enabling-architectural-features-in-debian-pac-and-bti-on-arm64/slides/238758/pacbti_ewVAVi0.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-02",
+   "start": "15:30",
+   "end": "16:00",
+   "room": "H.1302 (Depage)",
+   "title": "Rhino Linux and Pacstall: Towards a Rolling Ubuntu",
+   "subtitle": "",
+   "speakers": [
+    "Oren Klopfer",
+    "A. Salt"
+   ],
+   "url": "https://archive.fosdem.org/2025/schedule/event/fosdem-2025-4398-rhino-linux-and-pacstall-towards-a-rolling-ubuntu/",
+   "video": "https://video.fosdem.org/2025/h1302/fosdem-2025-4398-rhino-linux-and-pacstall-towards-a-rolling-ubuntu.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-4398-rhino-linux-and-pacstall-towards-a-rolling-ubuntu/slides/238797/FOSDEM202_J6xbC0L.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-02",
+   "start": "16:00",
+   "end": "16:30",
+   "room": "H.1302 (Depage)",
+   "title": "The Ubuntu patch pilot program",
+   "subtitle": "",
+   "speakers": [
+    "Athos Ribeiro"
+   ],
+   "url": "https://archive.fosdem.org/2025/schedule/event/fosdem-2025-6270-the-ubuntu-patch-pilot-program/",
+   "video": "https://video.fosdem.org/2025/h1302/fosdem-2025-6270-the-ubuntu-patch-pilot-program.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-6270-the-ubuntu-patch-pilot-program/slides/238828/patch-pil_gseAvO8.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-02",
+   "start": "16:30",
+   "end": "17:00",
+   "room": "H.1302 (Depage)",
+   "title": "Building the Future: Understanding and Contributing to Immutable Linux Distributions",
+   "subtitle": "",
+   "speakers": [
+    "Jorge Gomez"
+   ],
+   "url": "https://archive.fosdem.org/2025/schedule/event/fosdem-2025-5027-building-the-future-understanding-and-contributing-to-immutable-linux-distributions/",
+   "video": "https://video.fosdem.org/2025/h1302/fosdem-2025-5027-building-the-future-understanding-and-contributing-to-immutable-linux-distributions.mp4",
+   "slides": [
+    {
+     "label": "Slides",
+     "url": "https://git.sr.ht/~whereiseveryone/fosdem2025"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-02",
+   "start": "17:00",
+   "end": "17:30",
+   "room": "H.1302 (Depage)",
+   "title": "CANCELLED: openSUSE: Engineering Stable Rolling Releases with OBS and openQA",
+   "subtitle": "",
+   "speakers": [
+    "Dan Čermák"
+   ],
+   "url": "https://archive.fosdem.org/2025/schedule/event/fosdem-2025-5671-cancelled-opensuse-engineering-stable-rolling-releases-with-obs-and-openqa/",
+   "video": "",
+   "slides": []
+  }
+ ],
+ "talk_count": 17,
+ "video_count": 16,
+ "slides_count": 16
+}

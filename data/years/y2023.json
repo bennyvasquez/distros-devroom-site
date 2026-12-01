@@ -1,0 +1,326 @@
+{
+ "year": 2023,
+ "name": "Distributions devroom",
+ "format": "in person",
+ "dates": [
+  "2023-02-05"
+ ],
+ "rooms": [
+  "UA2.114 (Baudoux)"
+ ],
+ "track_url": "https://archive.fosdem.org/2023/schedule/track/distributions/",
+ "cfp_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/2TWGUS6GIFK4OBDBFCZEGGJHGY3EFH2Q/",
+ "description": [
+  "As more and more workloads are being considered for containerization in the future and are finally landing in virtualized environments today, distributions remain a critical success factor and are more important than ever. Containers, like virtual machines, are not magical and rely on piles of software being assembled in a way that is repeatable, reliable, and functional. This is at the very heart of the problem that distributions have always solved.",
+  "Each distribution is responsible for building, testing, and releasing software as well as managing the lifecycle of each application in the collection. Additionally, distributions do very important work in ensuring that various versions of upstream software work well together and can co-exist. Distributions are also, often responsible, for \"de-vendoring\" upstream software so that security fixes can be applied more quickly."
+ ],
+ "organizers": [
+  {
+   "name": "Justin Wheeler",
+   "source": "Closing remarks speakers",
+   "source_url": "https://archive.fosdem.org/2023/schedule/track/distributions/"
+  },
+  {
+   "name": "Shaun McCance",
+   "source": "Closing remarks speakers",
+   "source_url": "https://archive.fosdem.org/2023/schedule/track/distributions/"
+  },
+  {
+   "name": "Vipul Siddharth",
+   "source": "Closing remarks speakers",
+   "source_url": "https://archive.fosdem.org/2023/schedule/track/distributions/"
+  }
+ ],
+ "organizer_note": "",
+ "photos": [],
+ "talks": [
+  {
+   "date": "2023-02-05",
+   "start": "09:00",
+   "end": "09:55",
+   "room": "UA2.114 (Baudoux)",
+   "title": "(Keynote) What could go wrong? Me, I was",
+   "subtitle": "Containerised Applications are the way",
+   "speakers": [
+    "Richard Brown"
+   ],
+   "url": "https://archive.fosdem.org/2023/schedule/event/containerised_apps/",
+   "video": "https://video.fosdem.org/2023/UA2.114%20(Baudoux)/containerised_apps.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2023/schedule/event/containerised_apps/attachments/slides/5896/export/events/attachments/containerised_apps/slides/5896/FOSDEM_2023_I_was_wrong.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2023-02-05",
+   "start": "10:00",
+   "end": "10:25",
+   "room": "UA2.114 (Baudoux)",
+   "title": "Automating a rolling binary release for Spack",
+   "subtitle": "Scaling a modern CI workflow to a large distribution",
+   "speakers": [
+    "Todd Gamblin"
+   ],
+   "url": "https://archive.fosdem.org/2023/schedule/event/rolling_release_spack/",
+   "video": "https://video.fosdem.org/2023/UA2.114%20(Baudoux)/rolling_release_spack.mp4",
+   "slides": []
+  },
+  {
+   "date": "2023-02-05",
+   "start": "10:30",
+   "end": "10:55",
+   "room": "UA2.114 (Baudoux)",
+   "title": "Automation for Debian Packaging",
+   "subtitle": "",
+   "speakers": [
+    "Jelmer Vernooij"
+   ],
+   "url": "https://archive.fosdem.org/2023/schedule/event/automation_debian/",
+   "video": "https://video.fosdem.org/2023/UA2.114%20(Baudoux)/automation_debian.mp4",
+   "slides": []
+  },
+  {
+   "date": "2023-02-05",
+   "start": "11:00",
+   "end": "11:25",
+   "room": "UA2.114 (Baudoux)",
+   "title": "Upstream Collaboration and Linux Distributions Collaboration - Is that excluded?",
+   "subtitle": "The Linux Distributions Working Group @ The Open Mainframe Project",
+   "speakers": [
+    "Sarah Julia Kriesch"
+   ],
+   "url": "https://archive.fosdem.org/2023/schedule/event/open_mainframe_project/",
+   "video": "https://video.fosdem.org/2023/UA2.114%20(Baudoux)/open_mainframe_project.mp4",
+   "slides": [
+    {
+     "label": "Slides",
+     "url": "https://archive.fosdem.org/2023/schedule/event/open_mainframe_project/attachments/slides/6006/export/events/attachments/open_mainframe_project/slides/6006/Presentation_slides"
+    }
+   ]
+  },
+  {
+   "date": "2023-02-05",
+   "start": "11:30",
+   "end": "11:55",
+   "room": "UA2.114 (Baudoux)",
+   "title": "AMENDMENT Linux Distributions’ State of Gaming",
+   "subtitle": "A Case Study of Fedora Workstation",
+   "speakers": [
+    "Akashdeep Dhar"
+   ],
+   "url": "https://archive.fosdem.org/2023/schedule/event/linux_gaming_fedora/",
+   "video": "https://video.fosdem.org/2023/UA2.114%20(Baudoux)/linux_gaming_fedora.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2023/schedule/event/linux_gaming_fedora/attachments/slides/5846/export/events/attachments/linux_gaming_fedora/slides/5846/FOSDEM23_LinuxDistributionsStateOfGaming_0730_05Feb2022_DistributionsDevroom.pdf"
+    },
+    {
+     "label": "Slides",
+     "url": "https://github.com/t0xic0der/t0xic0der/blob/master/FOSDEM23-LinuxDistributionsStateOfGaming-0730-05Feb2022-DistributionsDevroom.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2023-02-05",
+   "start": "12:00",
+   "end": "12:25",
+   "room": "UA2.114 (Baudoux)",
+   "title": "Building a Web UI for the Fedora installer",
+   "subtitle": "the reasons, the tools and progress so far",
+   "speakers": [
+    "Martin Kolman"
+   ],
+   "url": "https://archive.fosdem.org/2023/schedule/event/anaconda_web_ui/",
+   "video": "https://video.fosdem.org/2023/UA2.114%20(Baudoux)/anaconda_web_ui.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2023/schedule/event/anaconda_web_ui/attachments/slides/5621/export/events/attachments/anaconda_web_ui/slides/5621/FOSDEM_2023_Building_a_Web_UI_for_the_Fedora_installer.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2023-02-05",
+   "start": "12:30",
+   "end": "12:55",
+   "room": "UA2.114 (Baudoux)",
+   "title": "How we build and maintain Kairos",
+   "subtitle": "A day in the life of a meta distribution",
+   "speakers": [
+    "Mauro Morales"
+   ],
+   "url": "https://archive.fosdem.org/2023/schedule/event/kairos/",
+   "video": "https://video.fosdem.org/2023/UA2.114%20(Baudoux)/kairos.mp4",
+   "slides": [
+    {
+     "label": "Slides",
+     "url": "https://archive.fosdem.org/2023/schedule/event/kairos/attachments/slides/5774/export/events/attachments/kairos/slides/5774/Slides_PDF"
+    },
+    {
+     "label": "Slides",
+     "url": "https://archive.fosdem.org/2023/schedule/event/kairos/attachments/slides/5775/export/events/attachments/kairos/slides/5775/Slides_ODP"
+    }
+   ]
+  },
+  {
+   "date": "2023-02-05",
+   "start": "13:00",
+   "end": "13:25",
+   "room": "UA2.114 (Baudoux)",
+   "title": "CentOS Stream",
+   "subtitle": "RHEL development in public",
+   "speakers": [
+    "Adam Samalik"
+   ],
+   "url": "https://archive.fosdem.org/2023/schedule/event/centos_stream/",
+   "video": "https://video.fosdem.org/2023/UA2.114%20(Baudoux)/centos_stream.mp4",
+   "slides": []
+  },
+  {
+   "date": "2023-02-05",
+   "start": "13:30",
+   "end": "13:55",
+   "room": "UA2.114 (Baudoux)",
+   "title": "How to package BPF software for Linux distributions",
+   "subtitle": "…presented on Gentoo Linux",
+   "speakers": [
+    "Jakov Smolić"
+   ],
+   "url": "https://archive.fosdem.org/2023/schedule/event/package_bpf_linux/",
+   "video": "https://video.fosdem.org/2023/UA2.114%20(Baudoux)/package_bpf_linux.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2023/schedule/event/package_bpf_linux/attachments/slides/5889/export/events/attachments/package_bpf_linux/slides/5889/bpf_gentoo.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2023-02-05",
+   "start": "14:00",
+   "end": "14:25",
+   "room": "UA2.114 (Baudoux)",
+   "title": "From Linux to Cloud to Edge and beyond: Evolution of women contributors in distros & FOSS",
+   "subtitle": "A timeline from past, present, and future",
+   "speakers": [
+    "Amita",
+    "Justin Wheeler"
+   ],
+   "url": "https://archive.fosdem.org/2023/schedule/event/women_in_linux_foss/",
+   "video": "https://video.fosdem.org/2023/UA2.114%20(Baudoux)/women_in_linux_foss.mp4",
+   "slides": []
+  },
+  {
+   "date": "2023-02-05",
+   "start": "14:30",
+   "end": "14:55",
+   "room": "UA2.114 (Baudoux)",
+   "title": "Fixing Year 2038",
+   "subtitle": "Coordinating the 64-bit time_t ABI migration",
+   "speakers": [
+    "Wookey"
+   ],
+   "url": "https://archive.fosdem.org/2023/schedule/event/fixing_2038/",
+   "video": "https://video.fosdem.org/2023/UA2.114%20(Baudoux)/fixing_2038.mp4",
+   "slides": [
+    {
+     "label": "Slides",
+     "url": "http://wookware.org/talks/yr2038-fosdem.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2023-02-05",
+   "start": "15:00",
+   "end": "15:25",
+   "room": "UA2.114 (Baudoux)",
+   "title": "Creating and distributing debug packages",
+   "subtitle": "",
+   "speakers": [
+    "Morten Linderud"
+   ],
+   "url": "https://archive.fosdem.org/2023/schedule/event/debug_packages/",
+   "video": "https://video.fosdem.org/2023/UA2.114%20(Baudoux)/debug_packages.mp4",
+   "slides": []
+  },
+  {
+   "date": "2023-02-05",
+   "start": "15:30",
+   "end": "15:55",
+   "room": "UA2.114 (Baudoux)",
+   "title": "KDLP: Kernel Development Learning Pipeline",
+   "subtitle": "A comprehensive pipeline for bringing new talent into the the Linux kernel and its orbit",
+   "speakers": [
+    "Joel Savitz"
+   ],
+   "url": "https://archive.fosdem.org/2023/schedule/event/kdlp_kernel_devel_learning_pipeline/",
+   "video": "https://video.fosdem.org/2023/UA2.114%20(Baudoux)/kdlp_kernel_devel_learning_pipeline.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2023/schedule/event/kdlp_kernel_devel_learning_pipeline/attachments/slides/5922/export/events/attachments/kdlp_kernel_devel_learning_pipeline/slides/5922/slides.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2023-02-05",
+   "start": "16:00",
+   "end": "16:25",
+   "room": "UA2.114 (Baudoux)",
+   "title": "AMENDMENT KubeOS: Container OS based on OpenEuler",
+   "subtitle": "A container operating system based on openEuler and a solution of cluster nodes upgrade",
+   "speakers": [
+    "Antonio Paolillo"
+   ],
+   "url": "https://archive.fosdem.org/2023/schedule/event/kubeos/",
+   "video": "https://video.fosdem.org/2023/UA2.114%20(Baudoux)/kubeos.mp4",
+   "slides": [
+    {
+     "label": "Slides",
+     "url": "https://archive.fosdem.org/2023/schedule/event/kubeos/attachments/slides/5494/export/events/attachments/kubeos/slides/5494/KubeOS_FOSDEM_slides"
+    }
+   ]
+  },
+  {
+   "date": "2023-02-05",
+   "start": "16:30",
+   "end": "16:55",
+   "room": "UA2.114 (Baudoux)",
+   "title": "Homebrew: What's Happened and What's Next",
+   "subtitle": "",
+   "speakers": [
+    "Mike McQuaid"
+   ],
+   "url": "https://archive.fosdem.org/2023/schedule/event/homebrew/",
+   "video": "",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2023/schedule/event/homebrew/attachments/slides/5950/export/events/attachments/homebrew/slides/5950/Homebrew_Whats_Happened_and_Whats_Next.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2023-02-05",
+   "start": "16:55",
+   "end": "17:00",
+   "room": "UA2.114 (Baudoux)",
+   "title": "Distributions: Closing remarks",
+   "subtitle": "Wrapping up the day, thanks to our volunteers, and see you next time!",
+   "speakers": [
+    "Justin Wheeler",
+    "Shaun McCance",
+    "Vipul Siddharth"
+   ],
+   "url": "https://archive.fosdem.org/2023/schedule/event/distro_closing/",
+   "video": "",
+   "slides": []
+  }
+ ],
+ "talk_count": 16,
+ "video_count": 14,
+ "slides_count": 10
+}

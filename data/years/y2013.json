@@ -1,0 +1,440 @@
+{
+ "year": 2013,
+ "name": "Cross distro devroom",
+ "format": "in person",
+ "dates": [
+  "2013-02-02",
+  "2013-02-03"
+ ],
+ "rooms": [
+  "H.1301",
+  "H.1302"
+ ],
+ "track_url": "https://archive.fosdem.org/2013/schedule/track/cross_distro/",
+ "cfp_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/M4U2LNKX6PPXFKQZSBCCKU3LZABTGD6I/",
+ "description": [],
+ "organizers": [
+  {
+   "name": "Wouter Verhelst",
+   "source": "Call for sessions",
+   "source_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/M4U2LNKX6PPXFKQZSBCCKU3LZABTGD6I/"
+  }
+ ],
+ "organizer_note": "",
+ "photos": [],
+ "talks": [
+  {
+   "date": "2013-02-02",
+   "start": "11:00",
+   "end": "12:00",
+   "room": "H.1301",
+   "title": "The neat guide to Fedora RPM Packaging",
+   "subtitle": "",
+   "speakers": [
+    "Nikos Roussos"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/fedora_rpm/",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2013-02-02",
+   "start": "11:00",
+   "end": "12:00",
+   "room": "H.1302",
+   "title": "LinuxonAndroid and SlapOS on Android",
+   "subtitle": "",
+   "speakers": [
+    "Zachary Powell"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/linuxonandroid/",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2013-02-02",
+   "start": "12:00",
+   "end": "13:00",
+   "room": "H.1301",
+   "title": "Building RPM packages from Git repositories with git-buildpackage",
+   "subtitle": "",
+   "speakers": [
+    "Markus Lehtonen"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/gbp/",
+   "video": "https://video.fosdem.org/2013/crossdistro/Building_RPM_packages_from_Git_repositories_with_git_buildpackage.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-02",
+   "start": "12:00",
+   "end": "13:00",
+   "room": "H.1302",
+   "title": "Emdedded distro shootout: buildroot vs. Debian",
+   "subtitle": "",
+   "speakers": [
+    "Arnout Vandecappelle"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/distro_shootout/",
+   "video": "https://video.fosdem.org/2013/crossdistro/Emdedded_distro_shootout__buildroot_vs._Debian.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-02",
+   "start": "13:00",
+   "end": "14:00",
+   "room": "H.1301",
+   "title": "Package management and creation in Gentoo Linux",
+   "subtitle": "",
+   "speakers": [
+    "Donnie Berkholz"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/packaging_gentoo/",
+   "video": "https://video.fosdem.org/2013/crossdistro/Package_management_and_creation_in_Gentoo_Linux.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-02",
+   "start": "13:00",
+   "end": "14:00",
+   "room": "H.1302",
+   "title": "ARM v7 State of the Body",
+   "subtitle": "",
+   "speakers": [
+    "Andrew Wafaa"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/armv7/",
+   "video": "https://video.fosdem.org/2013/crossdistro/ARM_v7_State_of_the_Body.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-02",
+   "start": "14:00",
+   "end": "15:00",
+   "room": "H.1301",
+   "title": "Eudev",
+   "subtitle": "",
+   "speakers": [
+    "Francisco Blas Izquierdo Riera",
+    "Matthew Thode"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/eudev/",
+   "video": "https://video.fosdem.org/2013/crossdistro/Eudev.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-02",
+   "start": "14:30",
+   "end": "15:30",
+   "room": "H.1302",
+   "title": "openSUSE on ARM",
+   "subtitle": "",
+   "speakers": [
+    "Alexander Graf"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/opensuse_arm/",
+   "video": "https://video.fosdem.org/2013/crossdistro/openSUSE_on_ARM.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-02",
+   "start": "15:30",
+   "end": "16:30",
+   "room": "H.1301",
+   "title": "lmonade",
+   "subtitle": "a distribution for scientific software",
+   "speakers": [
+    "Burcin Erocal"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/lmonade/",
+   "video": "https://video.fosdem.org/2013/crossdistro/lmonade.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-02",
+   "start": "15:30",
+   "end": "16:30",
+   "room": "H.1302",
+   "title": "ARMv8, ARM’s new architecture including 64-bit",
+   "subtitle": "",
+   "speakers": [
+    "Andrew Wafaa"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/arm64/",
+   "video": "https://video.fosdem.org/2013/crossdistro/ARMv8,_ARM%e2%80%99s_new_architecture_including_64_bit.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-02",
+   "start": "16:30",
+   "end": "17:30",
+   "room": "H.1301",
+   "title": "Gentoo Hardened",
+   "subtitle": "",
+   "speakers": [
+    "Francisco Blas Izquierdo Riera"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/gentoo_hardened/",
+   "video": "https://video.fosdem.org/2013/crossdistro/Gentoo_Hardened.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-02",
+   "start": "16:30",
+   "end": "17:00",
+   "room": "H.1302",
+   "title": "Bootstrapping Debian-based distributions for new architectures",
+   "subtitle": "",
+   "speakers": [
+    "Johannes Schauer"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/debian_bootstrap/",
+   "video": "https://video.fosdem.org/2013/crossdistro/Bootstrapping_Debian_based_distributions_for_new_architectures.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-02",
+   "start": "17:00",
+   "end": "18:00",
+   "room": "H.1302",
+   "title": "Bootstrapping the Debian/Ubuntu arm64 ports.",
+   "subtitle": "",
+   "speakers": [
+    "Wookey"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/debian_arm64_bootstrap/",
+   "video": "https://video.fosdem.org/2013/crossdistro/Bootstrapping_the_Debian_Ubuntu_arm64_ports.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-02",
+   "start": "17:30",
+   "end": "18:00",
+   "room": "H.1301",
+   "title": "Hardening roundtable",
+   "subtitle": "",
+   "speakers": [
+    "Francisco Blas Izquierdo Riera"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/hardening_roundtable/",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2013-02-02",
+   "start": "18:00",
+   "end": "19:00",
+   "room": "H.1301",
+   "title": "Gentoo BoF",
+   "subtitle": "",
+   "speakers": [
+    "Petteri Räty"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/gentoobof/",
+   "video": "https://video.fosdem.org/2013/crossdistro/Gentoo_BoF.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-02",
+   "start": "18:00",
+   "end": "19:00",
+   "room": "H.1302",
+   "title": "Debian Med - a Debian Pure Blends for medical care and microbiological research",
+   "subtitle": "",
+   "speakers": [
+    "Andreas Tille"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/debianmed/",
+   "video": "https://video.fosdem.org/2013/crossdistro/Debian_Med___a_Debian_Pure_Blends_for_medical_care_and_microbiological_research.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-03",
+   "start": "10:00",
+   "end": "11:00",
+   "room": "H.1301",
+   "title": "systemd in Debian",
+   "subtitle": "",
+   "speakers": [
+    "Tollef Fog Heen",
+    "Michael Biebl"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/debian_systemd/",
+   "video": "https://video.fosdem.org/2013/crossdistro/systemd_in_Debian.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-03",
+   "start": "10:30",
+   "end": "11:00",
+   "room": "H.1302",
+   "title": "Why you no host?",
+   "subtitle": "",
+   "speakers": [
+    "Alexis Gavoty"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/younohost/",
+   "video": "https://video.fosdem.org/2013/crossdistro/Why_you_no_host_.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-03",
+   "start": "11:00",
+   "end": "12:00",
+   "room": "H.1301",
+   "title": "Can Linux network configuration suck less?",
+   "subtitle": "From kernel to the administrators and the users",
+   "speakers": [
+    "Pavel Šimerda"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/dist_network/",
+   "video": "https://video.fosdem.org/2013/crossdistro/Can_Linux_network_configuration_suck_less_.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-03",
+   "start": "11:00",
+   "end": "12:00",
+   "room": "H.1302",
+   "title": "A method for distributing applications independent from the distro",
+   "subtitle": "",
+   "speakers": [
+    "Subhendu Ghosh"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/distro_indep/",
+   "video": "https://video.fosdem.org/2013/crossdistro/A_method_for_distributing_applications_independent_from_the_distro.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-03",
+   "start": "12:00",
+   "end": "12:30",
+   "room": "H.1301",
+   "title": "Stable kernel maintenance for distributions",
+   "subtitle": "",
+   "speakers": [
+    "Ben Hutchings"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/kernelmaint/",
+   "video": "https://video.fosdem.org/2013/crossdistro/Stable_kernel_maintenance_for_distributions.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-03",
+   "start": "12:00",
+   "end": "12:30",
+   "room": "H.1302",
+   "title": "BuildSys and QA in CentOS using a Private Cloud: OpenNebula",
+   "subtitle": "",
+   "speakers": [
+    "Karanbir Singh",
+    "Jaime Melis"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/opennebula/",
+   "video": "https://video.fosdem.org/2013/crossdistro/BuildSys_and_QA_in_CentOS_using_a_Private_Cloud__OpenNebula.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-03",
+   "start": "13:00",
+   "end": "13:30",
+   "room": "H.1301",
+   "title": "Raindrops",
+   "subtitle": "",
+   "speakers": [
+    "Karanbir Singh",
+    "Jaime Melis"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/raindrops/",
+   "video": "https://video.fosdem.org/2013/crossdistro/Raindrops.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-03",
+   "start": "13:00",
+   "end": "13:30",
+   "room": "H.1302",
+   "title": "Incompatibility and Pain - a perspective from upstream",
+   "subtitle": "",
+   "speakers": [
+    "Ian Jackson"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/xen_upstream/",
+   "video": "https://video.fosdem.org/2013/crossdistro/Incompatibility_and_Pain___a_perspective_from_upstream.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-03",
+   "start": "13:30",
+   "end": "14:30",
+   "room": "H.1301",
+   "title": "Distributing TeX and Friends - methods, pitfalls, advise",
+   "subtitle": "",
+   "speakers": [
+    "Norbert Preining"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/dist_tex/",
+   "video": "https://video.fosdem.org/2013/crossdistro/Distributing_TeX_and_Friends___methods,_pitfalls,_advise.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-03",
+   "start": "13:30",
+   "end": "14:30",
+   "room": "H.1302",
+   "title": "Being a good upstream - the syslog-ng PoV",
+   "subtitle": "",
+   "speakers": [
+    "Peter Czanik"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/good_upstream_syslogng/",
+   "video": "https://video.fosdem.org/2013/crossdistro/Being_a_good_upstream___the_syslog_ng_PoV.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-03",
+   "start": "14:30",
+   "end": "15:00",
+   "room": "H.1301",
+   "title": "Make Debian compiler agnostic - Building Debian with LLVM/Clang",
+   "subtitle": "",
+   "speakers": [
+    "Sylvestre Ledru"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/debian_clang/",
+   "video": "https://video.fosdem.org/2013/crossdistro/Make_Debian_compiler_agnostic___Building_Debian_with_LLVM_Clang.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-03",
+   "start": "15:00",
+   "end": "16:00",
+   "room": "H.1301",
+   "title": "Understanding GNOME internals to administrate desktop Debian machines",
+   "subtitle": "",
+   "speakers": [
+    "Josselin Mouette"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/debian_gnome/",
+   "video": "https://video.fosdem.org/2013/crossdistro/Understanding_GNOME_internals_to_administrate_desktop_Debian_machine.webm",
+   "slides": []
+  },
+  {
+   "date": "2013-02-03",
+   "start": "16:00",
+   "end": "17:00",
+   "room": "H.1302",
+   "title": "How do we make \"Qt on Mer\" the solution of choice for device vendors?",
+   "subtitle": "",
+   "speakers": [
+    "David Greaves"
+   ],
+   "url": "https://archive.fosdem.org/2013/schedule/event/mer/",
+   "video": "https://video.fosdem.org/2013/crossdistro/How_do_we_make_Qt_on_Mer_the_solution_of_choice_for_device_vendors_.webm",
+   "slides": []
+  }
+ ],
+ "talk_count": 29,
+ "video_count": 26,
+ "slides_count": 0
+}

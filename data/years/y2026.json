@@ -1,0 +1,332 @@
+{
+ "year": 2026,
+ "name": "Distributions devroom",
+ "format": "in person",
+ "dates": [
+  "2026-02-01"
+ ],
+ "rooms": [
+  "UB2.147"
+ ],
+ "track_url": "https://archive.fosdem.org/2026/schedule/track/distributions/",
+ "cfp_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/JS3UZAHYP3BYEZJIT44TPQZWA6VFEOSY/",
+ "description": [
+  "The Distributions DevRoom returns in-person to FOSDEM for a full day of Linux distro-related content in Brussels on Sunday, February 1st, 2026.",
+  "Linux distributions are the backbone of digital infrastructure. They are among the most historic Free and Open Source Software communities, and they are increasingly relevant as the core of containerized workloads. They are the face of open source for users and administrators.",
+  "Distributions are a crucial piece of the pipeline for many upstream projects. They ensure that various versions of upstream software work well together, whether in fast-moving distributions that deliver the latest features, or in long-term-support distributions that often outlive the upstream software versions.",
+  "This DevRoom provides a unique home for several Linux distribution communities to share ideas, and to have conversations with the upstream projects they package. The distributions DevRoom is a historic open forum that is unique to FOSDEM in making a space for all of our communities to share and learn from each other."
+ ],
+ "organizers": [
+  {
+   "name": "Justin Wheeler",
+   "source": "Opening remarks speakers",
+   "source_url": "https://archive.fosdem.org/2026/schedule/track/distributions/"
+  },
+  {
+   "name": "Shaun McCance",
+   "source": "Opening remarks speakers",
+   "source_url": "https://archive.fosdem.org/2026/schedule/track/distributions/"
+  },
+  {
+   "name": "Mauro Gaspari",
+   "source": "Opening remarks speakers",
+   "source_url": "https://archive.fosdem.org/2026/schedule/track/distributions/"
+  },
+  {
+   "name": "Lucas Kanashiro",
+   "source": "Opening remarks speakers",
+   "source_url": "https://archive.fosdem.org/2026/schedule/track/distributions/"
+  }
+ ],
+ "organizer_note": "",
+ "photos": [
+  {
+   "src": "images/2026/full-room.jpg",
+   "alt": "A wide view of a packed lecture hall facing a speaker and projector screen in the Distributions devroom at FOSDEM 2026",
+   "caption": "A full room for the Distributions devroom at FOSDEM 2026",
+   "credit": "AlmaLinux OS Foundation",
+   "credit_url": "https://almalinux.org/blog/2026-11-30-fosdem-2027-distros-devroom-last-call/",
+   "license": "Permission pending"
+  },
+  {
+   "src": "images/2026/debian-talk.jpg",
+   "alt": "A projected slide reading 'What is the most important feature of a Debian Developer? Patience!' during a talk at FOSDEM 2026",
+   "caption": "\"32 years of Debian: how a do-ocracy keeps evolving\" at FOSDEM 2026",
+   "credit": "AlmaLinux OS Foundation",
+   "credit_url": "https://almalinux.org/blog/2026-11-30-fosdem-2027-distros-devroom-last-call/",
+   "license": "Permission pending"
+  }
+ ],
+ "talks": [
+  {
+   "date": "2026-02-01",
+   "start": "09:00",
+   "end": "09:05",
+   "room": "UB2.147",
+   "title": "Distributions DevRoom: Opening Remarks",
+   "subtitle": "",
+   "speakers": [
+    "Justin Wheeler",
+    "Shaun McCance",
+    "Mauro Gaspari",
+    "Lucas Kanashiro"
+   ],
+   "url": "https://archive.fosdem.org/2026/schedule/event/LTWUNJ-distro-devroom-opening-remarks/",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2026-02-01",
+   "start": "09:05",
+   "end": "09:55",
+   "room": "UB2.147",
+   "title": "The Varlink IPC System",
+   "subtitle": "",
+   "speakers": [
+    "Lennart Poettering"
+   ],
+   "url": "https://archive.fosdem.org/2026/schedule/event/NFNKEK-varlink-ipc-system-keynote/",
+   "video": "https://video.fosdem.org/2026/ub2147/NFNKEK-varlink-ipc-system-keynote.mp4",
+   "slides": []
+  },
+  {
+   "date": "2026-02-01",
+   "start": "10:00",
+   "end": "10:25",
+   "room": "UB2.147",
+   "title": "Commoditizing the Build: How Containers Save Our Contributor Base",
+   "subtitle": "",
+   "speakers": [
+    "Dan Čermák"
+   ],
+   "url": "https://archive.fosdem.org/2026/schedule/event/AT3RQ3-commoditizing_the_build_how_containers_save_our_contributor_base/",
+   "video": "https://video.fosdem.org/2026/ub2147/AT3RQ3-commoditizing_the_build_how_containers_save_our_contributor_base.mp4",
+   "slides": []
+  },
+  {
+   "date": "2026-02-01",
+   "start": "10:30",
+   "end": "10:55",
+   "room": "UB2.147",
+   "title": "Packaging eBPF Programs in a Linux Distribution: Challenges & Solutions",
+   "subtitle": "",
+   "speakers": [
+    "Daniel Mellado",
+    "Mikel Olasagasti"
+   ],
+   "url": "https://archive.fosdem.org/2026/schedule/event/VSXPA8-packaging-ebpf-in-linux-distros/",
+   "video": "https://video.fosdem.org/2026/ub2147/VSXPA8-packaging-ebpf-in-linux-distros.mp4",
+   "slides": [
+    {
+     "label": "Slides",
+     "url": "https://dmellado.fedorapeople.org/fosdem26/distributions/#1"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-01",
+   "start": "11:00",
+   "end": "11:25",
+   "room": "UB2.147",
+   "title": "From Code to Distribution: Building a Complete Testing Pipeline",
+   "subtitle": "",
+   "speakers": [
+    "František Lachman",
+    "Cristian Le"
+   ],
+   "url": "https://archive.fosdem.org/2026/schedule/event/MCNHUF-from-code-to-distribution-testing-pipeline/",
+   "video": "https://video.fosdem.org/2026/ub2147/MCNHUF-from-code-to-distribution-testing-pipeline.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2026/events/attachments/MCNHUF-from-code-to-distribution-testing-pipeline/slides/267351/from_code_dnycdbn.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-01",
+   "start": "11:30",
+   "end": "11:55",
+   "room": "UB2.147",
+   "title": "Relying on more transparent & trustworthy sources for Arch Linux packages",
+   "subtitle": "",
+   "speakers": [
+    "Robin Candau"
+   ],
+   "url": "https://archive.fosdem.org/2026/schedule/event/FFWA7E-transparent-sources-for-arch-linux-packages/",
+   "video": "https://video.fosdem.org/2026/ub2147/FFWA7E-transparent-sources-for-arch-linux-packages.mp4",
+   "slides": []
+  },
+  {
+   "date": "2026-02-01",
+   "start": "12:00",
+   "end": "12:25",
+   "room": "UB2.147",
+   "title": "Building ISOs from OCI containers",
+   "subtitle": "",
+   "speakers": [
+    "Ondřej Budai"
+   ],
+   "url": "https://archive.fosdem.org/2026/schedule/event/8MUFCA-building_isos_from_oci_containers/",
+   "video": "https://video.fosdem.org/2026/ub2147/8MUFCA-building_isos_from_oci_containers.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2026/events/attachments/8MUFCA-building_isos_from_oci_containers/slides/267410/slides-ex_9n7vkn8.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-01",
+   "start": "12:30",
+   "end": "12:55",
+   "room": "UB2.147",
+   "title": "What Image-Based Systems Taught Us About Linux Distributions: Lessons From Kairos and Why We Built Hadron",
+   "subtitle": "",
+   "speakers": [
+    "Mauro Morales",
+    "Dimitris Karakasilis"
+   ],
+   "url": "https://archive.fosdem.org/2026/schedule/event/YQRYB7-hadron-linux/",
+   "video": "https://video.fosdem.org/2026/ub2147/YQRYB7-hadron-linux.mp4",
+   "slides": []
+  },
+  {
+   "date": "2026-02-01",
+   "start": "13:00",
+   "end": "13:25",
+   "room": "UB2.147",
+   "title": "The saga of official binary packages for Gentoo Linux",
+   "subtitle": "",
+   "speakers": [
+    "Andreas K. Hüttel",
+    "Sam James"
+   ],
+   "url": "https://archive.fosdem.org/2026/schedule/event/9GLCAE-the_saga_of_official_binary_packages_for_gentoo_linux/",
+   "video": "https://video.fosdem.org/2026/ub2147/9GLCAE-the_saga_of_official_binary_packages_for_gentoo_linux.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2026/events/attachments/9GLCAE-the_saga_of_official_binary_packages_for_gentoo_linux/slides/267479/fosdem-20_tl3yf4j.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-01",
+   "start": "13:30",
+   "end": "13:55",
+   "room": "UB2.147",
+   "title": "CentOS MythBusters",
+   "subtitle": "",
+   "speakers": [
+    "Carl George"
+   ],
+   "url": "https://archive.fosdem.org/2026/schedule/event/8WES7N-centos-mythbusters/",
+   "video": "https://video.fosdem.org/2026/ub2147/8WES7N-centos-mythbusters.mp4",
+   "slides": []
+  },
+  {
+   "date": "2026-02-01",
+   "start": "14:00",
+   "end": "14:25",
+   "room": "UB2.147",
+   "title": "Distributing Rust in RPMs for fun (relatively speaking) and profit",
+   "subtitle": "",
+   "speakers": [
+    "Fabio Valentini"
+   ],
+   "url": "https://archive.fosdem.org/2026/schedule/event/HZFHZV-distributing-rust-in-rpms-for-fun-and-profit/",
+   "video": "https://video.fosdem.org/2026/ub2147/HZFHZV-distributing-rust-in-rpms-for-fun-and-profit.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2026/events/attachments/HZFHZV-distributing-rust-in-rpms-for-fun-and-profit/slides/267551/fosdem-20_p5hgcm9.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-01",
+   "start": "14:30",
+   "end": "14:55",
+   "room": "UB2.147",
+   "title": "The road ahead to post-quantum cryptography for Fedora",
+   "subtitle": "",
+   "speakers": [
+    "Clemens Lang"
+   ],
+   "url": "https://archive.fosdem.org/2026/schedule/event/SRTBX3-post-quantum-crypto-fedora/",
+   "video": "https://video.fosdem.org/2026/ub2147/SRTBX3-post-quantum-crypto-fedora.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2026/events/attachments/SRTBX3-post-quantum-crypto-fedora/slides/267591/2026-02-0_s3ct5vu.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-01",
+   "start": "15:00",
+   "end": "15:25",
+   "room": "UB2.147",
+   "title": "Error recovery at boot with MicroOS and systemd-bless-boot",
+   "subtitle": "",
+   "speakers": [
+    "Danilo Spinella"
+   ],
+   "url": "https://archive.fosdem.org/2026/schedule/event/VQQF8N-health-checker-bls/",
+   "video": "https://video.fosdem.org/2026/ub2147/VQQF8N-health-checker-bls.mp4",
+   "slides": []
+  },
+  {
+   "date": "2026-02-01",
+   "start": "15:30",
+   "end": "15:55",
+   "room": "UB2.147",
+   "title": "ParticleOS, from Fedora to Feast: Stirring Traditional Distros into Immutable Delights",
+   "subtitle": "",
+   "speakers": [
+    "Luca Boccassi"
+   ],
+   "url": "https://archive.fosdem.org/2026/schedule/event/DVVAV9-particle-os-from-trad-distro-to-immutable-image/",
+   "video": "https://video.fosdem.org/2026/ub2147/DVVAV9-particle-os-from-trad-distro-to-immutable-image.mp4",
+   "slides": [
+    {
+     "label": "Slides PDF",
+     "url": "https://archive.fosdem.org/2026/events/attachments/DVVAV9-particle-os-from-trad-distro-to-immutable-image/slides/267652/fosdem_20_tcaoshr.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-01",
+   "start": "16:00",
+   "end": "16:30",
+   "room": "UB2.147",
+   "title": "Forging Fedora Project’s Future With Forgejo",
+   "subtitle": "",
+   "speakers": [
+    "Akashdeep Dhar",
+    "Tomáš Hrčka"
+   ],
+   "url": "https://archive.fosdem.org/2026/schedule/event/A8XVNS-forging-fedora-projects-future-with-forgejo/",
+   "video": "https://video.fosdem.org/2026/ub2147/A8XVNS-forging-fedora-projects-future-with-forgejo.mp4",
+   "slides": []
+  },
+  {
+   "date": "2026-02-01",
+   "start": "16:30",
+   "end": "16:55",
+   "room": "UB2.147",
+   "title": "32 years of Debian: how a do-ocracy keeps evolving",
+   "subtitle": "",
+   "speakers": [
+    "Andreas Tille"
+   ],
+   "url": "https://archive.fosdem.org/2026/schedule/event/H3KFYZ-32_years_of_debian_how_a_do-ocracy_keeps_evolving/",
+   "video": "https://video.fosdem.org/2026/ub2147/H3KFYZ-32_years_of_debian_how_a_do-ocracy_keeps_evolving.mp4",
+   "slides": []
+  }
+ ],
+ "talk_count": 16,
+ "video_count": 15,
+ "slides_count": 7
+}

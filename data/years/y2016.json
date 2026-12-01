@@ -1,0 +1,398 @@
+{
+ "year": 2016,
+ "name": "Distributions devroom",
+ "format": "in person",
+ "dates": [
+  "2016-01-30",
+  "2016-01-31"
+ ],
+ "rooms": [
+  "K.4.201"
+ ],
+ "track_url": "https://archive.fosdem.org/2016/schedule/track/distributions/",
+ "cfp_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/ZJUVAIBDDR663N6HYGGMXTRJZJYGLBLL/",
+ "description": [],
+ "organizers": [
+  {
+   "name": "Karanbir Singh",
+   "source": "Call for participation",
+   "source_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/ZJUVAIBDDR663N6HYGGMXTRJZJYGLBLL/"
+  },
+  {
+   "name": "Brian Stinson",
+   "source": "Call for participation",
+   "source_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/ZJUVAIBDDR663N6HYGGMXTRJZJYGLBLL/"
+  },
+  {
+   "name": "Remy DeCausemaker",
+   "source": "Helped review proposals (devroom mailing list)",
+   "source_url": "https://lists.fosdem.org/hyperkitty/list/distributions-devroom@lists.fosdem.org/"
+  }
+ ],
+ "organizer_note": "",
+ "photos": [],
+ "talks": [
+  {
+   "date": "2016-01-30",
+   "start": "10:20",
+   "end": "10:50",
+   "room": "K.4.201",
+   "title": "Closing the  gap between Distros (devs) and their Users (ops)",
+   "subtitle": "",
+   "speakers": [
+    "Kris Buytaert"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/closing_the_gap_distros_and_users/",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2016-01-30",
+   "start": "11:00",
+   "end": "11:20",
+   "room": "K.4.201",
+   "title": "Distributions from the view of a package",
+   "subtitle": "",
+   "speakers": [
+    "Colin Charles"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/distributions_from_the_view_of_a_package/",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2016-01-30",
+   "start": "11:30",
+   "end": "11:50",
+   "room": "K.4.201",
+   "title": "Building Linux distribution packages with Docker",
+   "subtitle": "",
+   "speakers": [
+    "Bruno Cornec"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/building_linux_packages_with_docker/",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2016-01-30",
+   "start": "12:00",
+   "end": "12:20",
+   "room": "K.4.201",
+   "title": "Haiku's package management",
+   "subtitle": "Design and issues with ported software",
+   "speakers": [
+    "François Revol"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/haikus_package_management/",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2016-01-30",
+   "start": "12:30",
+   "end": "12:50",
+   "room": "K.4.201",
+   "title": "Introducing game-data-packager",
+   "subtitle": "A data-driven, cross-distro installer for commercial game assets.",
+   "speakers": [
+    "Alexandre Detiste"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/introducing_game_data_packager/",
+   "video": "https://video.fosdem.org/2016/k4201/introducing-game-data-packager.mp4",
+   "slides": []
+  },
+  {
+   "date": "2016-01-30",
+   "start": "13:00",
+   "end": "13:20",
+   "room": "K.4.201",
+   "title": "Homebrew - Things We Do Differently",
+   "subtitle": "Homebrew drastically varies from most other packages in a few ways. Come hear about which of these were good/bad/terrible ideas!",
+   "speakers": [
+    "Mike McQuaid"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/homebrew_things_we_do_differently/",
+   "video": "https://video.fosdem.org/2016/k4201/homebrew-things-we-do-differently.mp4",
+   "slides": []
+  },
+  {
+   "date": "2016-01-30",
+   "start": "13:30",
+   "end": "13:45",
+   "room": "K.4.201",
+   "title": "VirtualBox Guest Additions and Linux distributions",
+   "subtitle": "",
+   "speakers": [
+    "Michael Thayer"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/virtualbox_guest_additions/",
+   "video": "https://video.fosdem.org/2016/k4201/virtualbox-guest-additions-and-linux-distributions.mp4",
+   "slides": []
+  },
+  {
+   "date": "2016-01-30",
+   "start": "13:55",
+   "end": "14:15",
+   "room": "K.4.201",
+   "title": "A distro for industrial R&D to be released by Électricité De France",
+   "subtitle": "",
+   "speakers": [
+    "Alexis Bezverkhyy"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/distro_for_industrial_research_and_development/",
+   "video": "https://video.fosdem.org/2016/k4201/a-distro-for-industrial-r-d-to-be-released-by-electricite-de-france.mp4",
+   "slides": [
+    {
+     "label": "Slides",
+     "url": "http://fr.slideshare.net/AlexisBezverkhyy/scibian-a-distro-for-industrial-rd-and-engineering"
+    }
+   ]
+  },
+  {
+   "date": "2016-01-30",
+   "start": "14:15",
+   "end": "15:10",
+   "room": "K.4.201",
+   "title": "Lightning Talks",
+   "subtitle": "",
+   "speakers": [
+    "Brian Stinson"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/lightning_talks_1/",
+   "video": "https://video.fosdem.org/2016/k4201/lightning-talks.mp4",
+   "slides": []
+  },
+  {
+   "date": "2016-01-30",
+   "start": "15:30",
+   "end": "15:50",
+   "room": "K.4.201",
+   "title": "Where are your symbols, debuginfo and sources?",
+   "subtitle": "A package is more than a binary - make it observable",
+   "speakers": [
+    "Mark Wielaard"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/where_are_your_symbols_debuginfo_and_sources/",
+   "video": "https://video.fosdem.org/2016/k4201/where-are-your-symbols-debuginfo-and-sources.mp4",
+   "slides": []
+  },
+  {
+   "date": "2016-01-30",
+   "start": "16:00",
+   "end": "16:50",
+   "room": "K.4.201",
+   "title": "The story of a declarative & structured format for build and integration instructions",
+   "subtitle": "",
+   "speakers": [
+    "Sam Thursfield"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/format_for_build_and_integration_instructions/",
+   "video": "https://video.fosdem.org/2016/k4201/the-story-of-a-declarative-structured-format-for-build-and-integration-instructions.mp4",
+   "slides": []
+  },
+  {
+   "date": "2016-01-30",
+   "start": "17:00",
+   "end": "17:15",
+   "room": "K.4.201",
+   "title": "Do Software Collections still matter?",
+   "subtitle": "With containers, unikernels, and all the new hotness?",
+   "speakers": [
+    "Langdon White"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/do_software_collections_matter/",
+   "video": "https://video.fosdem.org/2016/k4201/do-software-collections-still-matter.mp4",
+   "slides": []
+  },
+  {
+   "date": "2016-01-30",
+   "start": "17:30",
+   "end": "18:20",
+   "room": "K.4.201",
+   "title": "Reproducible and Customizable Deployments with GNU Guix",
+   "subtitle": "Why \"app bundles\" get it wrong",
+   "speakers": [
+    "Ludovic Courtès"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/deployments_with_gnu_guix/",
+   "video": "https://video.fosdem.org/2016/k4201/reproducible-and-customizable-deployments-with-gnu-guix.mp4",
+   "slides": []
+  },
+  {
+   "date": "2016-01-31",
+   "start": "10:00",
+   "end": "10:20",
+   "room": "K.4.201",
+   "title": "The State of Linux Distributions",
+   "subtitle": "Where do Distributions Stand in the Brave New World?",
+   "speakers": [
+    "Joe Brockmeier"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/distros_state/",
+   "video": "https://video.fosdem.org/2016/k4201/the-state-of-linux-distributions.mp4",
+   "slides": []
+  },
+  {
+   "date": "2016-01-31",
+   "start": "10:30",
+   "end": "11:15",
+   "room": "K.4.201",
+   "title": "Standardising booting on armv7",
+   "subtitle": "Making u-boot useful and simple to use",
+   "speakers": [
+    "Dennis Gilmore"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/armv7_booting/",
+   "video": "https://video.fosdem.org/2016/k4201/standardising-booting-on-armv7.mp4",
+   "slides": []
+  },
+  {
+   "date": "2016-01-31",
+   "start": "11:30",
+   "end": "12:20",
+   "room": "K.4.201",
+   "title": "CANCELLED: Cockpit: Discoverable Linux Servers",
+   "subtitle": "",
+   "speakers": [
+    "Stef Walter"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/cockpit_discoverable_linux_servers/",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2016-01-31",
+   "start": "12:30",
+   "end": "12:50",
+   "room": "K.4.201",
+   "title": "The Fedora Project By the Numbers:",
+   "subtitle": "Storytelling with Metrics and Data",
+   "speakers": [
+    "Remy DeCausemaker"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/fedora_by_the_numbers/",
+   "video": "https://video.fosdem.org/2016/k4201/the-fedora-project-by-the-numbers.mp4",
+   "slides": []
+  },
+  {
+   "date": "2016-01-31",
+   "start": "13:00",
+   "end": "13:20",
+   "room": "K.4.201",
+   "title": "The Universal System Description",
+   "subtitle": "How to keep track of different Linux systems without dying in the process",
+   "speakers": [
+    "Mauro Morales"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/universal_system_description/",
+   "video": "https://video.fosdem.org/2016/k4201/the-universal-system-description.mp4",
+   "slides": []
+  },
+  {
+   "date": "2016-01-31",
+   "start": "13:30",
+   "end": "13:50",
+   "room": "K.4.201",
+   "title": "The CentOS CI: A getting started guide",
+   "subtitle": "",
+   "speakers": [
+    "Dusty Mabe"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/centos_ci_getting_started/",
+   "video": "https://video.fosdem.org/2016/k4201/the-centos-ci-a-getting-started-guide.mp4",
+   "slides": []
+  },
+  {
+   "date": "2016-01-31",
+   "start": "13:55",
+   "end": "14:10",
+   "room": "K.4.201",
+   "title": "SUSE Studio: What's new and where we are heading",
+   "subtitle": "Building and running Linux appliances on the web",
+   "speakers": [
+    "Jan Krupa"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/suse_studio/",
+   "video": "https://video.fosdem.org/2016/k4201/suse-studio-whats-new-and-where-we-are-heading.mp4",
+   "slides": []
+  },
+  {
+   "date": "2016-01-31",
+   "start": "14:10",
+   "end": "14:30",
+   "room": "K.4.201",
+   "title": "CoreOS: A Linux distribution designed for application containers that scale",
+   "subtitle": "",
+   "speakers": [
+    "Brian 'redbeard' Harrington"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/coreos_linux_distribution/",
+   "video": "https://video.fosdem.org/2016/k4201/coreos-a-linux-distribution-designed-for-application-containers-that-scale.mp4",
+   "slides": []
+  },
+  {
+   "date": "2016-01-31",
+   "start": "14:30",
+   "end": "14:50",
+   "room": "K.4.201",
+   "title": "Free real-time communications for free software communities",
+   "subtitle": "How RTC can improve collaboration and long term participation",
+   "speakers": [
+    "Iain Learmonth (irl)",
+    "Harsh Daftary"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/free_rtc_for_free_software_communities/",
+   "video": "https://video.fosdem.org/2016/k4201/free-real-time-communications-for-free-software-communities.mp4",
+   "slides": []
+  },
+  {
+   "date": "2016-01-31",
+   "start": "14:50",
+   "end": "15:30",
+   "room": "K.4.201",
+   "title": "Lightning Talks",
+   "subtitle": "",
+   "speakers": [],
+   "url": "https://archive.fosdem.org/2016/schedule/event/lightning_talks_2/",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2016-01-31",
+   "start": "15:30",
+   "end": "16:20",
+   "room": "K.4.201",
+   "title": "State of arm64",
+   "subtitle": "What's broken on arm64?",
+   "speakers": [
+    "Wookey"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/state_of_arm64/",
+   "video": "https://video.fosdem.org/2016/k4201/state-of-arm64.mp4",
+   "slides": [
+    {
+     "label": "Slides",
+     "url": "http://wookware.org/talks/arm64state-fosdem2016/reveal/"
+    }
+   ]
+  },
+  {
+   "date": "2016-01-31",
+   "start": "16:30",
+   "end": "16:50",
+   "room": "K.4.201",
+   "title": "Wither EPEL?",
+   "subtitle": "Harvesting the next generation of software for the enterprise",
+   "speakers": [
+    "Karsten Wade"
+   ],
+   "url": "https://archive.fosdem.org/2016/schedule/event/whither_epel/",
+   "video": "https://video.fosdem.org/2016/k4201/wither-epel.mp4",
+   "slides": []
+  }
+ ],
+ "talk_count": 25,
+ "video_count": 19,
+ "slides_count": 2
+}

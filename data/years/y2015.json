@@ -1,0 +1,359 @@
+{
+ "year": 2015,
+ "name": "Distributions devroom",
+ "format": "in person",
+ "dates": [
+  "2015-01-31",
+  "2015-02-01"
+ ],
+ "rooms": [
+  "H.1302 (Depage)"
+ ],
+ "track_url": "https://archive.fosdem.org/2015/schedule/track/distributions/",
+ "cfp_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/WLNPXAYW4STCGFL4XB6DLMDDPP7SPR6U/",
+ "description": [],
+ "organizers": [
+  {
+   "name": "Andreas Thienemann",
+   "source": "Program committee named in the call for participation",
+   "source_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/WLNPXAYW4STCGFL4XB6DLMDDPP7SPR6U/"
+  },
+  {
+   "name": "Christoph Wickert",
+   "source": "Program committee named in the call for participation",
+   "source_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/WLNPXAYW4STCGFL4XB6DLMDDPP7SPR6U/"
+  },
+  {
+   "name": "Jim Perrin",
+   "source": "Program committee named in the call for participation",
+   "source_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/WLNPXAYW4STCGFL4XB6DLMDDPP7SPR6U/"
+  },
+  {
+   "name": "Rikki Endsley",
+   "source": "Program committee named in the call for participation",
+   "source_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/WLNPXAYW4STCGFL4XB6DLMDDPP7SPR6U/"
+  },
+  {
+   "name": "Robyn Bergeron",
+   "source": "Program committee named in the call for participation",
+   "source_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/WLNPXAYW4STCGFL4XB6DLMDDPP7SPR6U/"
+  }
+ ],
+ "organizer_note": "",
+ "photos": [],
+ "talks": [
+  {
+   "date": "2015-01-31",
+   "start": "10:30",
+   "end": "10:35",
+   "room": "H.1302 (Depage)",
+   "title": "Welcome to the Distributions Devroom",
+   "subtitle": "A short introduction to the room, the schedule and the team",
+   "speakers": [
+    "Andreas Thienemann"
+   ],
+   "url": "https://archive.fosdem.org/2015/schedule/event/welcome_to_the_distributions_devroom/",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2015-01-31",
+   "start": "10:35",
+   "end": "10:55",
+   "room": "H.1302 (Depage)",
+   "title": "From Debian-GIS to OSGeo live and back",
+   "subtitle": "",
+   "speakers": [
+    "Johan Van de Wauw"
+   ],
+   "url": "https://archive.fosdem.org/2015/schedule/event/from_debian_gis_to_osgeo_live_and_back/",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2015-01-31",
+   "start": "11:00",
+   "end": "11:50",
+   "room": "H.1302 (Depage)",
+   "title": "Nix, NixOS, NixOps",
+   "subtitle": "From Developing to Provisioning software",
+   "speakers": [
+    "Nicolas B. Pierron"
+   ],
+   "url": "https://archive.fosdem.org/2015/schedule/event/nix_nixos_nixops/",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2015-01-31",
+   "start": "12:00",
+   "end": "12:55",
+   "room": "H.1302 (Depage)",
+   "title": "Upstream Downstream",
+   "subtitle": "The relationship between developer and package maintainer",
+   "speakers": [
+    "Norvald H. Ryeng"
+   ],
+   "url": "https://archive.fosdem.org/2015/schedule/event/upstream_downstream/",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2015-01-31",
+   "start": "13:00",
+   "end": "13:55",
+   "room": "H.1302 (Depage)",
+   "title": "How CoreOS is built, modified, and updated",
+   "subtitle": "From repo sync to Omaha.",
+   "speakers": [
+    "Brian 'redbeard' Harrington"
+   ],
+   "url": "https://archive.fosdem.org/2015/schedule/event/how_coreos_is_built,_modified,_and_updated/",
+   "video": "https://video.fosdem.org/2015/devroom-distributions/how_coreos_is_built,_modified,_and_updated.mp4",
+   "slides": []
+  },
+  {
+   "date": "2015-01-31",
+   "start": "14:00",
+   "end": "14:55",
+   "room": "H.1302 (Depage)",
+   "title": "Are distributions really boring and a solved problem?",
+   "subtitle": "",
+   "speakers": [
+    "Lucas Nussbaum"
+   ],
+   "url": "https://archive.fosdem.org/2015/schedule/event/distributions_boring_solved_problem/",
+   "video": "https://video.fosdem.org/2015/devroom-distributions/distributions_boring_solved_problem.mp4",
+   "slides": []
+  },
+  {
+   "date": "2015-01-31",
+   "start": "15:00",
+   "end": "15:45",
+   "room": "H.1302 (Depage)",
+   "title": "The Emacs of Distros",
+   "subtitle": "How GNU Guix Seeks to Empower Users",
+   "speakers": [
+    "Ludovic Courtès"
+   ],
+   "url": "https://archive.fosdem.org/2015/schedule/event/the_emacs_of_distros/",
+   "video": "https://video.fosdem.org/2015/devroom-distributions/the_emacs_of_distros.mp4",
+   "slides": []
+  },
+  {
+   "date": "2015-01-31",
+   "start": "15:50",
+   "end": "16:30",
+   "room": "H.1302 (Depage)",
+   "title": "CentOS: Community build service and infrastructure.",
+   "subtitle": "Leveraging existing tools and build workflows for RPM distribution.",
+   "speakers": [
+    "Thomas Oulevey"
+   ],
+   "url": "https://archive.fosdem.org/2015/schedule/event/_centos:_community_build_service_and_infrastructure/",
+   "video": "https://video.fosdem.org/2015/devroom-distributions/centos:_community_build_service_and_infrastructure.mp4",
+   "slides": []
+  },
+  {
+   "date": "2015-01-31",
+   "start": "16:35",
+   "end": "17:05",
+   "room": "H.1302 (Depage)",
+   "title": "Homebrew - The Good, Bad and Ugly of OSX Packaging",
+   "subtitle": "Some of the things that Homebrew does well, badly and the special challenges that OSX packagers need to deal with.",
+   "speakers": [
+    "Mike McQuaid"
+   ],
+   "url": "https://archive.fosdem.org/2015/schedule/event/homebrew_the_good,_bad_and_ugly_of_osx_packaging/",
+   "video": "https://video.fosdem.org/2015/devroom-distributions/homebrew_the_good,_bad_and_ugly_of_osx_packaging.mp4",
+   "slides": []
+  },
+  {
+   "date": "2015-01-31",
+   "start": "17:10",
+   "end": "18:00",
+   "room": "H.1302 (Depage)",
+   "title": "Get more people intrested in your distros users group.",
+   "subtitle": "Advice from someone who has tried, failed and tried again.",
+   "speakers": [
+    "Philip Ballew"
+   ],
+   "url": "https://archive.fosdem.org/2015/schedule/event/get_more_people_intrested_in_your_distros_users_group/",
+   "video": "https://video.fosdem.org/2015/devroom-distributions/get_more_people_interested_in_your_distros_users_group.mp4",
+   "slides": []
+  },
+  {
+   "date": "2015-01-31",
+   "start": "18:05",
+   "end": "18:55",
+   "room": "H.1302 (Depage)",
+   "title": "Providing an LTS distro with Gentoo Prefix",
+   "subtitle": "at Salomon Automation GmbH - a case study.",
+   "speakers": [
+    "Michael Haubenwallner"
+   ],
+   "url": "https://archive.fosdem.org/2015/schedule/event/providing_an_lts_distro_with_gentoo_prefix/",
+   "video": "https://video.fosdem.org/2015/devroom-distributions/providing_an_lts_distro_with_gentoo_prefix.mp4",
+   "slides": []
+  },
+  {
+   "date": "2015-01-31",
+   "start": "18:55",
+   "end": "19:00",
+   "room": "H.1302 (Depage)",
+   "title": "See you tomorrow",
+   "subtitle": "Closing remarks for the first day of the Distributions Devroom",
+   "speakers": [
+    "Andreas Thienemann"
+   ],
+   "url": "https://archive.fosdem.org/2015/schedule/event/see_you_tomorrow/",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2015-02-01",
+   "start": "09:00",
+   "end": "09:55",
+   "room": "H.1302 (Depage)",
+   "title": "Supporting accessibility in your distribution",
+   "subtitle": "",
+   "speakers": [
+    "Samuel Thibault"
+   ],
+   "url": "https://archive.fosdem.org/2015/schedule/event/supporting_accessibility_in_your_distribution/",
+   "video": "https://video.fosdem.org/2015/devroom-distributions/supporting_accessibility_in_your_distribution__PARTIAL_AUDIO.mp4",
+   "slides": []
+  },
+  {
+   "date": "2015-02-01",
+   "start": "10:00",
+   "end": "10:30",
+   "room": "H.1302 (Depage)",
+   "title": "SCL for bleeding edge stacks on enterprise",
+   "subtitle": "Find out how to deliver bleeding edge, flexible development stacks on stable enterprise platform using Software Collections",
+   "speakers": [
+    "Honza Horak"
+   ],
+   "url": "https://archive.fosdem.org/2015/schedule/event/scl_for_bleeding_edge_stacks_on_enterprise/",
+   "video": "https://video.fosdem.org/2015/devroom-distributions/scl_for_bleeding_edge_stacks_on_enterprise.mp4",
+   "slides": []
+  },
+  {
+   "date": "2015-02-01",
+   "start": "10:35",
+   "end": "11:25",
+   "room": "H.1302 (Depage)",
+   "title": "The Tumbleweed Factory",
+   "subtitle": "from an unstable development branch to a fully rolling binary distro",
+   "speakers": [
+    "Stephan Kulow"
+   ],
+   "url": "https://archive.fosdem.org/2015/schedule/event/the_tumbleweed_factory/",
+   "video": "https://video.fosdem.org/2015/devroom-distributions/the_tumbleweed_factory.mp4",
+   "slides": []
+  },
+  {
+   "date": "2015-02-01",
+   "start": "11:30",
+   "end": "12:25",
+   "room": "H.1302 (Depage)",
+   "title": "What's new in systemd, 2015 Edition",
+   "subtitle": "What's new in the systemd world, and what's coming next",
+   "speakers": [
+    "Lennart Poettering"
+   ],
+   "url": "https://archive.fosdem.org/2015/schedule/event/whats_new_in_systemd,_2015_edition/",
+   "video": "https://video.fosdem.org/2015/devroom-distributions/whats_new_in_systemd,_2015_edition__CAM_ONLY.mp4",
+   "slides": []
+  },
+  {
+   "date": "2015-02-01",
+   "start": "12:30",
+   "end": "13:20",
+   "room": "H.1302 (Depage)",
+   "title": "Retooling Fedora",
+   "subtitle": "A Retrospective on Fedora 21 (and looking to 22)",
+   "speakers": [
+    "Stephen Gallagher",
+    "Matthew Miller"
+   ],
+   "url": "https://archive.fosdem.org/2015/schedule/event/retooling_fedora/",
+   "video": "https://video.fosdem.org/2015/devroom-distributions/retooling_fedora.mp4",
+   "slides": []
+  },
+  {
+   "date": "2015-02-01",
+   "start": "13:25",
+   "end": "13:55",
+   "room": "H.1302 (Depage)",
+   "title": "Openstack on Fedora & CentOS",
+   "subtitle": "",
+   "speakers": [
+    "Haïkel Guémar"
+   ],
+   "url": "https://archive.fosdem.org/2015/schedule/event/openstack_on_fedora_&_centos/",
+   "video": "",
+   "slides": []
+  },
+  {
+   "date": "2015-02-01",
+   "start": "14:00",
+   "end": "14:45",
+   "room": "H.1302 (Depage)",
+   "title": "Can Distros Make the Link? Let's Package the Customizable, Free Software Web of the Future!",
+   "subtitle": "",
+   "speakers": [
+    "Deb Nicholson"
+   ],
+   "url": "https://archive.fosdem.org/2015/schedule/event/can_distros_make_the_link%3F_lets_package_the_customizable,_free_software_web_of_the_future!_/",
+   "video": "https://video.fosdem.org/2015/devroom-distributions/can_distros_make_the_link%3F_lets_package_the_customizable,_free_software_web_of_the_future!_.mp4",
+   "slides": []
+  },
+  {
+   "date": "2015-02-01",
+   "start": "14:50",
+   "end": "15:35",
+   "room": "H.1302 (Depage)",
+   "title": "CentOS (community) Infra revealed",
+   "subtitle": "aka the joy of running on donated machines",
+   "speakers": [
+    "Fabian Arrotin"
+   ],
+   "url": "https://archive.fosdem.org/2015/schedule/event/centos_community_infra_revealed/",
+   "video": "https://video.fosdem.org/2015/devroom-distributions/centos_community_infra_revealed.mp4",
+   "slides": []
+  },
+  {
+   "date": "2015-02-01",
+   "start": "15:40",
+   "end": "16:10",
+   "room": "H.1302 (Depage)",
+   "title": "Live atomic updates",
+   "subtitle": "Installing new software without the need for packages or a reboot",
+   "speakers": [
+    "Richard Maw"
+   ],
+   "url": "https://archive.fosdem.org/2015/schedule/event/live_atomic_updates/",
+   "video": "https://video.fosdem.org/2015/devroom-distributions/live_atomic_updates.mp4",
+   "slides": []
+  },
+  {
+   "date": "2015-02-01",
+   "start": "16:15",
+   "end": "17:00",
+   "room": "H.1302 (Depage)",
+   "title": "The CentOS Storage SIG and GlusterFS",
+   "subtitle": "Challenges, solutions and how GlusterFS is fitting in Storage SIG",
+   "speakers": [
+    "Kaleb Keithley",
+    "Lalatendu Mohanty"
+   ],
+   "url": "https://archive.fosdem.org/2015/schedule/event/the_centos_storage_sig_and_glusterfs/",
+   "video": "https://video.fosdem.org/2015/devroom-distributions/the_centos_storage_sig_and_glusterfs.mp4",
+   "slides": []
+  }
+ ],
+ "talk_count": 22,
+ "video_count": 16,
+ "slides_count": 0
+}
