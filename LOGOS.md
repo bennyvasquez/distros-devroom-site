@@ -8,7 +8,7 @@ Every SVG was cleaned before it was added: editor data, metadata, scripts and ex
 
 ## What's shown and where it came from
 
-"Terms" links to the license or trademark guidelines we checked. Where they were unclear, we decided to show the logo anyway, because the site only uses it to identify the project. If you represent a project and want its logo changed or removed, please open an issue or email the mailing list.
+"Terms" links to the license or trademark guidelines we checked. Where they were unclear, we decided to show the logo anyway, because the site only uses it to identify the project. If you represent a project and want its logo changed or removed, please open an issue on this repository.
 
 | Distribution | Logo versions (year in use from) | Source | Terms | Credit or condition |
 | --- | --- | --- | --- | --- |

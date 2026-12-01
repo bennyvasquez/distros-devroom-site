@@ -54,7 +54,7 @@
         {{ $names := slice }}{{ range . }}{{ $names = $names | append .name }}{{ end }}
         <p>{{ if eq (len $names) 2 }}{{ delimit $names " and " }}{{ else }}{{ delimit $names ", " ", and " }}{{ end }}</p>
         {{ end }}
-        {{ with $y.organizer_note }}<p class="note">{{ . }} If you know more, <a href="mailto:{{ site.Params.mailingListAddress }}">please let us know</a>.</p>{{ end }}
+        {{ with $y.organizer_note }}<p class="note">{{ . }} If you know more, <a href="{{ site.Params.sourceRepo }}/issues/new/choose">please open an issue</a>.</p>{{ end }}
       </div>
       <div class="year-people-col">
         <h2>Distros this year</h2>

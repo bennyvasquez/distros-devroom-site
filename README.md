@@ -8,7 +8,7 @@ This site is run by the devroom organizers. It isn't an official FOSDEM website.
 
 ## Known gaps
 
-These are the places where the site is missing something we know about. If you can fill one in, a pull request or a note to the mailing list is welcome.
+These are the places where the site is missing something we know about. If you can fill one in, please open an issue or a pull request on this repository.
 
 - **Coordinators:** the 2010 FOSDEM page lists the participating projects but not the coordinators, so that year has none listed. The 2021 list has only Vipul Siddharth, who sent the call for proposals, and the 2025 list may be missing people.
 - **2011 recordings:** video.fosdem.org has no recordings from this devroom for 2011.

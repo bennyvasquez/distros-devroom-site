@@ -2,6 +2,6 @@
   <div class="wrap">
     <p>This is a community site run by the Distributions devroom organizers. It isn't an official FOSDEM website. For everything about the conference itself, visit <a href="https://fosdem.org/">fosdem.org</a>.</p>
     <p>Schedules, speaker names, and video links come from the <a href="https://archive.fosdem.org/">FOSDEM archive</a>. FOSDEM publishes its recordings under the <a href="https://creativecommons.org/licenses/by/2.0/be/deed.en">CC BY 2.0 BE</a> license. Photos are credited where they appear.</p>
-    <p>Questions or corrections? Email <a href="mailto:{{ site.Params.mailingListAddress }}">{{ site.Params.mailingListAddress }}</a>.{{ with site.Params.sourceRepo }} The source for this site is <a href="{{ . }}">on GitHub</a>.{{ end }}</p>
+    {{ with site.Params.sourceRepo }}<p>Questions or corrections about this site? <a href="{{ . }}/issues/new/choose">Open an issue on GitHub</a>, where the <a href="{{ . }}">source for this site</a> lives. For the devroom itself, use the <a href="{{ site.Params.mailingList }}">mailing list</a>.</p>{{ end }}
   </div>
 </footer>
