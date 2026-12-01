@@ -44,9 +44,9 @@
     </ul>
   </article>
 
-  <aside class="sidebar" aria-label="Important dates">
+  <aside class="sidebar" aria-label="Important {{ $cur.year }} dates">
     <section class="panel">
-      <h2 class="panel-title">Important dates</h2>
+      <h2 class="panel-title">Important {{ $cur.year }} dates</h2>
       <p class="panel-sub">{{ $cur.edition }}, {{ $cur.event_dates }}</p>
       <ol class="dates">
         {{ range $cur.dates }}
@@ -65,7 +65,7 @@
         <li><a href="{{ site.Params.matrixSpace }}">FOSDEM Matrix space</a></li>
       </ul>
     </section>
-    {{ with index site.Data.years (printf "y%v" $cur.organizers_year) }}
+    {{ with index site.Data.years (printf "y%v" $cur.year) }}
     <section class="panel">
       <h2 class="panel-title">{{ .year }} organizers</h2>
       <ul class="plain">{{ range .organizers }}<li>{{ .name }}</li>{{ end }}</ul>

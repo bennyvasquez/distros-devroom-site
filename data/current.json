@@ -15,7 +15,7 @@
     { "date": "2026-12-07", "label": "Schedule published" },
     { "date": "2027-01-31", "label": "Distributions devroom, Sunday morning" }
   ],
-  "organizers_year": 2027,
+  "year": 2027,
   "hero": {
     "src": "images/2026/full-room.jpg",
     "width": 2400,

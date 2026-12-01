@@ -44,7 +44,7 @@ Each year also needs a small page file at `content/history/YYYY.md` with the yea
 
 1. Copy `content/history/2027.md` to the new year and change the year.
 2. Copy `data/years/y2027.json` to the new year. Set `"upcoming": true`, fill in the organizers, and leave `talks` empty until the schedule is published.
-3. Update `data/current.json` with the new dates and call for proposals link, and set `organizers_year` to the new year so the home page shows the new organizers. If you have a newer photo for the home page header, change `hero` too (its file, size, alt text, caption, credit, and license).
+3. Update `data/current.json` with the new dates and call for proposals link, and set `year` to the new year. The home page uses it in the "Important dates" heading and to pick which organizers to show. If you have a newer photo for the home page header, change `hero` too (its file, size, alt text, caption, credit, and license).
 4. Once FOSDEM publishes the devroom page, set `track_url`. After FOSDEM, fill in the talks from the FOSDEM schedule export (`https://fosdem.org/YYYY/schedule/xml`), remove `"upcoming"`, and add photos with credits.
 
 Each talk looks like this:
