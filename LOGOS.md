@@ -12,7 +12,7 @@ Every SVG was cleaned before it was added: editor data, metadata, scripts and ex
 
 | Distribution | Logo versions (year in use from) | Source | Terms | Credit or condition |
 | --- | --- | --- | --- | --- |
-| AlmaLinux OS | 2021 | [2021](https://almalinux.org/images/icon.svg) | [Allowed](https://almalinux.org/p/the-almalinux-os-trademark-usage-policy) |  |
+| AlmaLinux OS | 2021 | [2021](https://almalinux.org/branding/Almalinux-logo-v2.svg) | [Allowed](https://almalinux.org/p/the-almalinux-os-trademark-usage-policy) |  |
 | Alpine Linux | 2010, 2014 | [2010](https://web.archive.org/web/20140703235344id_/http://alpinelinux.org/sites/all/themes/alpinelinux/logo.png), [2014](https://alpinelinux.org/alpinelinux-logo.svg) | [Unclear](https://alpinelinux.org/about/) |  |
 | ALT Linux | 2010 | [2010](https://web.archive.org/web/20120814052423id_/http://www.altlinux.org/images/c/c5/Logo_alt_company.png) | [Unclear](https://web.archive.org/web/20120309074032/http://www.altlinux.org/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF%D1%8B) |  |
 | Apertis | 2020 | [2020](https://gitlab.apertis.org/docs/apertis-website/-/raw/master/static/images/apertis_logo.svg) | [Unclear](https://gitlab.apertis.org/docs/apertis-website) | If the repo licence is taken to cover the logo: Apertis, CC BY-SA 4.0 |
