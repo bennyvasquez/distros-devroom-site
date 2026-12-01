@@ -3,7 +3,7 @@
 <div class="wrap history">
   {{ partial "year-nav.html" (dict "current" "before-2010") }}
   <article class="content">
-    {{ $b := site.Data.before2010 }}
+    {{ $b := hugo.Data.before2010 }}
     <h1>Before 2010</h1>
     <p>{{ $b.intro }}</p>
     <ul class="plain spaced">
@@ -14,7 +14,7 @@
   </article>
 </div>
 {{ else }}
-{{ $y := index site.Data.years (printf "y%v" .Params.year) }}
+{{ $y := index hugo.Data.years (printf "y%v" .Params.year) }}
 <div class="wrap history">
   {{ partial "year-nav.html" (dict "current" (string $y.year)) }}
   <article class="content">

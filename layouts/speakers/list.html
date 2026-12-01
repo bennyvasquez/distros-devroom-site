@@ -6,14 +6,14 @@
 */}}
 {{ $people := dict }}
 {{ $allNames := slice }}
-{{ range sort site.Data.years "year" }}
+{{ range sort hugo.Data.years "year" }}
   {{ $year := .year }}
   {{ range .talks }}
     {{ range .speakers }}
       {{ $name := . }}
       {{ $allNames = $allNames | append $name }}
       {{ $key := $name }}
-      {{ range site.Data.speaker_groups.groups }}{{ if in . $name }}{{ $key = index . 0 }}{{ end }}{{ end }}
+      {{ range hugo.Data.speaker_groups.groups }}{{ if in . $name }}{{ $key = index . 0 }}{{ end }}{{ end }}
       {{ $p := index $people $key | default (dict "sort" (lower $name) "names" slice "years" slice "talks" 0) }}
       {{ $names := $p.names }}{{ if not (in $names $name) }}{{ $names = $names | append $name }}{{ end }}
       {{ $years := $p.years }}{{ if not (in $years $year) }}{{ $years = $years | append $year }}{{ end }}
@@ -23,11 +23,11 @@
 {{ end }}
 {{ $list := slice }}{{ range $people }}{{ $list = $list | append . }}{{ end }}
 {{/* Stop the build if a profile link entry has a mistake, so it never reaches the live site. */}}
-{{ range site.Data.speaker_links.speakers }}
+{{ range hugo.Data.speaker_links.speakers }}
   {{ $who := .name }}
   {{ if not (in $allNames $who) }}{{ errorf "data/speaker_links.json: %q isn't a speaker name on the site. Copy the name exactly as the speakers page shows it." $who }}{{ end }}
   {{ range .links }}
-    {{ if not (index site.Data.speaker_platforms .platform) }}{{ errorf "data/speaker_links.json: %q uses platform %q, which isn't in data/speaker_platforms.json." $who .platform }}{{ end }}
+    {{ if not (index hugo.Data.speaker_platforms .platform) }}{{ errorf "data/speaker_links.json: %q uses platform %q, which isn't in data/speaker_platforms.json." $who .platform }}{{ end }}
     {{ if not (hasPrefix .url "https://") }}{{ errorf "data/speaker_links.json: the %s link for %q must start with https://." .platform $who }}{{ end }}
   {{ end }}
 {{ end }}
@@ -44,10 +44,10 @@
         <tr data-name="{{ .sort }}" data-talks="{{ .talks }}">
           {{ $names := .names }}{{ $first := index $names 0 }}
           <th scope="row">{{ delimit $names ", " }}
-            {{- range site.Data.speaker_links.speakers }}{{ if in $names .name }}
+            {{- range hugo.Data.speaker_links.speakers }}{{ if in $names .name }}
             <span class="speaker-links">
               {{- range .links }}
-              {{- $label := (index site.Data.speaker_platforms .platform).label }}
+              {{- $label := (index hugo.Data.speaker_platforms .platform).label }}
               <a href="{{ .url }}" rel="nofollow noopener" title="{{ $label }}" aria-label="{{ if eq .platform "website" }}{{ $first }}'s website{{ else }}{{ $first }} on {{ $label }}{{ end }}">{{ partial (printf "icons/%s.html" .platform) . }}</a>
               {{- end }}
             </span>

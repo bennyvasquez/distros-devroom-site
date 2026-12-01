@@ -1,7 +1,7 @@
 {{ define "main" }}
-{{ $cur := site.Data.current }}
+{{ $cur := hugo.Data.current }}
 {{ $talks := 0 }}{{ $videos := 0 }}{{ $editions := 0 }}
-{{ range site.Data.years }}{{ if not .upcoming }}{{ $talks = add $talks .talk_count }}{{ $videos = add $videos .video_count }}{{ $editions = add $editions 1 }}{{ end }}{{ end }}
+{{ range hugo.Data.years }}{{ if not .upcoming }}{{ $talks = add $talks .talk_count }}{{ $videos = add $videos .video_count }}{{ $editions = add $editions 1 }}{{ end }}{{ end }}
 <section class="hero">
   <img src="{{ $cur.hero.src | relURL }}" alt="{{ $cur.hero.alt }}" width="{{ $cur.hero.width }}" height="{{ $cur.hero.height }}">
   <div class="hero-text wrap">
@@ -65,7 +65,7 @@
         <li><a href="{{ site.Params.matrixSpace }}">FOSDEM Matrix space</a></li>
       </ul>
     </section>
-    {{ with index site.Data.years (printf "y%v" $cur.year) }}
+    {{ with index hugo.Data.years (printf "y%v" $cur.year) }}
     <section class="panel">
       <h2 class="panel-title">{{ .year }} organizers</h2>
       <ul class="plain">{{ range .organizers }}<li>{{ .name }}</li>{{ end }}</ul>
