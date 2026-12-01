@@ -11,10 +11,14 @@ This site is run by the devroom organizers. It isn't an official FOSDEM website.
 Install Hugo (on a Mac, `brew install hugo`; on AlmaLinux and other Enterprise Linux systems, use the release binary from the [Hugo releases page](https://github.com/gohugoio/hugo/releases)), then run this from the repository root:
 
 ```
-hugo server
+./dev.sh
 ```
 
-Open http://localhost:1313/ to see the site. Hugo rebuilds the pages as you edit.
+Open http://localhost:1317/ to see the site. Hugo rebuilds the pages as you edit. The site uses port 1317 instead of Hugo's default 1313 so it can run next to other local Hugo sites. To use a different port, set `DEV_PORT` (for example, `DEV_PORT=1400 ./dev.sh`).
+
+The site is tested with Hugo 0.163.2, and the deploy workflow pins the same version. When you upgrade Hugo locally, update `HUGO_VERSION` in `.github/workflows/hugo.yml` to match.
+
+The site follows the reader's system light or dark setting until they pick one with the theme toggle. After that, their choice is saved in the browser.
 
 ## Deploy
 
@@ -26,7 +30,7 @@ Once the repository has a public URL, set `sourceRepo` in `hugo.toml` so the foo
 
 | What | File |
 | --- | --- |
-| Important dates, current call for proposals, and links on the home page | `data/current.json` |
+| Important dates, current call for proposals, links, header photo, and which year's organizers show on the home page | `data/current.json` |
 | One file per year: schedule, coordinators, description, photos | `data/years/yYYYY.json` |
 | The "Before 2010" page | `data/before2010.json` |
 | Mailing list, Matrix space, and other site-wide links | `hugo.toml` under `[params]` |
@@ -40,7 +44,7 @@ Each year also needs a small page file at `content/history/YYYY.md` with the yea
 
 1. Copy `content/history/2027.md` to the new year and change the year.
 2. Copy `data/years/y2027.json` to the new year. Set `"upcoming": true`, fill in the organizers, and leave `talks` empty until the schedule is published.
-3. Update `data/current.json` with the new dates and call for proposals link.
+3. Update `data/current.json` with the new dates and call for proposals link, and set `organizers_year` to the new year so the home page shows the new organizers. If you have a newer photo for the home page header, change `hero` too (its file, size, alt text, caption, credit, and license).
 4. Once FOSDEM publishes the devroom page, set `track_url`. After FOSDEM, fill in the talks from the FOSDEM schedule export (`https://fosdem.org/YYYY/schedule/xml`), remove `"upcoming"`, and add photos with credits.
 
 Each talk looks like this:
@@ -65,7 +69,7 @@ Each talk looks like this:
 - **Schedules (2012 to 2026):** FOSDEM's published schedule XML for each year on archive.fosdem.org. Talk links point to each event's page on the archive, and video links point to video.fosdem.org.
 - **Schedules (2010 and 2011):** the devroom pages on archive.fosdem.org, which predate the XML export. The 2010 video links come from video.fosdem.org. No 2011 recordings for this devroom are listed there.
 - **Devroom descriptions:** the description shown on each year's FOSDEM devroom page, which the [FOSDEM website repository](https://github.com/FOSDEM/website) also keeps from 2018 on.
-- **Coordinators:** calls for proposals on the FOSDEM mailing list, the devroom mailing list archive, the devroom's opening and closing remarks sessions, and the 2024 devroom proposal. Each name on the site links to its source.
+- **Coordinators:** calls for proposals on the FOSDEM mailing list, the devroom mailing list archive (the lists moved to a new server in 2026, so older messages can be harder to find), the devroom's opening and closing remarks sessions, and the 2024 devroom proposal. Each name on the site links to its source.
 - **Names:** speakers are listed under their current names where they've publicly changed them (for example, Justin Wheeler, formerly Justin W. Flory).
 
 The coordinator lists for 2010 and 2021, and possibly 2025, are incomplete. Corrections are welcome on the mailing list or as pull requests.

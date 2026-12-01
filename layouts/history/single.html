@@ -59,7 +59,7 @@
         {{ range . }}
         <figure>
           <img src="{{ .src | relURL }}" alt="{{ .alt }}" loading="lazy">
-          <figcaption>{{ .caption }}. Photo: {{ if .credit_url }}<a href="{{ .credit_url }}">{{ .credit }}</a>{{ else }}{{ .credit }}{{ end }}.</figcaption>
+          <figcaption>{{ .caption }}. Photo: {{ if .credit_url }}<a href="{{ .credit_url }}">{{ .credit }}</a>{{ else }}{{ .credit }}{{ end }}{{ $lu := .license_url }}{{ with .license }}, {{ if $lu }}<a href="{{ $lu }}">{{ . }}</a>{{ else }}{{ . }}{{ end }}{{ end }}.</figcaption>
         </figure>
         {{ end }}
       </div>

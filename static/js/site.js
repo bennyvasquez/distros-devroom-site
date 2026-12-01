@@ -18,6 +18,19 @@
   }
   label();
 
+  // Until the reader picks a theme with the toggle, follow their system setting as it changes.
+  if (window.matchMedia) {
+    var mq = window.matchMedia("(prefers-color-scheme: light)");
+    var follow = function (e) {
+      var saved = null;
+      try { saved = localStorage.getItem("theme"); } catch (err) {}
+      if (saved === "light" || saved === "dark") return;
+      root.setAttribute("data-theme", e.matches ? "light" : "dark");
+      label();
+    };
+    if (mq.addEventListener) { mq.addEventListener("change", follow); } else if (mq.addListener) { mq.addListener(follow); }
+  }
+
   // Mark dates that have passed, and the next one coming up, using the reader's clock.
   var today = new Date();
   today.setHours(0, 0, 0, 0);

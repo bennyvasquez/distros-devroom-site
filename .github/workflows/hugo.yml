@@ -19,8 +19,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      # Update this to a current Hugo release when convenient. Any extended or standard build from 0.139 onward works.
-      HUGO_VERSION: 0.139.0
+      # Keep this in step with the Hugo version you run locally, so the deployed build matches what you tested.
+      HUGO_VERSION: 0.163.2
     steps:
       - name: Install Hugo
         run: |

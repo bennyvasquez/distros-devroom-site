@@ -1,13 +1,13 @@
 # Photo permissions
 
-Every photo on the site is listed here with its source and permission status. Before a photo goes on the site, add a row. When permission is confirmed, update the status and the matching `license` field in `data/years/yYYYY.json`.
+Every photo on the site is listed here with its source and permission status. Before a photo goes on the site, add a row. When permission is confirmed, update the status and the matching `license` and `license_url` fields in `data/years/yYYYY.json` (and in `hero` in `data/current.json` if the photo is the home page header). The site shows the license next to each photo's credit.
 
 ## Photos on the site
 
 | Year | File | Shows | Source | Status |
 | --- | --- | --- | --- | --- |
-| 2026 | `static/images/2026/full-room.jpg` | A full room during the devroom (also the home page header) | Published in the AlmaLinux blog post "Today's the last day to submit a talk to the FOSDEM 2027 Distributions devroom" (30 Nov 2026) | Pending: confirm who took the photo and that the AlmaLinux OS Foundation is happy to share it |
-| 2026 | `static/images/2026/debian-talk.jpg` | A slide from "32 years of Debian: how a do-ocracy keeps evolving" | Same AlmaLinux blog post | Pending: same as above, and check that the speaker is comfortable with it |
+| 2026 | `static/images/2026/full-room.jpg` | A full room during the devroom (also the home page header) | Taken by benny Vasquez | Confirmed: benny Vasquez licenses it under CC BY 4.0 |
+| 2026 | `static/images/2026/debian-talk.jpg` | A slide from "32 years of Debian: how a do-ocracy keeps evolving" | Taken by benny Vasquez | Confirmed: benny Vasquez licenses it under CC BY 4.0 |
 
 ## Leads for other years
 

@@ -3,14 +3,14 @@
 {{ $talks := 0 }}{{ $videos := 0 }}{{ $editions := 0 }}
 {{ range site.Data.years }}{{ if not .upcoming }}{{ $talks = add $talks .talk_count }}{{ $videos = add $videos .video_count }}{{ $editions = add $editions 1 }}{{ end }}{{ end }}
 <section class="hero">
-  <img src="{{ "images/2026/full-room.jpg" | relURL }}" alt="A packed lecture hall facing a speaker and projector screen in the Distributions devroom at FOSDEM 2026" width="2400" height="1056">
+  <img src="{{ $cur.hero.src | relURL }}" alt="{{ $cur.hero.alt }}" width="{{ $cur.hero.width }}" height="{{ $cur.hero.height }}">
   <div class="hero-text wrap">
     <p class="kicker">{{ $cur.edition }} · Brussels</p>
     <h1>Distributions devroom</h1>
     <p class="lede">Where the people who build Linux distributions meet at FOSDEM to share what they've learned.</p>
   </div>
 </section>
-<p class="wrap hero-credit">Photo: the Distributions devroom at FOSDEM 2026, by the AlmaLinux OS Foundation.</p>
+{{ with $cur.hero }}<p class="wrap hero-credit">Photo: {{ .caption }}, by {{ .credit }}{{ with .license }}, {{ if $cur.hero.license_url }}<a href="{{ $cur.hero.license_url }}">{{ . }}</a>{{ else }}{{ . }}{{ end }}{{ end }}.</p>{{ end }}
 
 <div class="wrap layout">
   <article class="content">
@@ -65,9 +65,9 @@
         <li><a href="{{ site.Params.matrixSpace }}">FOSDEM Matrix space</a></li>
       </ul>
     </section>
-    {{ with index site.Data.years "y2027" }}
+    {{ with index site.Data.years (printf "y%v" $cur.organizers_year) }}
     <section class="panel">
-      <h2 class="panel-title">2027 organizers</h2>
+      <h2 class="panel-title">{{ .year }} organizers</h2>
       <ul class="plain">{{ range .organizers }}<li>{{ .name }}</li>{{ end }}</ul>
     </section>
     {{ end }}

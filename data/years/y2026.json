@@ -44,17 +44,17 @@
    "src": "images/2026/full-room.jpg",
    "alt": "A wide view of a packed lecture hall facing a speaker and projector screen in the Distributions devroom at FOSDEM 2026",
    "caption": "A full room for the Distributions devroom at FOSDEM 2026",
-   "credit": "AlmaLinux OS Foundation",
-   "credit_url": "https://almalinux.org/blog/2026-11-30-fosdem-2027-distros-devroom-last-call/",
-   "license": "Permission pending"
+   "credit": "benny Vasquez",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "src": "images/2026/debian-talk.jpg",
    "alt": "A projected slide reading 'What is the most important feature of a Debian Developer? Patience!' during a talk at FOSDEM 2026",
    "caption": "\"32 years of Debian: how a do-ocracy keeps evolving\" at FOSDEM 2026",
-   "credit": "AlmaLinux OS Foundation",
-   "credit_url": "https://almalinux.org/blog/2026-11-30-fosdem-2027-distros-devroom-last-call/",
-   "license": "Permission pending"
+   "credit": "benny Vasquez",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
   }
  ],
  "talks": [
