@@ -24,7 +24,7 @@
       <div><dt>Date</dt><dd>{{ range $i, $d := $y.dates }}{{ if $i }} and {{ end }}{{ time.Format "Monday 2 January 2006" $d }}{{ end }}</dd></div>
       <div><dt>Where</dt><dd>{{ if eq $y.format "online" }}Online, on FOSDEM's Matrix-based platform{{ else if $y.rooms }}ULB Campus Solbosch, {{ delimit $y.rooms " and " }}{{ else }}ULB Campus Solbosch, Brussels{{ end }}</dd></div>
       {{ if not $y.upcoming }}<div><dt>Sessions</dt><dd>{{ $y.talk_count }} ({{ $y.video_count }} recorded)</dd></div>{{ end }}
-      <div><dt>Sources</dt><dd>{{ with $y.track_url }}<a href="{{ . }}">FOSDEM devroom page</a>{{ end }}{{ with $y.cfp_url }}<a href="{{ . }}">Call for proposals</a>{{ end }}</dd></div>
+      <div><dt>Sources</dt><dd>{{ with $y.track_url }}<a href="{{ . }}">FOSDEM devroom page</a>{{ end }}{{ with $y.cfp_url }}<a href="{{ . }}">Call for proposals</a>{{ end }}{{ range $y.extra_sources }}<a href="{{ .url }}">{{ .label }}</a>{{ end }}</dd></div>
     </dl>
 
     {{ with $y.description }}
@@ -45,9 +45,8 @@
     <section>
       <h2>Coordinators</h2>
       {{ with $y.organizers }}
-      <ul class="people">
-        {{ range . }}<li><span class="person">{{ .name }}</span><span class="source">{{ if .source_url }}<a href="{{ .source_url }}">{{ .source }}</a>{{ else }}{{ .source }}{{ end }}</span></li>{{ end }}
-      </ul>
+      {{ $names := slice }}{{ range . }}{{ $names = $names | append .name }}{{ end }}
+      <p>{{ if eq (len $names) 2 }}{{ delimit $names " and " }}{{ else }}{{ delimit $names ", " ", and " }}{{ end }}</p>
       {{ end }}
       {{ with $y.organizer_note }}<p class="note">{{ . }} If you know more, <a href="mailto:{{ site.Params.mailingListAddress }}">please let us know</a>.</p>{{ end }}
     </section>

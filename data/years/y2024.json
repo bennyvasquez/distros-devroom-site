@@ -10,6 +10,12 @@
  ],
  "track_url": "https://archive.fosdem.org/2024/schedule/track/distributions/",
  "cfp_url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/BDFNPPKWCZM2KFK5ZTHNIUVH5EO2SFKD/",
+ "extra_sources": [
+  {
+   "label": "Devroom proposal",
+   "url": "https://hackmd.io/@fedora-mindshare/Bk7QOwEbp"
+  }
+ ],
  "description": [
   "Linux distributions are critical digital infrastructure in the 2020s. In addition to their relevance today, they are some of the oldest and most historic Free and Open Source Software communities still in existence. As the context of Linux distributions changes and evolves since their origin in 1991, they remain an important fixture in digital infrastructure.",
   "Linux distributions do important work in ensuring various versions of upstream software work well together and can co-exist. They are also often responsible for “de-vendoring” upstream software so that security fixes can be applied more quickly. Additionally, Linux distributions have become the centerpiece of other important infrastructure projects like containers and container orchestration software.",

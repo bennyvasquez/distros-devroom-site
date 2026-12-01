@@ -106,7 +106,7 @@ The platforms are: `website`, `mastodon`, `bluesky`, `github`, `gitlab`, `codebe
 - **Schedules (2012 to 2026):** FOSDEM's published schedule XML for each year on archive.fosdem.org. Talk links point to each event's page on the archive, and video links point to video.fosdem.org.
 - **Schedules (2010 and 2011):** the devroom pages on archive.fosdem.org, which predate the XML export. The 2010 video links come from video.fosdem.org. No 2011 recordings for this devroom are listed there.
 - **Devroom descriptions:** the description shown on each year's FOSDEM devroom page, which the [FOSDEM website repository](https://github.com/FOSDEM/website) also keeps from 2018 on.
-- **Coordinators:** calls for proposals on the FOSDEM mailing list, the devroom mailing list archive, the devroom's opening and closing remarks sessions, and the 2024 devroom proposal. Each name on the site links to its source.
+- **Coordinators:** calls for proposals on the FOSDEM mailing list, the devroom mailing list archive, the devroom's opening and closing remarks sessions, and the 2024 devroom proposal. Each year page lists its coordinators together and links the announcements under Sources. The `source` and `source_url` fields on each organizer in the year files record where each name came from, for maintainers; the site doesn't show them. To add a Sources link beyond the devroom page and call for proposals, add it to that year's `extra_sources` list (see `data/years/y2024.json`).
 - **Names:** speakers are listed under their current names where they've publicly changed them (for example, Justin Wheeler, formerly Justin W. Flory).
 
 The coordinator lists for 2010 and 2021, and possibly 2025, are incomplete. Corrections are welcome on the mailing list or as pull requests.
