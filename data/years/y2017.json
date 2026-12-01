@@ -38,7 +38,11 @@
    ],
    "url": "https://archive.fosdem.org/2017/schedule/event/how_i_learned_to_stop_worrying_and_love_tumbleweed/",
    "video": "https://video.fosdem.org/2017/K.4.601/how_i_learned_to_stop_worrying_and_love_tumbleweed.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "opensuse"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2017-02-04",
@@ -52,7 +56,9 @@
    ],
    "url": "https://archive.fosdem.org/2017/schedule/event/homebrew_getting_to_1/",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2017-02-04",
@@ -67,7 +73,11 @@
    ],
    "url": "https://archive.fosdem.org/2017/schedule/event/mageia_successes_and_lessons/",
    "video": "https://video.fosdem.org/2017/K.4.601/mageia_successes_and_lessons.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "mageia"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2017-02-04",
@@ -81,7 +91,12 @@
    ],
    "url": "https://archive.fosdem.org/2017/schedule/event/writing_open_source_documentation/",
    "video": "https://video.fosdem.org/2017/K.4.601/writing_open_source_documentation.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "sle",
+    "opensuse"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2017-02-04",
@@ -95,7 +110,9 @@
    ],
    "url": "https://archive.fosdem.org/2017/schedule/event/continuous_integration_with_obs/",
    "video": "https://video.fosdem.org/2017/K.4.601/continuous_integration_with_obs.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2017-02-04",
@@ -114,7 +131,11 @@
      "label": "Slides (archived copy)",
      "url": "https://web.archive.org/web/20210916205028/http://redhat.slides.com/mhuin/sf-continuous-delivery-for-rpm-distro?token=pI8PsUKn"
     }
-   ]
+   ],
+   "distributions": [
+    "centos"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2017-02-04",
@@ -129,7 +150,11 @@
    ],
    "url": "https://archive.fosdem.org/2017/schedule/event/modularity_and_generational_core/",
    "video": "https://video.fosdem.org/2017/K.4.601/modularity_and_generational_core.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "fedora"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2017-02-04",
@@ -143,7 +168,9 @@
    ],
    "url": "https://archive.fosdem.org/2017/schedule/event/transactional_update_with_btrfs/",
    "video": "https://video.fosdem.org/2017/K.4.601/transactional_update_with_btrfs.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2017-02-04",
@@ -157,7 +184,11 @@
    ],
    "url": "https://archive.fosdem.org/2017/schedule/event/building_a_distro_with_musl_libc/",
    "video": "https://video.fosdem.org/2017/K.4.601/building_a_distro_with_musl_libc.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "alpine"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2017-02-04",
@@ -171,7 +202,9 @@
    ],
    "url": "https://archive.fosdem.org/2017/schedule/event/deploying_npm_packages_with_nix/",
    "video": "https://video.fosdem.org/2017/K.4.601/deploying_npm_packages_with_nix.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2017-02-04",
@@ -185,7 +218,9 @@
    ],
    "url": "https://archive.fosdem.org/2017/schedule/event/distributions_from_the_view_of_a_package/",
    "video": "https://video.fosdem.org/2017/K.4.601/distributions_from_the_view_of_a_package.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2017-02-04",
@@ -199,7 +234,9 @@
    ],
    "url": "https://archive.fosdem.org/2017/schedule/event/source_code_are_we_not_forgetting_something/",
    "video": "https://video.fosdem.org/2017/K.4.601/source_code_are_we_not_forgetting_something.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2017-02-04",
@@ -213,7 +250,11 @@
    ],
    "url": "https://archive.fosdem.org/2017/schedule/event/generic_distro_iot/",
    "video": "https://video.fosdem.org/2017/K.4.601/generic_distro_iot.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "fedora"
+   ]
   }
  ],
  "talk_count": 13,

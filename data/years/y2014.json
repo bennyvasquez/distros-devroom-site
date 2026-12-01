@@ -34,7 +34,11 @@
    ],
    "url": "https://archive.fosdem.org/2014/schedule/event/reproducibledebian/",
    "video": "https://video.fosdem.org/2014/H1302_Depage/Saturday/Reproducible_Builds_for_Debian.webm",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "debian"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2014-02-01",
@@ -48,7 +52,11 @@
    ],
    "url": "https://archive.fosdem.org/2014/schedule/event/obsolete/",
    "video": "https://video.fosdem.org/2014/H1302_Depage/Saturday/Is_distributionlevel_package_management_obsolete.webm",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "gentoo"
+   ]
   },
   {
    "date": "2014-02-01",
@@ -62,7 +70,11 @@
    ],
    "url": "https://archive.fosdem.org/2014/schedule/event/braindamaged_desktop_linux/",
    "video": "https://video.fosdem.org/2014/H1302_Depage/Saturday/Do_you_have_to_be_brain_damaged_to_care_about_desktop_Linux.webm",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "ubuntu"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2014-02-01",
@@ -76,7 +88,9 @@
    ],
    "url": "https://archive.fosdem.org/2014/schedule/event/methodsapplications/",
    "video": "https://video.fosdem.org/2014/H1302_Depage/Saturday/A_Method_for_Distributing_Applications_Independent_from_the_Distro.webm",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2014-02-01",
@@ -90,7 +104,11 @@
    ],
    "url": "https://archive.fosdem.org/2014/schedule/event/centos/",
    "video": "https://video.fosdem.org/2014/H1302_Depage/Saturday/CentOS_Planning_for_Variants_and_the_Next_Chapter.webm",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "centos"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2014-02-01",
@@ -104,7 +122,11 @@
    ],
    "url": "https://archive.fosdem.org/2014/schedule/event/fednext/",
    "video": "https://video.fosdem.org/2014/H1302_Depage/Saturday/FedoraNEXT.webm",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "fedora"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2014-02-01",
@@ -118,7 +140,11 @@
    ],
    "url": "https://archive.fosdem.org/2014/schedule/event/debicancontribs/",
    "video": "https://video.fosdem.org/2014/H1302_Depage/Saturday/Debian_Contributors.webm",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "debian"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2014-02-02",
@@ -132,7 +158,12 @@
    ],
    "url": "https://archive.fosdem.org/2014/schedule/event/appstreamandlistaller/",
    "video": "https://video.fosdem.org/2014/H1302_Depage/Sunday/AppStream_Listaller.webm",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "debian",
+    "tanglu"
+   ]
   },
   {
    "date": "2014-02-02",
@@ -146,7 +177,9 @@
    ],
    "url": "https://archive.fosdem.org/2014/schedule/event/crossdistroauto/",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2014-02-02",
@@ -160,7 +193,11 @@
    ],
    "url": "https://archive.fosdem.org/2014/schedule/event/gnuguix/",
    "video": "https://video.fosdem.org/2014/H1302_Depage/Sunday/Growing_a_GNU_with_Guix.webm",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "guix"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2014-02-02",
@@ -174,7 +211,9 @@
    ],
    "url": "https://archive.fosdem.org/2014/schedule/event/devassistant/",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2014-02-02",
@@ -189,7 +228,12 @@
    ],
    "url": "https://archive.fosdem.org/2014/schedule/event/fedmsg/",
    "video": "https://video.fosdem.org/2014/H1302_Depage/Sunday/See_Your_Project_Pulse_in_RealTime_with_Fedmsg.webm",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "fedora",
+    "debian"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2014-02-02",
@@ -203,7 +247,9 @@
    ],
    "url": "https://archive.fosdem.org/2014/schedule/event/noncoders/",
    "video": "https://video.fosdem.org/2014/H1302_Depage/Sunday/NonCoders_Wanted.webm",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2014-02-02",
@@ -217,7 +263,9 @@
    ],
    "url": "https://archive.fosdem.org/2014/schedule/event/uefienemy/",
    "video": "https://video.fosdem.org/2014/H1302_Depage/Sunday/UEFI_is_not_your_enemy.webm",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2014-02-02",
@@ -231,7 +279,11 @@
    ],
    "url": "https://archive.fosdem.org/2014/schedule/event/ubuhelp/",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "ubuntu"
+   ],
+   "speaker_distributions": []
   }
  ],
  "talk_count": 15,

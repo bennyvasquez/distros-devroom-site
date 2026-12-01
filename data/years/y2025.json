@@ -47,7 +47,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-4644-boot-from-network-attached-devices-using-mkosi-initrd-or-why-systemd-distributions-should-really-start-considering-mkosi-initrd-/slides/238338/boot-from_UQv9hsF.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "opensuse"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2025-02-02",
@@ -66,7 +70,12 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-4763-flatcar-and-gentoo-sitting-in-a-tree-a-collaboration-of-distributions/slides/238382/Flatcar_a_dGJELLG.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "flatcar",
+    "gentoo"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2025-02-02",
@@ -86,7 +95,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-5570-rust-rpms-and-the-fine-art-of-dependency-bundling/slides/238412/Rust_RPM_zx58Cgq.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "fedora"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2025-02-02",
@@ -105,7 +118,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-6348-fedora-silverblue-with-disk-encryption-how-i-almost-lost-everything-but-gained-much-wisdom-side-story-bmaptool-and-ddrescue-why-one-should-never-ever-use-dd-/slides/238444/Fedora_Si_kkhJAM1.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "fedora"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2025-02-02",
@@ -125,7 +142,12 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-5794-packit-bridging-the-gap-between-fedora-and-opensuse/slides/238483/Packit_B_oR2EmO3.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "fedora",
+    "opensuse"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2025-02-02",
@@ -148,7 +170,11 @@
      "label": "Slides ODP",
      "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-5616-centos-stream-and-the-power-of-sigs-kde-hyperscale-and-beyond/slides/238512/2025-FOSD_Pn9EaaB.odp"
     }
-   ]
+   ],
+   "distributions": [
+    "centos"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2025-02-02",
@@ -167,7 +193,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-5472-from-manul-to-kitten-4-years-of-almalinux-development-evolution/slides/238553/AlmaLinux_t8Kr8yL.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "almalinux"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2025-02-02",
@@ -188,7 +218,12 @@
      "label": "Slides",
      "url": "https://reproducible-builds.org/_lfs/presentations/2025-02-02-a-tale-of-several-distros-joining-forces-for-a-common-goal-reproducible-builds/"
     }
-   ]
+   ],
+   "distributions": [
+    "archlinux",
+    "debian"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2025-02-02",
@@ -207,7 +242,12 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-6844-the-road-to-epel-10/slides/238616/the-road-_Ny3Et4L.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "centos",
+    "rhel"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2025-02-02",
@@ -226,7 +266,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-5895-being-different-takes-aeons-a-tale-of-the-endless-rc-/slides/238657/FOSDEM_20_LKnvG5s.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "opensuse"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2025-02-02",
@@ -245,7 +289,9 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-4805-how-to-push-your-testing-upstream/slides/238696/FOSDEM_25_T0tjR83.pdf"
     }
-   ]
+   ],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2025-02-02",
@@ -264,7 +310,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-6354-fixing-cves-on-debian-almost-everything-you-should-know-about-it/slides/238724/2025-02-0_mZJW2FM.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "debian"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2025-02-02",
@@ -283,7 +333,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-5517-enabling-architectural-features-in-debian-pac-and-bti-on-arm64/slides/238758/pacbti_ewVAVi0.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "debian"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2025-02-02",
@@ -303,7 +357,12 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-4398-rhino-linux-and-pacstall-towards-a-rolling-ubuntu/slides/238797/FOSDEM202_J6xbC0L.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "rhinolinux",
+    "ubuntu"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2025-02-02",
@@ -322,7 +381,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-6270-the-ubuntu-patch-pilot-program/slides/238828/patch-pil_gseAvO8.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "ubuntu"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2025-02-02",
@@ -341,7 +404,14 @@
      "label": "Slides",
      "url": "https://git.sr.ht/~whereiseveryone/fosdem2025"
     }
-   ]
+   ],
+   "distributions": [
+    "fedora",
+    "nixos",
+    "rde",
+    "vanillaos"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2025-02-02",
@@ -355,7 +425,9 @@
    ],
    "url": "https://archive.fosdem.org/2025/schedule/event/fosdem-2025-5671-cancelled-opensuse-engineering-stable-rolling-releases-with-obs-and-openqa/",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   }
  ],
  "talk_count": 17,

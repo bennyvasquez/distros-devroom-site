@@ -41,7 +41,13 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2021/schedule/event/developer_perspective_on_immutable_os/attachments/slides/4566/export/events/attachments/developer_perspective_on_immutable_os/slides/4566/User_Dev_Perspective_on_Immutable_OSes_Faggioli_FOSDEM21.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "opensuse",
+    "fedora",
+    "endless"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2021-02-06",
@@ -60,7 +66,9 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2021/schedule/event/homebrew_macos_bigsur_and_arm/attachments/slides/4426/export/events/attachments/homebrew_macos_bigsur_and_arm/slides/4426/Homebrew_macOS_Big_Sur_and_ARM.pdf"
     }
-   ]
+   ],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2021-02-06",
@@ -79,7 +87,12 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2021/schedule/event/openharmony_and_openmandriva/attachments/slides/4397/export/events/attachments/openharmony_and_openmandriva/slides/4397/openharmony_and_openmandriva.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "openmandriva",
+    "openharmony"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2021-02-06",
@@ -93,7 +106,11 @@
    ],
    "url": "https://archive.fosdem.org/2021/schedule/event/opensuse_microos/",
    "video": "https://video.fosdem.org/2021/D.distributions/opensuse_microos.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "opensuse"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2021-02-06",
@@ -112,7 +129,9 @@
      "label": "Slides PPTX",
      "url": "https://archive.fosdem.org/2021/schedule/event/public_database_as_a_service_for_open_source_distribution/attachments/slides/4655/export/events/attachments/public_database_as_a_service_for_open_source_distribution/slides/4655/FOSDEM_Feb2021_Why_Public_DBaaS_Ripe_for_Open_Source_Disruption.pptx"
     }
-   ]
+   ],
+   "distributions": [],
+   "speaker_distributions": []
   }
  ],
  "talk_count": 5,

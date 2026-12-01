@@ -51,6 +51,10 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2023/schedule/event/containerised_apps/attachments/slides/5896/export/events/attachments/containerised_apps/slides/5896/FOSDEM_2023_I_was_wrong.pdf"
     }
+   ],
+   "distributions": [],
+   "speaker_distributions": [
+    "opensuse"
    ]
   },
   {
@@ -65,7 +69,9 @@
    ],
    "url": "https://archive.fosdem.org/2023/schedule/event/rolling_release_spack/",
    "video": "https://video.fosdem.org/2023/UA2.114%20(Baudoux)/rolling_release_spack.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2023-02-05",
@@ -79,7 +85,11 @@
    ],
    "url": "https://archive.fosdem.org/2023/schedule/event/automation_debian/",
    "video": "https://video.fosdem.org/2023/UA2.114%20(Baudoux)/automation_debian.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "debian"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2023-02-05",
@@ -98,7 +108,13 @@
      "label": "Slides",
      "url": "https://archive.fosdem.org/2023/schedule/event/open_mainframe_project/attachments/slides/6006/export/events/attachments/open_mainframe_project/slides/6006/Presentation_slides"
     }
-   ]
+   ],
+   "distributions": [
+    "opensuse",
+    "fedora",
+    "debian"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2023-02-05",
@@ -121,7 +137,11 @@
      "label": "Slides",
      "url": "https://github.com/t0xic0der/t0xic0der/blob/master/FOSDEM23-LinuxDistributionsStateOfGaming-0730-05Feb2022-DistributionsDevroom.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "fedora"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2023-02-05",
@@ -140,7 +160,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2023/schedule/event/anaconda_web_ui/attachments/slides/5621/export/events/attachments/anaconda_web_ui/slides/5621/FOSDEM_2023_Building_a_Web_UI_for_the_Fedora_installer.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "fedora"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2023-02-05",
@@ -163,7 +187,11 @@
      "label": "Slides",
      "url": "https://archive.fosdem.org/2023/schedule/event/kairos/attachments/slides/5775/export/events/attachments/kairos/slides/5775/Slides_ODP"
     }
-   ]
+   ],
+   "distributions": [
+    "kairos"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2023-02-05",
@@ -177,7 +205,13 @@
    ],
    "url": "https://archive.fosdem.org/2023/schedule/event/centos_stream/",
    "video": "https://video.fosdem.org/2023/UA2.114%20(Baudoux)/centos_stream.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "centos",
+    "rhel",
+    "fedora"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2023-02-05",
@@ -196,7 +230,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2023/schedule/event/package_bpf_linux/attachments/slides/5889/export/events/attachments/package_bpf_linux/slides/5889/bpf_gentoo.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "gentoo"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2023-02-05",
@@ -211,7 +249,11 @@
    ],
    "url": "https://archive.fosdem.org/2023/schedule/event/women_in_linux_foss/",
    "video": "https://video.fosdem.org/2023/UA2.114%20(Baudoux)/women_in_linux_foss.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "fedora"
+   ]
   },
   {
    "date": "2023-02-05",
@@ -230,6 +272,10 @@
      "label": "Slides",
      "url": "http://wookware.org/talks/yr2038-fosdem.pdf"
     }
+   ],
+   "distributions": [],
+   "speaker_distributions": [
+    "debian"
    ]
   },
   {
@@ -244,7 +290,11 @@
    ],
    "url": "https://archive.fosdem.org/2023/schedule/event/debug_packages/",
    "video": "https://video.fosdem.org/2023/UA2.114%20(Baudoux)/debug_packages.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "archlinux"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2023-02-05",
@@ -263,7 +313,9 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2023/schedule/event/kdlp_kernel_devel_learning_pipeline/attachments/slides/5922/export/events/attachments/kdlp_kernel_devel_learning_pipeline/slides/5922/slides.pdf"
     }
-   ]
+   ],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2023-02-05",
@@ -282,7 +334,11 @@
      "label": "Slides",
      "url": "https://archive.fosdem.org/2023/schedule/event/kubeos/attachments/slides/5494/export/events/attachments/kubeos/slides/5494/KubeOS_FOSDEM_slides"
     }
-   ]
+   ],
+   "distributions": [
+    "openeuler"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2023-02-05",
@@ -301,7 +357,9 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2023/schedule/event/homebrew/attachments/slides/5950/export/events/attachments/homebrew/slides/5950/Homebrew_Whats_Happened_and_Whats_Next.pdf"
     }
-   ]
+   ],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2023-02-05",
@@ -317,7 +375,9 @@
    ],
    "url": "https://archive.fosdem.org/2023/schedule/event/distro_closing/",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   }
  ],
  "talk_count": 16,

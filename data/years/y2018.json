@@ -42,7 +42,11 @@
    ],
    "url": "https://archive.fosdem.org/2018/schedule/event/managing_build_infrastructure_of_debian_derivative/",
    "video": "https://video.fosdem.org/2018/K.3.201/managing_build_infrastructure_of_debian_derivative.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "apertis"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2018-02-04",
@@ -56,7 +60,9 @@
    ],
    "url": "https://archive.fosdem.org/2018/schedule/event/grub_upstream_and_distros_cooperation/",
    "video": "https://video.fosdem.org/2018/K.3.201/grub_upstream_and_distros_cooperation.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2018-02-04",
@@ -70,7 +76,14 @@
    ],
    "url": "https://archive.fosdem.org/2018/schedule/event/distributions_are_not_democracies/",
    "video": "https://video.fosdem.org/2018/K.3.201/distributions_are_not_democracies.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "opensuse",
+    "debian",
+    "ubuntu",
+    "fedora"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2018-02-04",
@@ -84,7 +97,12 @@
    ],
    "url": "https://archive.fosdem.org/2018/schedule/event/developing_enterprise_and_community_distros/",
    "video": "https://video.fosdem.org/2018/K.3.201/developing_enterprise_and_community_distros.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "opensuse",
+    "sle"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2018-02-04",
@@ -98,7 +116,9 @@
    ],
    "url": "https://archive.fosdem.org/2018/schedule/event/introducing_buildstream/",
    "video": "https://video.fosdem.org/2018/K.3.201/introducing_buildstream.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2018-02-04",
@@ -112,7 +132,11 @@
    ],
    "url": "https://archive.fosdem.org/2018/schedule/event/flatpak_and_your_distribution/",
    "video": "https://video.fosdem.org/2018/K.3.201/flatpak_and_your_distribution.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "debian"
+   ]
   },
   {
    "date": "2018-02-04",
@@ -131,7 +155,11 @@
      "label": "Slides (archived copy)",
      "url": "https://web.archive.org/web/20220419184316/https://dev.gentoo.org/~haubi/fosdem_2018_talk_unix_windows_gentoo.odp"
     }
-   ]
+   ],
+   "distributions": [
+    "gentoo"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2018-02-04",
@@ -145,7 +173,9 @@
    ],
    "url": "https://archive.fosdem.org/2018/schedule/event/distributing_os_images_with_casync/",
    "video": "https://video.fosdem.org/2018/K.3.201/distributing_os_images_with_casync.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2018-02-04",
@@ -159,7 +189,11 @@
    ],
    "url": "https://archive.fosdem.org/2018/schedule/event/half_rolling_repository_model/",
    "video": "https://video.fosdem.org/2018/K.3.201/half_rolling_repository_model.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "chakra"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2018-02-04",
@@ -173,7 +207,9 @@
    ],
    "url": "https://archive.fosdem.org/2018/schedule/event/spawny_a_different_approach/",
    "video": "https://video.fosdem.org/2018/K.3.201/spawny_a_different_approach.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   }
  ],
  "talk_count": 10,

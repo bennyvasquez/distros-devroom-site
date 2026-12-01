@@ -32,7 +32,11 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_hermes.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/Hermes_Message_Dispatching.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "opensuse"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2010-02-06",
@@ -46,7 +50,11 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_yast.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/YaST_Future_Roadmap.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "opensuse"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2010-02-06",
@@ -60,7 +68,11 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_maemo_council.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/The_Maemo_Community_Council_a_case_study_in_governance.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "maemo"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2010-02-06",
@@ -74,7 +86,9 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_mirrorbrain.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/MirrorBrain.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2010-02-06",
@@ -88,7 +102,11 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_fedora_governance.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/Fedora_Governance.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "fedora"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2010-02-06",
@@ -102,7 +120,11 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_infrastructure.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/Infrastructure_round_table.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "centos"
+   ]
   },
   {
    "date": "2010-02-06",
@@ -116,7 +138,11 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_hr_management.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/Distribution_HR_management.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "gentoo"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2010-02-06",
@@ -130,7 +156,9 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_bootchart2.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/bootchart2.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2010-02-06",
@@ -144,7 +172,11 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_pkg_desc.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/Translations_of_package_descriptions.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "mandriva"
+   ]
   },
   {
    "date": "2010-02-06",
@@ -158,7 +190,9 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_mobile_upstream.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/Mobile_distributions_and_upstream_challenges.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2010-02-06",
@@ -172,7 +206,11 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_gnome.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/Working_with_GNOME_upstream.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "opensuse"
+   ]
   },
   {
    "date": "2010-02-06",
@@ -186,7 +224,11 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_fedora_fr.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/Fedora_fr_and_upstream_French_communities.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "fedora"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2010-02-06",
@@ -201,7 +243,12 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_spacewalk.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/Spacewalk_Linux_Systems_Lifecycle_Management.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "fedora",
+    "centos"
+   ]
   },
   {
    "date": "2010-02-06",
@@ -215,7 +262,11 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_good_upstream.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/How_to_be_a_good_upstream.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "gentoo"
+   ]
   },
   {
    "date": "2010-02-07",
@@ -229,7 +280,11 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_cloud.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/Linux_distribution_for_the_cloud.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "debian"
+   ]
   },
   {
    "date": "2010-02-07",
@@ -243,7 +298,9 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_perl_cpan.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/Packaging_perl_and_CPAN_modules.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2010-02-07",
@@ -257,7 +314,11 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_tx.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "caixamagica"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2010-02-07",
@@ -271,7 +332,11 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_config_model.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/Config_Model_and_configuration_upgrades_during_package_upgrade.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "debian"
+   ]
   },
   {
    "date": "2010-02-07",
@@ -285,7 +350,11 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_youri.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/The_youri_project.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "mandriva"
+   ]
   },
   {
    "date": "2010-02-07",
@@ -299,7 +368,11 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_nixos_conf.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/NixOS_configuration_system.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "nixos"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2010-02-07",
@@ -313,7 +386,11 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_opensuse_buildservice.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/Cross_distro_packaging_experience_with_the_openSUSE_Buildservice.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "opensuse"
+   ]
   },
   {
    "date": "2010-02-07",
@@ -327,7 +404,11 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_topgit.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/Cross_distro_packaging_with_top_git.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "debian"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2010-02-07",
@@ -341,7 +422,11 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_debian_shlibs.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/Shared_libraries_in_Debian.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "debian"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2010-02-07",
@@ -355,7 +440,13 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_rpm_collab.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/RPM_packaging_collaboration.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "fedora",
+    "mandriva",
+    "opensuse"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2010-02-07",
@@ -369,7 +460,11 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_deps.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/Cross_distro_dependency_resolution_reusing_solvers_among_distros.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "debian"
+   ]
   },
   {
    "date": "2010-02-07",
@@ -383,7 +478,12 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_debian_ubuntu.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/Debian_and_Ubuntu.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "debian",
+    "ubuntu"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2010-02-07",
@@ -397,7 +497,11 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_kiwi.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/Distribution_Image_building_with_KIWI.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "opensuse"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2010-02-07",
@@ -411,7 +515,9 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_tx_pkg.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/Transactionally_Protected_Package_Management.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2010-02-07",
@@ -425,7 +531,11 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_dracut.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/Dracut_a_generic_modular_initramfs_generation_tool.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "fedora"
+   ]
   },
   {
    "date": "2010-02-07",
@@ -439,7 +549,12 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_project_builder.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/Continuous_Packaging_with_Project_Builder_org.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "mandriva",
+    "fedora"
+   ]
   },
   {
    "date": "2010-02-07",
@@ -453,7 +568,9 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_suse_studio.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2010-02-07",
@@ -467,7 +584,11 @@
    ],
    "url": "https://archive.fosdem.org/2010/schedule/events/dist_deb_secrets.html",
    "video": "https://video.fosdem.org/2010/devrooms/distributions/Debian_Secrets_power_tools_for_power_users.ogv",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "debian"
+   ],
+   "speaker_distributions": []
   }
  ],
  "talk_count": 32,

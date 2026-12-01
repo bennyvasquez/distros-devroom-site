@@ -1,0 +1,471 @@
+{
+  "almalinux": {
+    "name": "AlmaLinux OS",
+    "website": "https://almalinux.org/",
+    "logos": [
+      {
+        "from_year": 2021,
+        "file": "images/distros/almalinux/2021.svg"
+      }
+    ]
+  },
+  "alpine": {
+    "name": "Alpine Linux",
+    "website": "https://alpinelinux.org/",
+    "logos": [
+      {
+        "from_year": 2010,
+        "file": "images/distros/alpine/2010.png"
+      },
+      {
+        "from_year": 2014,
+        "file": "images/distros/alpine/2014.svg"
+      }
+    ]
+  },
+  "altlinux": {
+    "name": "ALT Linux",
+    "website": "https://www.altlinux.org/",
+    "logos": [
+      {
+        "from_year": 2010,
+        "file": "images/distros/altlinux/2010.png"
+      }
+    ]
+  },
+  "apertis": {
+    "name": "Apertis",
+    "website": "https://www.apertis.org/",
+    "based_on": "debian",
+    "logos": [
+      {
+        "from_year": 2020,
+        "file": "images/distros/apertis/2020.svg"
+      }
+    ]
+  },
+  "archlinux": {
+    "name": "Arch Linux",
+    "website": "https://archlinux.org/",
+    "logos": [
+      {
+        "from_year": 2010,
+        "file": "images/distros/archlinux/2010.svg"
+      }
+    ]
+  },
+  "caixamagica": {
+    "name": "Caixa Mágica",
+    "website": "https://web.archive.org/web/2014/http://linux.caixamagica.pt/",
+    "logos": [
+      {
+        "from_year": 2010,
+        "file": "images/distros/caixamagica/2010.png"
+      }
+    ]
+  },
+  "centos": {
+    "name": "CentOS",
+    "website": "https://www.centos.org/",
+    "logos": [
+      {
+        "from_year": 2010,
+        "file": "images/distros/centos/2010.svg"
+      },
+      {
+        "from_year": 2021,
+        "file": "images/distros/centos/2021.svg"
+      }
+    ]
+  },
+  "chakra": {
+    "name": "Chakra Linux",
+    "website": "https://web.archive.org/web/2016/https://chakralinux.org/",
+    "logos": [
+      {
+        "from_year": 2010,
+        "file": "images/distros/chakra/2010.svg"
+      }
+    ]
+  },
+  "chimera": {
+    "name": "Chimera Linux",
+    "website": "https://chimera-linux.org/",
+    "logos": [
+      {
+        "from_year": 2022,
+        "file": "images/distros/chimera/2022.svg"
+      }
+    ]
+  },
+  "containerlinux": {
+    "name": "CoreOS Container Linux",
+    "website": "https://web.archive.org/web/2016/https://coreos.com/",
+    "logos": [
+      {
+        "from_year": 2015,
+        "file": "images/distros/containerlinux/2015.svg"
+      }
+    ]
+  },
+  "debian": {
+    "name": "Debian",
+    "website": "https://www.debian.org/",
+    "logos": [
+      {
+        "from_year": 2010,
+        "file": "images/distros/debian/2010.svg"
+      }
+    ]
+  },
+  "endless": {
+    "name": "Endless OS",
+    "website": "https://www.endlessos.org/",
+    "based_on": "debian",
+    "logos": [
+      {
+        "from_year": 2021,
+        "file": "images/distros/endless/2021.svg"
+      }
+    ]
+  },
+  "fedora": {
+    "name": "Fedora",
+    "website": "https://fedoraproject.org/",
+    "logos": [
+      {
+        "from_year": 2010,
+        "file": "images/distros/fedora/2010.svg"
+      },
+      {
+        "from_year": 2021,
+        "file": "images/distros/fedora/2021.svg"
+      }
+    ]
+  },
+  "flatcar": {
+    "name": "Flatcar Container Linux",
+    "website": "https://www.flatcar.org/",
+    "logos": [
+      {
+        "from_year": 2018,
+        "file": "images/distros/flatcar/2018.svg"
+      },
+      {
+        "from_year": 2021,
+        "file": "images/distros/flatcar/2021.svg"
+      }
+    ]
+  },
+  "gentoo": {
+    "name": "Gentoo",
+    "website": "https://www.gentoo.org/",
+    "logos": [
+      {
+        "from_year": 2010,
+        "file": "images/distros/gentoo/2010.svg"
+      }
+    ]
+  },
+  "guix": {
+    "name": "GNU Guix",
+    "website": "https://guix.gnu.org/",
+    "logos": [
+      {
+        "from_year": 2013,
+        "file": "images/distros/guix/2013.svg"
+      },
+      {
+        "from_year": 2016,
+        "file": "images/distros/guix/2016.svg"
+      }
+    ]
+  },
+  "hadron": {
+    "name": "Hadron",
+    "website": "https://hadron-linux.io/",
+    "logos": [
+      {
+        "from_year": 2026,
+        "file": "images/distros/hadron/2026.svg"
+      }
+    ]
+  },
+  "haiku": {
+    "name": "Haiku",
+    "website": "https://www.haiku-os.org/",
+    "logos": [
+      {
+        "from_year": 2010,
+        "file": "images/distros/haiku/2010.svg"
+      }
+    ]
+  },
+  "illumian": {
+    "name": "Illumian",
+    "website": "https://web.archive.org/web/20120521190553/http://www.illumian.org/",
+    "logos": []
+  },
+  "kairos": {
+    "name": "Kairos",
+    "website": "https://kairos.io/",
+    "logos": [
+      {
+        "from_year": 2023,
+        "file": "images/distros/kairos/2023.svg"
+      }
+    ]
+  },
+  "maemo": {
+    "name": "Maemo",
+    "website": "https://maemo.org/",
+    "logos": [
+      {
+        "from_year": 2010,
+        "file": "images/distros/maemo/2010.svg"
+      }
+    ]
+  },
+  "mageia": {
+    "name": "Mageia",
+    "website": "https://www.mageia.org/",
+    "logos": [
+      {
+        "from_year": 2010,
+        "file": "images/distros/mageia/2010.svg"
+      },
+      {
+        "from_year": 2013,
+        "file": "images/distros/mageia/2013.svg"
+      }
+    ]
+  },
+  "mandriva": {
+    "name": "Mandriva Linux",
+    "website": "https://web.archive.org/web/2012/http://www.mandriva.com/",
+    "logos": [
+      {
+        "from_year": 2010,
+        "file": "images/distros/mandriva/2010.svg"
+      }
+    ]
+  },
+  "mer": {
+    "name": "Mer",
+    "website": "https://web.archive.org/web/2013/http://merproject.org/",
+    "logos": [
+      {
+        "from_year": 2013,
+        "file": "images/distros/mer/2013.svg"
+      }
+    ]
+  },
+  "nethserver": {
+    "name": "NethServer",
+    "website": "https://www.nethserver.org/",
+    "based_on": "centos",
+    "logos": [
+      {
+        "from_year": 2016,
+        "file": "images/distros/nethserver/2016.svg"
+      }
+    ]
+  },
+  "nixos": {
+    "name": "NixOS",
+    "website": "https://nixos.org/",
+    "logos": [
+      {
+        "from_year": 2010,
+        "file": "images/distros/nixos/2010.svg"
+      },
+      {
+        "from_year": 2017,
+        "file": "images/distros/nixos/2017.svg"
+      },
+      {
+        "from_year": 2025,
+        "file": "images/distros/nixos/2025.svg"
+      }
+    ]
+  },
+  "oniro": {
+    "name": "Eclipse Oniro",
+    "website": "https://oniroproject.org/",
+    "logos": [
+      {
+        "from_year": 2021,
+        "file": "images/distros/oniro/2021.svg"
+      }
+    ]
+  },
+  "openeuler": {
+    "name": "openEuler",
+    "website": "https://www.openeuler.org/",
+    "logos": [
+      {
+        "from_year": 2020,
+        "file": "images/distros/openeuler/2020.svg"
+      }
+    ]
+  },
+  "openharmony": {
+    "name": "OpenHarmony",
+    "website": "https://www.openharmony.cn/",
+    "logos": [
+      {
+        "from_year": 2021,
+        "file": "images/distros/openharmony/2021.svg"
+      },
+      {
+        "from_year": 2022,
+        "file": "images/distros/openharmony/2022.svg"
+      }
+    ]
+  },
+  "openmandriva": {
+    "name": "OpenMandriva",
+    "website": "https://www.openmandriva.org/",
+    "logos": [
+      {
+        "from_year": 2013,
+        "file": "images/distros/openmandriva/2013.svg"
+      }
+    ]
+  },
+  "opensuse": {
+    "name": "openSUSE",
+    "website": "https://www.opensuse.org/",
+    "logos": [
+      {
+        "from_year": 2010,
+        "file": "images/distros/opensuse/2010.svg"
+      }
+    ]
+  },
+  "pardus": {
+    "name": "Pardus",
+    "website": "https://pardus.org.tr/",
+    "logos": [
+      {
+        "from_year": 2010,
+        "file": "images/distros/pardus/2010.svg"
+      }
+    ]
+  },
+  "particleos": {
+    "name": "ParticleOS",
+    "website": "https://github.com/systemd/particleos",
+    "logos": []
+  },
+  "rde": {
+    "name": "rde",
+    "website": "https://trop.in/rde",
+    "logos": [
+      {
+        "from_year": 2025,
+        "file": "images/distros/rde/2025.png"
+      }
+    ]
+  },
+  "rhel": {
+    "name": "Red Hat Enterprise Linux",
+    "website": "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux",
+    "logos": []
+  },
+  "rhinolinux": {
+    "name": "Rhino Linux",
+    "website": "https://rhinolinux.org/",
+    "based_on": "ubuntu",
+    "logos": [
+      {
+        "from_year": 2025,
+        "file": "images/distros/rhinolinux/2025.svg"
+      }
+    ]
+  },
+  "rockylinux": {
+    "name": "Rocky Linux",
+    "website": "https://rockylinux.org/",
+    "logos": []
+  },
+  "sle": {
+    "name": "SUSE Linux Enterprise",
+    "website": "https://www.suse.com/",
+    "logos": [
+      {
+        "from_year": 2020,
+        "file": "images/distros/sle/2020.svg"
+      }
+    ]
+  },
+  "tanglu": {
+    "name": "Tanglu",
+    "website": "https://web.archive.org/web/2014/http://www.tanglu.org/",
+    "based_on": "debian",
+    "logos": [
+      {
+        "from_year": 2014,
+        "file": "images/distros/tanglu/2014.svg"
+      }
+    ]
+  },
+  "ubuntu": {
+    "name": "Ubuntu",
+    "website": "https://ubuntu.com/",
+    "logos": [
+      {
+        "from_year": 2010,
+        "file": "images/distros/ubuntu/2010.svg"
+      },
+      {
+        "from_year": 2022,
+        "file": "images/distros/ubuntu/2022.svg"
+      }
+    ]
+  },
+  "univention": {
+    "name": "Univention Corporate Server",
+    "website": "https://www.univention.com/",
+    "based_on": "debian",
+    "logos": [
+      {
+        "from_year": 2012,
+        "file": "images/distros/univention/2012.svg"
+      }
+    ]
+  },
+  "vanillaos": {
+    "name": "Vanilla OS",
+    "website": "https://vanillaos.org/",
+    "based_on": "debian",
+    "logos": [
+      {
+        "from_year": 2025,
+        "file": "images/distros/vanillaos/2025.svg"
+      }
+    ]
+  },
+  "yunohost": {
+    "name": "YunoHost",
+    "website": "https://yunohost.org/",
+    "based_on": "debian",
+    "logos": [
+      {
+        "from_year": 2014,
+        "file": "images/distros/yunohost/2014.svg"
+      }
+    ]
+  },
+  "zentyal": {
+    "name": "Zentyal",
+    "website": "https://zentyal.com/",
+    "based_on": "ubuntu",
+    "logos": [
+      {
+        "from_year": 2011,
+        "file": "images/distros/zentyal/2011.svg"
+      }
+    ]
+  }
+}

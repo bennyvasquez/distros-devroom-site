@@ -54,7 +54,9 @@
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/welcome_to_the_distributions_devroom/",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2015-01-31",
@@ -68,7 +70,11 @@
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/from_debian_gis_to_osgeo_live_and_back/",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "debian"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2015-01-31",
@@ -82,7 +88,11 @@
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/nix_nixos_nixops/",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "nixos"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2015-01-31",
@@ -96,7 +106,9 @@
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/upstream_downstream/",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2015-01-31",
@@ -110,7 +122,11 @@
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/how_coreos_is_built,_modified,_and_updated/",
    "video": "https://video.fosdem.org/2015/devroom-distributions/how_coreos_is_built,_modified,_and_updated.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "containerlinux"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2015-01-31",
@@ -124,7 +140,11 @@
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/distributions_boring_solved_problem/",
    "video": "https://video.fosdem.org/2015/devroom-distributions/distributions_boring_solved_problem.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "debian"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2015-01-31",
@@ -138,7 +158,11 @@
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/the_emacs_of_distros/",
    "video": "https://video.fosdem.org/2015/devroom-distributions/the_emacs_of_distros.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "guix"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2015-01-31",
@@ -152,7 +176,11 @@
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/_centos:_community_build_service_and_infrastructure/",
    "video": "https://video.fosdem.org/2015/devroom-distributions/centos:_community_build_service_and_infrastructure.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "centos"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2015-01-31",
@@ -166,7 +194,9 @@
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/homebrew_the_good,_bad_and_ugly_of_osx_packaging/",
    "video": "https://video.fosdem.org/2015/devroom-distributions/homebrew_the_good,_bad_and_ugly_of_osx_packaging.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2015-01-31",
@@ -180,7 +210,11 @@
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/get_more_people_intrested_in_your_distros_users_group/",
    "video": "https://video.fosdem.org/2015/devroom-distributions/get_more_people_interested_in_your_distros_users_group.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "ubuntu"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2015-01-31",
@@ -194,7 +228,11 @@
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/providing_an_lts_distro_with_gentoo_prefix/",
    "video": "https://video.fosdem.org/2015/devroom-distributions/providing_an_lts_distro_with_gentoo_prefix.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "gentoo"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2015-01-31",
@@ -208,7 +246,9 @@
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/see_you_tomorrow/",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2015-02-01",
@@ -222,7 +262,11 @@
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/supporting_accessibility_in_your_distribution/",
    "video": "https://video.fosdem.org/2015/devroom-distributions/supporting_accessibility_in_your_distribution__PARTIAL_AUDIO.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "debian"
+   ]
   },
   {
    "date": "2015-02-01",
@@ -236,7 +280,11 @@
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/scl_for_bleeding_edge_stacks_on_enterprise/",
    "video": "https://video.fosdem.org/2015/devroom-distributions/scl_for_bleeding_edge_stacks_on_enterprise.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "fedora"
+   ]
   },
   {
    "date": "2015-02-01",
@@ -250,7 +298,11 @@
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/the_tumbleweed_factory/",
    "video": "https://video.fosdem.org/2015/devroom-distributions/the_tumbleweed_factory.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "opensuse"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2015-02-01",
@@ -264,7 +316,9 @@
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/whats_new_in_systemd,_2015_edition/",
    "video": "https://video.fosdem.org/2015/devroom-distributions/whats_new_in_systemd,_2015_edition__CAM_ONLY.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2015-02-01",
@@ -279,7 +333,11 @@
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/retooling_fedora/",
    "video": "https://video.fosdem.org/2015/devroom-distributions/retooling_fedora.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "fedora"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2015-02-01",
@@ -293,7 +351,12 @@
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/openstack_on_fedora_&_centos/",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "fedora",
+    "centos"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2015-02-01",
@@ -307,7 +370,9 @@
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/can_distros_make_the_link%3F_lets_package_the_customizable,_free_software_web_of_the_future!_/",
    "video": "https://video.fosdem.org/2015/devroom-distributions/can_distros_make_the_link%3F_lets_package_the_customizable,_free_software_web_of_the_future!_.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2015-02-01",
@@ -321,7 +386,11 @@
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/centos_community_infra_revealed/",
    "video": "https://video.fosdem.org/2015/devroom-distributions/centos_community_infra_revealed.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "centos"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2015-02-01",
@@ -335,7 +404,9 @@
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/live_atomic_updates/",
    "video": "https://video.fosdem.org/2015/devroom-distributions/live_atomic_updates.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2015-02-01",
@@ -350,7 +421,11 @@
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/the_centos_storage_sig_and_glusterfs/",
    "video": "https://video.fosdem.org/2015/devroom-distributions/the_centos_storage_sig_and_glusterfs.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "centos"
+   ],
+   "speaker_distributions": []
   }
  ],
  "talk_count": 22,

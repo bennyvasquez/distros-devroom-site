@@ -73,7 +73,9 @@
    ],
    "url": "https://archive.fosdem.org/2026/schedule/event/LTWUNJ-distro-devroom-opening-remarks/",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2026-02-01",
@@ -87,7 +89,9 @@
    ],
    "url": "https://archive.fosdem.org/2026/schedule/event/NFNKEK-varlink-ipc-system-keynote/",
    "video": "https://video.fosdem.org/2026/ub2147/NFNKEK-varlink-ipc-system-keynote.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2026-02-01",
@@ -101,7 +105,9 @@
    ],
    "url": "https://archive.fosdem.org/2026/schedule/event/AT3RQ3-commoditizing_the_build_how_containers_save_our_contributor_base/",
    "video": "https://video.fosdem.org/2026/ub2147/AT3RQ3-commoditizing_the_build_how_containers_save_our_contributor_base.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2026-02-01",
@@ -121,7 +127,11 @@
      "label": "Slides",
      "url": "https://dmellado.fedorapeople.org/fosdem26/distributions/#1"
     }
-   ]
+   ],
+   "distributions": [
+    "fedora"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2026-02-01",
@@ -141,7 +151,9 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2026/events/attachments/MCNHUF-from-code-to-distribution-testing-pipeline/slides/267351/from_code_dnycdbn.pdf"
     }
-   ]
+   ],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2026-02-01",
@@ -155,7 +167,11 @@
    ],
    "url": "https://archive.fosdem.org/2026/schedule/event/FFWA7E-transparent-sources-for-arch-linux-packages/",
    "video": "https://video.fosdem.org/2026/ub2147/FFWA7E-transparent-sources-for-arch-linux-packages.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "archlinux"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2026-02-01",
@@ -174,7 +190,9 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2026/events/attachments/8MUFCA-building_isos_from_oci_containers/slides/267410/slides-ex_9n7vkn8.pdf"
     }
-   ]
+   ],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2026-02-01",
@@ -189,7 +207,12 @@
    ],
    "url": "https://archive.fosdem.org/2026/schedule/event/YQRYB7-hadron-linux/",
    "video": "https://video.fosdem.org/2026/ub2147/YQRYB7-hadron-linux.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "kairos",
+    "hadron"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2026-02-01",
@@ -209,7 +232,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2026/events/attachments/9GLCAE-the_saga_of_official_binary_packages_for_gentoo_linux/slides/267479/fosdem-20_tl3yf4j.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "gentoo"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2026-02-01",
@@ -223,7 +250,11 @@
    ],
    "url": "https://archive.fosdem.org/2026/schedule/event/8WES7N-centos-mythbusters/",
    "video": "https://video.fosdem.org/2026/ub2147/8WES7N-centos-mythbusters.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "centos"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2026-02-01",
@@ -242,7 +273,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2026/events/attachments/HZFHZV-distributing-rust-in-rpms-for-fun-and-profit/slides/267551/fosdem-20_p5hgcm9.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "fedora"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2026-02-01",
@@ -261,7 +296,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2026/events/attachments/SRTBX3-post-quantum-crypto-fedora/slides/267591/2026-02-0_s3ct5vu.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "fedora"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2026-02-01",
@@ -275,7 +314,11 @@
    ],
    "url": "https://archive.fosdem.org/2026/schedule/event/VQQF8N-health-checker-bls/",
    "video": "https://video.fosdem.org/2026/ub2147/VQQF8N-health-checker-bls.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "opensuse"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2026-02-01",
@@ -294,7 +337,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2026/events/attachments/DVVAV9-particle-os-from-trad-distro-to-immutable-image/slides/267652/fosdem_20_tcaoshr.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "particleos"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2026-02-01",
@@ -309,7 +356,11 @@
    ],
    "url": "https://archive.fosdem.org/2026/schedule/event/A8XVNS-forging-fedora-projects-future-with-forgejo/",
    "video": "https://video.fosdem.org/2026/ub2147/A8XVNS-forging-fedora-projects-future-with-forgejo.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "fedora"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2026-02-01",
@@ -323,7 +374,11 @@
    ],
    "url": "https://archive.fosdem.org/2026/schedule/event/H3KFYZ-32_years_of_debian_how_a_do-ocracy_keeps_evolving/",
    "video": "https://video.fosdem.org/2026/ub2147/H3KFYZ-32_years_of_debian_how_a_do-ocracy_keeps_evolving.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "debian"
+   ],
+   "speaker_distributions": []
   }
  ],
  "talk_count": 16,

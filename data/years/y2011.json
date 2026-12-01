@@ -35,7 +35,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_comar.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "pardus"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2011-02-05",
@@ -49,7 +53,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_downstream.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "debian"
+   ]
   },
   {
    "date": "2011-02-05",
@@ -63,7 +71,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_nixos.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "nixos"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2011-02-05",
@@ -77,7 +89,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_upstream.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "fedora"
+   ]
   },
   {
    "date": "2011-02-05",
@@ -91,7 +107,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_opensuse.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "opensuse"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2011-02-05",
@@ -106,7 +126,12 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_downstream_packaging.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "fedora",
+    "opensuse"
+   ]
   },
   {
    "date": "2011-02-05",
@@ -120,7 +145,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_gentoo_releng.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "gentoo"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2011-02-05",
@@ -134,7 +163,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_hp.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "debian"
+   ]
   },
   {
    "date": "2011-02-05",
@@ -148,7 +181,9 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_kernel.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2011-02-05",
@@ -163,7 +198,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_gentoo_reform.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "gentoo"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2011-02-05",
@@ -177,7 +216,12 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_analysis.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "debian",
+    "ubuntu"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2011-02-05",
@@ -191,7 +235,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_gentoo_qa.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "gentoo"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2011-02-05",
@@ -206,7 +254,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_mancoosi.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "debian"
+   ]
   },
   {
    "date": "2011-02-06",
@@ -221,7 +273,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_ada.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "debian"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2011-02-06",
@@ -235,7 +291,12 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_sssd.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "centos",
+    "fedora"
+   ]
   },
   {
    "date": "2011-02-06",
@@ -249,7 +310,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_rollback.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "caixamagica"
+   ]
   },
   {
    "date": "2011-02-06",
@@ -263,7 +328,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_pardus.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "pardus"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2011-02-06",
@@ -278,7 +347,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_mageia.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "mageia"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2011-02-06",
@@ -292,7 +365,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_zentyal.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "zentyal"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2011-02-06",
@@ -306,7 +383,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_crossinstall.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "archlinux"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2011-02-06",
@@ -320,7 +401,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_freebsd.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "debian"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2011-02-06",
@@ -334,7 +419,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_descriptions.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "debian"
+   ]
   },
   {
    "date": "2011-02-06",
@@ -348,7 +437,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_armhf.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "debian"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2011-02-06",
@@ -362,7 +455,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_example.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "opensuse"
+   ]
   },
   {
    "date": "2011-02-06",
@@ -377,7 +474,9 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_compilation.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2011-02-06",
@@ -392,7 +491,12 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_collaboration.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "debian",
+    "fedora"
+   ]
   },
   {
    "date": "2011-02-06",
@@ -406,7 +510,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_data_upgrade.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "debian"
+   ]
   },
   {
    "date": "2011-02-06",
@@ -420,7 +528,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_debian.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "debian"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2011-02-06",
@@ -435,7 +547,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_zypp.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "opensuse"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2011-02-06",
@@ -449,7 +565,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_qa.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "opensuse"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2011-02-06",
@@ -463,7 +583,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_gumby.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "caixamagica"
+   ]
   },
   {
    "date": "2011-02-06",
@@ -477,7 +601,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_pbo.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "caixamagica"
+   ]
   },
   {
    "date": "2011-02-06",
@@ -491,7 +619,11 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_source.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "opensuse"
+   ]
   },
   {
    "date": "2011-02-06",
@@ -505,7 +637,9 @@
    ],
    "url": "https://archive.fosdem.org/2011/schedule/event/distro_fwp.html",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   }
  ],
  "talk_count": 34,

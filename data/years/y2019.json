@@ -41,7 +41,11 @@
    ],
    "url": "https://archive.fosdem.org/2019/schedule/event/packaging_for_mageia_with_docker/",
    "video": "https://video.fosdem.org/2019/K.3.401/packaging_for_mageia_with_docker.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "mageia"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2019-02-03",
@@ -55,7 +59,11 @@
    ],
    "url": "https://archive.fosdem.org/2019/schedule/event/linux_distributions_lifecycles_containers/",
    "video": "https://video.fosdem.org/2019/K.3.401/linux_distributions_lifecycles_containers.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "fedora"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2019-02-03",
@@ -69,7 +77,9 @@
    ],
    "url": "https://archive.fosdem.org/2019/schedule/event/grub_upstream_and_distros/",
    "video": "https://video.fosdem.org/2019/K.3.401/grub_upstream_and_distros.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2019-02-03",
@@ -83,7 +93,9 @@
    ],
    "url": "https://archive.fosdem.org/2019/schedule/event/package_software_with_upt/",
    "video": "https://video.fosdem.org/2019/K.3.401/package_software_with_upt.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2019-02-03",
@@ -97,7 +109,11 @@
    ],
    "url": "https://archive.fosdem.org/2019/schedule/event/opensuse_kubic/",
    "video": "https://video.fosdem.org/2019/K.3.401/opensuse_kubic.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "opensuse"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2019-02-03",
@@ -111,7 +127,9 @@
    ],
    "url": "https://archive.fosdem.org/2019/schedule/event/portable_services_ready_to_use/",
    "video": "https://video.fosdem.org/2019/K.3.401/portable_services_ready_to_use.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2019-02-03",
@@ -125,7 +143,9 @@
    ],
    "url": "https://archive.fosdem.org/2019/schedule/event/homebrew_2/",
    "video": "https://video.fosdem.org/2019/K.3.401/homebrew_2.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2019-02-03",
@@ -139,7 +159,11 @@
    ],
    "url": "https://archive.fosdem.org/2019/schedule/event/set_versioned_package_dependencies/",
    "video": "https://video.fosdem.org/2019/K.3.401/set_versioned_package_dependencies.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "altlinux"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2019-02-03",
@@ -153,7 +177,11 @@
    ],
    "url": "https://archive.fosdem.org/2019/schedule/event/freeipa_cross_distrbution_packaging_experience/",
    "video": "https://video.fosdem.org/2019/K.3.401/freeipa_cross_distrbution_packaging_experience.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "fedora"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2019-02-03",
@@ -167,7 +195,12 @@
    ],
    "url": "https://archive.fosdem.org/2019/schedule/event/distribution_build_delivery_styles/",
    "video": "https://video.fosdem.org/2019/K.3.401/distribution_build_delivery_styles.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "opensuse",
+    "sle"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2019-02-03",
@@ -181,7 +214,11 @@
    ],
    "url": "https://archive.fosdem.org/2019/schedule/event/gnu_guix_new_approach_to_software_distribution/",
    "video": "https://video.fosdem.org/2019/K.3.401/gnu_guix_new_approach_to_software_distribution.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "guix"
+   ],
+   "speaker_distributions": []
   }
  ],
  "talk_count": 11,

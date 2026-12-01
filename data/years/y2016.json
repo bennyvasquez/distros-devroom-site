@@ -44,7 +44,9 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/closing_the_gap_distros_and_users/",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2016-01-30",
@@ -58,7 +60,9 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/distributions_from_the_view_of_a_package/",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2016-01-30",
@@ -72,7 +76,12 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/building_linux_packages_with_docker/",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "mageia",
+    "fedora"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2016-01-30",
@@ -86,7 +95,11 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/haikus_package_management/",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "haiku"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2016-01-30",
@@ -100,7 +113,11 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/introducing_game_data_packager/",
    "video": "https://video.fosdem.org/2016/k4201/introducing-game-data-packager.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "debian"
+   ]
   },
   {
    "date": "2016-01-30",
@@ -114,7 +131,9 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/homebrew_things_we_do_differently/",
    "video": "https://video.fosdem.org/2016/k4201/homebrew-things-we-do-differently.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2016-01-30",
@@ -128,7 +147,9 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/virtualbox_guest_additions/",
    "video": "https://video.fosdem.org/2016/k4201/virtualbox-guest-additions-and-linux-distributions.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2016-01-30",
@@ -147,7 +168,9 @@
      "label": "Slides",
      "url": "http://fr.slideshare.net/AlexisBezverkhyy/scibian-a-distro-for-industrial-rd-and-engineering"
     }
-   ]
+   ],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2016-01-30",
@@ -161,7 +184,11 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/lightning_talks_1/",
    "video": "https://video.fosdem.org/2016/k4201/lightning-talks.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "nethserver"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2016-01-30",
@@ -175,7 +202,11 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/where_are_your_symbols_debuginfo_and_sources/",
    "video": "https://video.fosdem.org/2016/k4201/where-are-your-symbols-debuginfo-and-sources.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "fedora"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2016-01-30",
@@ -189,7 +220,9 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/format_for_build_and_integration_instructions/",
    "video": "https://video.fosdem.org/2016/k4201/the-story-of-a-declarative-structured-format-for-build-and-integration-instructions.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2016-01-30",
@@ -203,7 +236,11 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/do_software_collections_matter/",
    "video": "https://video.fosdem.org/2016/k4201/do-software-collections-still-matter.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "rhel"
+   ]
   },
   {
    "date": "2016-01-30",
@@ -217,7 +254,11 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/deployments_with_gnu_guix/",
    "video": "https://video.fosdem.org/2016/k4201/reproducible-and-customizable-deployments-with-gnu-guix.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "guix"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2016-01-31",
@@ -231,7 +272,9 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/distros_state/",
    "video": "https://video.fosdem.org/2016/k4201/the-state-of-linux-distributions.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2016-01-31",
@@ -245,7 +288,9 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/armv7_booting/",
    "video": "https://video.fosdem.org/2016/k4201/standardising-booting-on-armv7.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2016-01-31",
@@ -259,7 +304,9 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/cockpit_discoverable_linux_servers/",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2016-01-31",
@@ -273,7 +320,11 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/fedora_by_the_numbers/",
    "video": "https://video.fosdem.org/2016/k4201/the-fedora-project-by-the-numbers.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "fedora"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2016-01-31",
@@ -287,7 +338,9 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/universal_system_description/",
    "video": "https://video.fosdem.org/2016/k4201/the-universal-system-description.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2016-01-31",
@@ -301,7 +354,11 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/centos_ci_getting_started/",
    "video": "https://video.fosdem.org/2016/k4201/the-centos-ci-a-getting-started-guide.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "centos"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2016-01-31",
@@ -315,7 +372,9 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/suse_studio/",
    "video": "https://video.fosdem.org/2016/k4201/suse-studio-whats-new-and-where-we-are-heading.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2016-01-31",
@@ -329,7 +388,11 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/coreos_linux_distribution/",
    "video": "https://video.fosdem.org/2016/k4201/coreos-a-linux-distribution-designed-for-application-containers-that-scale.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "containerlinux"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2016-01-31",
@@ -344,7 +407,11 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/free_rtc_for_free_software_communities/",
    "video": "https://video.fosdem.org/2016/k4201/free-real-time-communications-for-free-software-communities.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": [
+    "debian"
+   ]
   },
   {
    "date": "2016-01-31",
@@ -356,7 +423,9 @@
    "speakers": [],
    "url": "https://archive.fosdem.org/2016/schedule/event/lightning_talks_2/",
    "video": "",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2016-01-31",
@@ -370,7 +439,11 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/state_of_arm64/",
    "video": "https://video.fosdem.org/2016/k4201/state-of-arm64.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "debian"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2016-01-31",
@@ -384,7 +457,12 @@
    ],
    "url": "https://archive.fosdem.org/2016/schedule/event/whither_epel/",
    "video": "https://video.fosdem.org/2016/k4201/wither-epel.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "fedora",
+    "centos"
+   ],
+   "speaker_distributions": []
   }
  ],
  "talk_count": 25,

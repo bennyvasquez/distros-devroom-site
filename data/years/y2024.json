@@ -63,7 +63,9 @@
    ],
    "url": "https://archive.fosdem.org/2024/schedule/event/fosdem-2024-1985-ukis-tpms-immutable-initrds-and-full-disk-encryption-what-distributions-should-keep-in-mind-when-hopping-onto-the-system-integrity-train/",
    "video": "https://video.fosdem.org/2024/ua2118/fosdem-2024-1985-ukis-tpms-immutable-initrds-and-full-disk-encryption-what-distributions-should-keep-in-mind-when-hopping-onto-the-system-integrity-train.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2024-02-04",
@@ -82,7 +84,9 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-2921-adapting-your-project-making-changes-without-breaking-linux-distributions/slides/22569/Adapting_Your_Project_Making_changes_Without_Br_YRYDRVo.pdf"
     }
-   ]
+   ],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2024-02-04",
@@ -114,7 +118,9 @@
      "label": "Demo video",
      "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-2949-enhancing-linux-accessibility-a-unified-approach/slides/22597/Fedora_Mate_demo_Nm7IONw.mkv"
     }
-   ]
+   ],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2024-02-04",
@@ -133,7 +139,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-2995-the-state-of-enterprise-linux-2024/slides/22663/State_of_Enterprise_Linux_2024_89wyMvW.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "rhel"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2024-02-04",
@@ -152,7 +162,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-3161-almalinux-how-to-make-a-rhel-compatible-distribution/slides/22683/FOSDEM_AlmaLinux_How_to_make_a_RHEL_compatible_bEPlitb.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "almalinux"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2024-02-04",
@@ -172,7 +186,9 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-2888-mkosi-initrd-building-initrds-out-of-distribution-packages/slides/22715/mkosi-initrd_Building_initrds_out_of_distribut_JSyk8zk.pdf"
     }
-   ]
+   ],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2024-02-04",
@@ -186,7 +202,12 @@
    ],
    "url": "https://archive.fosdem.org/2024/schedule/event/fosdem-2024-2945-the-monolith-versus-the-swarm-a-comparison-of-opensuse-s-and-fedora-s-build-infrastructures/",
    "video": "https://video.fosdem.org/2024/ua2118/fosdem-2024-2945-the-monolith-versus-the-swarm-a-comparison-of-opensuse-s-and-fedora-s-build-infrastructures.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "opensuse",
+    "fedora"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2024-02-04",
@@ -209,7 +230,11 @@
      "label": "Slides ODP",
      "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-1860-desktop-linux-as-easy-as-a-smartphone-just-in-a-snap-/slides/22758/talk-snap-2024_21lkNpA.odp"
     }
-   ]
+   ],
+   "distributions": [
+    "ubuntu"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2024-02-04",
@@ -228,7 +253,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-2881-upstream-and-downstream-best-friends-forever-/slides/22796/Upstream_and_downstream_best_friends_forever_re_OfEr3Xy.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "fedora"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2024-02-04",
@@ -247,7 +276,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-2927-supporting-architecture-psabis-with-gnu-guix/slides/22819/Supporting_architecture_psABIs_with_GNU_Guix_JltF4oh.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "guix"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2024-02-04",
@@ -267,7 +300,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-2951-releasing-a-linux-based-os-an-overview-of-flatcar-release-cycle/slides/22842/flatcar-release-cycle-fosdem-2024_aP6cciY.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "flatcar"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2024-02-04",
@@ -286,7 +323,13 @@
      "label": "Slides",
      "url": "https://github.com/croissanne/fosdem-image-builder"
     }
-   ]
+   ],
+   "distributions": [
+    "fedora",
+    "centos",
+    "rhel"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2024-02-04",
@@ -305,7 +348,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-2524-2023-in-chimera-linux/slides/22901/chimera_fosdem_2024_distros_9qKp35U.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "chimera"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2024-02-04",
@@ -324,7 +371,9 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2024/events/attachments/fosdem-2024-2028-homebrew-s-evolution/slides/22922/Homebrews_Evolution_FLa3lWJ.pdf"
     }
-   ]
+   ],
+   "distributions": [],
+   "speaker_distributions": []
   }
  ],
  "talk_count": 14,

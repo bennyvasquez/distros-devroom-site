@@ -46,7 +46,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2022/schedule/event/unify_your_distributions/attachments/slides/4825/export/events/attachments/unify_your_distributions/slides/4825/talk_distribution_2022.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "guix"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2022-02-06",
@@ -60,7 +64,11 @@
    ],
    "url": "https://archive.fosdem.org/2022/schedule/event/overview_of_flatcar_container_linux_test_framework/",
    "video": "https://video.fosdem.org/2022/D.distributions/overview_of_flatcar_container_linux_test_framework.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "flatcar"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2022-02-06",
@@ -83,7 +91,11 @@
      "label": "Slides PPTX",
      "url": "https://archive.fosdem.org/2022/schedule/event/modding_the_immutable_how_to_extend_flatcar/attachments/slides/5092/export/events/attachments/modding_the_immutable_how_to_extend_flatcar/slides/5092/FOSDEM_distributions_modifying_flatcar.pptx"
     }
-   ]
+   ],
+   "distributions": [
+    "flatcar"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2022-02-06",
@@ -102,7 +114,11 @@
      "label": "Paper",
      "url": "https://archive.fosdem.org/2022/schedule/event/securing_and_hardening_a_container_host/attachments/paper/5222/export/events/attachments/securing_and_hardening_a_container_host/paper/5222/Securing_and_hardening_container_hosts.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "flatcar"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2022-02-06",
@@ -116,7 +132,9 @@
    ],
    "url": "https://archive.fosdem.org/2022/schedule/event/how_the_distro_needs_change_to_help_foss_on_embedded_linux/",
    "video": "https://video.fosdem.org/2022/D.distributions/how_the_distro_needs_change_to_help_foss_on_embedded_linux.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [],
+   "speaker_distributions": []
   },
   {
    "date": "2022-02-06",
@@ -135,7 +153,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2022/schedule/event/eclipse_oniro_a_production_os/attachments/slides/5040/export/events/attachments/eclipse_oniro_a_production_os/slides/5040/Amit_Kucheria_Oniro_Slides.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "oniro"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2022-02-06",
@@ -149,7 +171,11 @@
    ],
    "url": "https://archive.fosdem.org/2022/schedule/event/tailored_build_and_release_tools_for_linux_distro_and_forks/",
    "video": "https://video.fosdem.org/2022/D.distributions/tailored_build_and_release_tools_for_linux_distro_and_forks.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "rockylinux"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2022-02-06",
@@ -168,7 +194,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2022/schedule/event/centos_stream_stable_and_continuous/attachments/slides/5182/export/events/attachments/centos_stream_stable_and_continuous/slides/5182/centos_stream_slides.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "centos"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2022-02-06",
@@ -183,7 +213,11 @@
    ],
    "url": "https://archive.fosdem.org/2022/schedule/event/dos_and_donts_when_building_yocto_based_distro/",
    "video": "https://video.fosdem.org/2022/D.distributions/dos_and_donts_when_building_yocto_based_distro.mp4",
-   "slides": []
+   "slides": [],
+   "distributions": [
+    "oniro"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2022-02-06",
@@ -202,7 +236,11 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2022/schedule/event/chimera_linux/attachments/slides/4838/export/events/attachments/chimera_linux/slides/4838/chimera_linux_fosdem2022.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "chimera"
+   ],
+   "speaker_distributions": []
   },
   {
    "date": "2022-02-06",
@@ -221,7 +259,13 @@
      "label": "Slides PDF",
      "url": "https://archive.fosdem.org/2022/schedule/event/collaboration_instead_of_competition/attachments/slides/5243/export/events/attachments/collaboration_instead_of_competition/slides/5243/CollaborationInsteadOfCompetition_SarahJuliaKriesch.pdf"
     }
-   ]
+   ],
+   "distributions": [
+    "opensuse",
+    "fedora",
+    "debian"
+   ],
+   "speaker_distributions": []
   }
  ],
  "talk_count": 11,
