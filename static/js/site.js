@@ -55,6 +55,8 @@
       var button = document.createElement("button");
       button.type = "button";
       button.textContent = th.textContent;
+      // Up and down arrows. CSS dims the one that isn't active, based on the heading's aria-sort.
+      button.insertAdjacentHTML("beforeend", '<svg class="sort-icon" viewBox="0 0 10 14" width="10" height="14" aria-hidden="true" focusable="false"><path class="up" d="M5 1 9 6H1z"/><path class="down" d="M1 8h8l-4 5z"/></svg>');
       th.textContent = "";
       th.appendChild(button);
       button.addEventListener("click", function () {
