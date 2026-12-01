@@ -4,7 +4,7 @@ The Distros page and the year pages show each distribution's logo next to its na
 
 Each logo is stored in `static/images/distros/<key>/<year>.svg` (or `.png` where no SVG exists), where the year is when that version of the logo came into use. `data/distributions.json` lists each distribution's logo versions, and each page picks the version that was in use that year. For a year before a project's oldest known logo, it uses the oldest one.
 
-Every SVG was cleaned before it was added: editor data, metadata, scripts and external references were removed, and the drawing was cropped to the artwork. Where a source file was a sheet of several variants (Guix 2016 and Pardus 2010), it was cropped to the main logo.
+Every SVG was cleaned before it was added: editor data, metadata, scripts and external references were removed, and the drawing was cropped to the artwork. Where a source file was a sheet of several variants (Guix 2016 and Pardus 2010), it was cropped to the main logo, and the AlmaLinux file is pointed at the version with the dark wordmark. These are technical changes, not redesigns, but the files in this repository are still adaptations of the originals: each one stays under its original license (for example, CC BY-SA logos remain CC BY-SA, with the credits below), and none of them are covered by this repository's own license.
 
 ## What's shown and where it came from
 

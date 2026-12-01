@@ -12,10 +12,16 @@ These are the places where the site is missing something we know about. If you c
 
 - **Coordinators:** the 2010 FOSDEM page lists the participating projects but not the coordinators, so that year has none listed. The 2021 list has only Vipul Siddharth, who sent the call for proposals, and the 2025 list may be missing people.
 - **2011 recordings:** video.fosdem.org has no recordings from this devroom for 2011.
-- **One 2015 video:** "Can distros make the link?" has a video link, but FOSDEM's download mirror can't serve the file because of the question mark in its name. The link will start working if FOSDEM fixes the mirror.
+- **One 2015 video:** the recording of "Can distros make the link?" exists on video.fosdem.org, but FOSDEM's download mirror can't serve it because of the question mark in its file name. We've removed the link until that's fixed; when it is, restore the `video` field for that talk in `data/years/y2015.json` and add one to `video_count`.
 - **One 2016 slide deck:** the slides for the arm64 talk on wookware.org are gone, and the Wayback Machine has no copy, so the talk has no slides link.
 - **Archived slides:** one 2017 deck and one 2018 deck now come from the Wayback Machine, because the originals are gone. They're labeled "Slides (archived copy)".
 - **Logos:** Red Hat Enterprise Linux and Rocky Linux show their names only, because both projects' trademark policies require written permission to use their logos. We couldn't find any logo for Illumian or ParticleOS. See `LOGOS.md`.
+- **Logo dates and sources we're not sure of:** a few logos may not match what the project used in the year it appeared here.
+  - ALT Linux's only talk is from 2019, but the logo shown is the 2010 company logo. By 2019, ALT's distributions may have used Basealt's "Alt" branding instead.
+  - The years Chakra Linux, Apertis and Eclipse Oniro adopted their logos are estimates.
+  - Zentyal's logo is a 2021 SVG of the design its website used in 2011. The two were compared as files, not visually.
+  - YunoHost had no graphic logo in 2013, when it appeared here, so the 2013 page shows its 2014 logo.
+  - OpenHarmony's 2021 wordmark is a Wikimedia Commons recreation, and rde's logo is its Open Collective avatar, which may not be an official logo.
 - **Distribution tags:** each talk's distributions come from its FOSDEM title and abstract, or from the speaker's FOSDEM bio when the abstract doesn't name one. A handful of talks have no abstract at all, so they may be missing tags.
 
 ## Run it locally
@@ -126,7 +132,7 @@ The rules we tag by:
 - Linux distributions and other free operating systems count. Tools and build systems on their own (for example Open Build Service, Yocto, Buildroot, Spack, Homebrew) don't, but a talk about a tool counts for the distribution it's used in when the abstract says so.
 - Editions roll up into their project (Silverblue and CoreOS go to Fedora, CentOS Stream to CentOS, Kubuntu to Ubuntu). Separate communities stay separate (openSUSE and SUSE Linux Enterprise; Mandriva, Mageia and OpenMandriva; RHEL, Fedora and CentOS).
 - Working for a company isn't enough for `speaker_distributions` on its own; the bio has to say the speaker works on the distribution itself, unless the talk's content is about it.
-- Cancelled talks stay in the schedule but aren't tagged.
+- Cancelled talks stay in the schedule with `"cancelled": true` and aren't tagged. They don't count toward the year's `talk_count`, the speaker directory, or the Distros page.
 
 Smaller derivatives also count for the distribution they're based on, through `based_on` in `data/distributions.json` (for example, Zentyal counts for Ubuntu and YunoHost for Debian). Major distributions such as Ubuntu, CentOS and AlmaLinux don't have a `based_on`, so they count only as themselves.
 

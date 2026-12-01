@@ -8,7 +8,7 @@
 {{ $allNames := slice }}
 {{ range sort hugo.Data.years "year" }}
   {{ $year := .year }}
-  {{ range .talks }}
+  {{ range .talks }}{{ if not .cancelled }}{{/* Cancelled talks stay in the schedule but don't count here. */}}
     {{ range .speakers }}
       {{ $name := . }}
       {{ $allNames = $allNames | append $name }}
@@ -19,7 +19,7 @@
       {{ $years := $p.years }}{{ if not (in $years $year) }}{{ $years = $years | append $year }}{{ end }}
       {{ $people = merge $people (dict $key (dict "sort" (lower (index $names 0)) "names" $names "years" $years "talks" (add $p.talks 1))) }}
     {{ end }}
-  {{ end }}
+  {{ end }}{{ end }}
 {{ end }}
 {{ $list := slice }}{{ range $people }}{{ $list = $list | append . }}{{ end }}
 {{/* Stop the build if a profile link entry has a mistake, so it never reaches the live site. */}}

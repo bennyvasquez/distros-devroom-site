@@ -173,3 +173,6 @@ th[aria-sort="ascending"] .sort-icon .down, th[aria-sort="descending"] .sort-ico
 .distro-list { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; }
 .distro-list a { display: inline-flex; align-items: center; }
 @media (max-width: 720px) { .year-people { grid-template-columns: 1fr; gap: 0; } }
+.distro-list .distro-logo { margin-right: 0; }
+.distro-list .distro-tag { font-size: 0.85rem; line-height: 28px; padding: 0 0.5rem; }
+.talk-distros a { display: inline-flex; }

@@ -306,7 +306,8 @@
    "video": "",
    "slides": [],
    "distributions": [],
-   "speaker_distributions": []
+   "speaker_distributions": [],
+   "cancelled": true
   },
   {
    "date": "2016-01-31",
@@ -465,7 +466,7 @@
    "speaker_distributions": []
   }
  ],
- "talk_count": 25,
+ "talk_count": 24,
  "video_count": 19,
  "slides_count": 1
 }

@@ -60,7 +60,8 @@
         <h2>Distros this year</h2>
         {{ with $distros }}
         <ul class="distro-list">
-          {{ range sort . "name" }}<li><a href="{{ printf "distros/#%s" .key | relURL }}">{{ partial "distro-logo.html" (dict "key" .key "year" $y.year "size" "medium" "decorative" true) }}{{ .name }}</a></li>{{ end }}
+          {{/* Logos only, each linking to its row on the Distros page. The logo's alt text carries the name; distributions without a logo show the name instead. */}}
+          {{ range sort . "name" }}{{ $img := trim (string (partial "distro-logo.html" (dict "key" .key "year" $y.year "size" "medium"))) " \n" }}<li><a href="{{ printf "distros/#%s" .key | relURL }}">{{ if $img }}{{ $img | safeHTML }}{{ else }}<span class="distro-tag">{{ .name }}</span>{{ end }}</a></li>{{ end }}
         </ul>
         {{ else }}
         <p class="note">{{ if $y.upcoming }}These appear once the schedule is published.{{ else }}No talks this year are tagged with a distribution yet.{{ end }}</p>
@@ -99,7 +100,7 @@
         {{ end }}
         <tr>
           <td class="time">{{ .start }}{{ with .end }} to {{ . }}{{ end }}{{ if gt (len $y.rooms) 1 }}<span class="room">{{ .room }}</span>{{ end }}</td>
-          <td class="session">{{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}{{ with .distributions }}<span class="talk-distros">{{ range . }}{{ partial "distro-logo.html" (dict "key" . "year" $y.year "size" "small") }}{{ end }}</span>{{ end }}{{ with .subtitle }}<span class="subtitle">{{ . }}</span>{{ end }}</td>
+          <td class="session">{{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}{{ with .distributions }}<span class="talk-distros">{{ range . }}<a href="{{ printf "distros/#%s" . | relURL }}">{{ partial "distro-logo.html" (dict "key" . "year" $y.year "size" "small") }}</a>{{ end }}</span>{{ end }}{{ with .subtitle }}<span class="subtitle">{{ . }}</span>{{ end }}</td>
           <td>{{ delimit .speakers ", " }}</td>
           <td class="media">{{ with .video }}<a class="pill video" href="{{ . }}">Video</a>{{ end }}{{ range .slides }}<a class="pill slides" href="{{ .url }}">{{ .label }}</a>{{ end }}</td>
         </tr>

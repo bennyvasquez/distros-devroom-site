@@ -369,7 +369,7 @@
     "Deb Nicholson"
    ],
    "url": "https://archive.fosdem.org/2015/schedule/event/can_distros_make_the_link%3F_lets_package_the_customizable,_free_software_web_of_the_future!_/",
-   "video": "https://video.fosdem.org/2015/devroom-distributions/can_distros_make_the_link%3F_lets_package_the_customizable,_free_software_web_of_the_future!_.mp4",
+   "video": "",
    "slides": [],
    "distributions": [],
    "speaker_distributions": []
@@ -429,6 +429,6 @@
   }
  ],
  "talk_count": 22,
- "video_count": 16,
+ "video_count": 15,
  "slides_count": 0
 }

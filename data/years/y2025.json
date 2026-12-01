@@ -427,10 +427,11 @@
    "video": "",
    "slides": [],
    "distributions": [],
-   "speaker_distributions": []
+   "speaker_distributions": [],
+   "cancelled": true
   }
  ],
- "talk_count": 17,
+ "talk_count": 16,
  "video_count": 16,
  "slides_count": 16
 }
