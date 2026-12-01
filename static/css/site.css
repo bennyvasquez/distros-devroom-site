@@ -157,3 +157,7 @@ tbody tr:hover { background: var(--surface); }
 .speakers th[data-sort] button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 3px; }
 .speakers th[aria-sort="ascending"] button::after { content: " \2191"; }
 .speakers th[aria-sort="descending"] button::after { content: " \2193"; }
+.speaker-links { display: inline-flex; gap: 0.5rem; margin-left: 0.6rem; vertical-align: middle; }
+.speaker-links a { color: var(--muted); display: inline-flex; }
+.speaker-links a:hover, .speaker-links a:focus-visible { color: var(--link); }
+.icon { width: 1rem; height: 1rem; }

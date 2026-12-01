@@ -1,0 +1,39 @@
+name: Add speaker links
+description: Ask us to add links to a speaker's website or profiles on the Speakers page.
+title: "Speaker links: "
+labels: ["speaker links"]
+body:
+  - type: markdown
+    attributes:
+      value: "Use this form if you'd rather not edit `data/speaker_links.json` yourself. We'll add the links for you."
+  - type: input
+    id: name
+    attributes:
+      label: Speaker name
+      description: Copy the name exactly as it appears on the Speakers page.
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: Links
+      description: "One link per line. We can show a personal website, Mastodon, Bluesky, GitHub, GitLab, Codeberg, LinkedIn, and X. For anything else, tell us what it is and we'll look at adding it."
+      placeholder: |
+        https://example.org/
+        https://fosstodon.org/@example
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: Are you the speaker?
+      options:
+        - "Yes, these are my links"
+        - "No, I'm adding them for someone else"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Optional. For example, if you're adding links for someone else, how you know they're theirs.

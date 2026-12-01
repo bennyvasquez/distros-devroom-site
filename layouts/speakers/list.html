@@ -2,13 +2,16 @@
 {{/*
   Build the speaker directory from every year's talks.
   Spellings listed together in data/speaker_groups.json count as one person. Each person's spellings and years are kept in the order they first appear in the schedules.
+  Profile links come from data/speaker_links.json, and the platforms they can use come from data/speaker_platforms.json.
 */}}
 {{ $people := dict }}
+{{ $allNames := slice }}
 {{ range sort site.Data.years "year" }}
   {{ $year := .year }}
   {{ range .talks }}
     {{ range .speakers }}
       {{ $name := . }}
+      {{ $allNames = $allNames | append $name }}
       {{ $key := $name }}
       {{ range site.Data.speaker_groups.groups }}{{ if in . $name }}{{ $key = index . 0 }}{{ end }}{{ end }}
       {{ $p := index $people $key | default (dict "sort" (lower $name) "names" slice "years" slice "talks" 0) }}
@@ -19,6 +22,15 @@
   {{ end }}
 {{ end }}
 {{ $list := slice }}{{ range $people }}{{ $list = $list | append . }}{{ end }}
+{{/* Stop the build if a profile link entry has a mistake, so it never reaches the live site. */}}
+{{ range site.Data.speaker_links.speakers }}
+  {{ $who := .name }}
+  {{ if not (in $allNames $who) }}{{ errorf "data/speaker_links.json: %q isn't a speaker name on the site. Copy the name exactly as the speakers page shows it." $who }}{{ end }}
+  {{ range .links }}
+    {{ if not (index site.Data.speaker_platforms .platform) }}{{ errorf "data/speaker_links.json: %q uses platform %q, which isn't in data/speaker_platforms.json." $who .platform }}{{ end }}
+    {{ if not (hasPrefix .url "https://") }}{{ errorf "data/speaker_links.json: the %s link for %q must start with https://." .platform $who }}{{ end }}
+  {{ end }}
+{{ end }}
 <div class="wrap page">
   <article class="content">
     <h1>Speakers</h1>
@@ -30,7 +42,17 @@
       <tbody>
       {{ range sort $list "sort" }}
         <tr data-name="{{ .sort }}" data-talks="{{ .talks }}">
-          <th scope="row">{{ delimit .names ", " }}</th>
+          {{ $names := .names }}{{ $first := index $names 0 }}
+          <th scope="row">{{ delimit $names ", " }}
+            {{- range site.Data.speaker_links.speakers }}{{ if in $names .name }}
+            <span class="speaker-links">
+              {{- range .links }}
+              {{- $label := (index site.Data.speaker_platforms .platform).label }}
+              <a href="{{ .url }}" rel="nofollow noopener" title="{{ $label }}" aria-label="{{ if eq .platform "website" }}{{ $first }}'s website{{ else }}{{ $first }} on {{ $label }}{{ end }}">{{ partial (printf "icons/%s.html" .platform) . }}</a>
+              {{- end }}
+            </span>
+            {{- end }}{{ end }}
+          </th>
           <td class="num">{{ .talks }}</td>
           <td>{{ range $i, $y := .years }}{{ if $i }}, {{ end }}<a href="{{ printf "history/%v/" $y | relURL }}">{{ $y }}</a>{{ end }}</td>
         </tr>
@@ -38,6 +60,7 @@
       </tbody>
     </table>
     </div>
+    <p class="note">Spoke here? Add links to your website or profiles by <a href="{{ site.Params.sourceRepo }}/edit/main/data/speaker_links.json">editing the speaker links file on GitHub</a>, or <a href="{{ site.Params.sourceRepo }}/issues/new?template=speaker-links.yml">open an issue</a> and we'll add them for you.</p>
     <p class="note">If two spellings here belong to different people, or one person is listed twice, <a href="mailto:{{ site.Params.mailingListAddress }}">please let us know</a>.</p>
   </article>
 </div>

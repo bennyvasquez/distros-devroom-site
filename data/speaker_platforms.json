@@ -1,0 +1,10 @@
+{
+  "website": { "label": "Website" },
+  "mastodon": { "label": "Mastodon" },
+  "bluesky": { "label": "Bluesky" },
+  "github": { "label": "GitHub" },
+  "gitlab": { "label": "GitLab" },
+  "codeberg": { "label": "Codeberg" },
+  "linkedin": { "label": "LinkedIn" },
+  "x": { "label": "X" }
+}

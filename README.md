@@ -32,6 +32,8 @@ The workflow in `.github/workflows/hugo.yml` builds the site and publishes it to
 | One file per year: schedule, coordinators, description, photos | `data/years/yYYYY.json` |
 | The "Before 2010" page | `data/before2010.json` |
 | Spellings on the speaker page that belong to one person | `data/speaker_groups.json` |
+| Speakers' website and profile links | `data/speaker_links.json` |
+| Platforms those links can use, and their icons | `data/speaker_platforms.json` and `layouts/partials/icons/` |
 | Mailing list, Matrix space, and other site-wide links | `hugo.toml` under `[params]` |
 | Photos | `static/images/YYYY/` |
 | Page templates | `layouts/` |
@@ -68,6 +70,36 @@ Each talk looks like this:
 The Speakers page (`/speakers/`) is built from the talks in every `data/years/yYYYY.json` file, so a new year's speakers show up as soon as its talks are filled in. Each person is listed with their number of talks and links to the years they spoke. Someone who gave two talks in one year counts twice. The table starts sorted by name as written, ignoring capitalization, and readers can select the Name or Talks heading to re-sort it (the script is in `static/js/site.js`; without JavaScript the table stays in name order).
 
 The schedules keep each name exactly as FOSDEM published it, so one person can appear under more than one spelling (for example, "Scott McCarty" and "Scott Mccarty"). To list those spellings as one person, add them as a group in `data/speaker_groups.json`. The page shows every spelling in the order it first appeared, so a wrong grouping is easy to spot and report.
+
+### Speaker links
+
+Speakers, or people who know them, can add links to a website or profiles, and the page shows them as small icons after the name. Nothing is added unless someone asks for it. There are two ways in: edit `data/speaker_links.json` in a pull request, or open an issue with the "Add speaker links" form (`.github/ISSUE_TEMPLATE/speaker-links.yml`), and an organizer adds the links.
+
+Each entry uses the name exactly as the Speakers page shows it. Any of a person's spellings works.
+
+```json
+{
+  "speakers": [
+    {
+      "name": "Scott McCarty",
+      "links": [
+        { "platform": "website", "url": "https://example.org/" },
+        { "platform": "mastodon", "url": "https://example.social/@example" }
+      ]
+    }
+  ]
+}
+```
+
+The build fails, so a mistake never reaches the live site, if a name doesn't match a speaker, a platform isn't in `data/speaker_platforms.json`, or a URL doesn't start with `https://`.
+
+The platforms are: `website`, `mastodon`, `bluesky`, `github`, `gitlab`, `codeberg`, `linkedin`, and `x`.
+
+### Adding a platform
+
+1. Add an entry to `data/speaker_platforms.json`. The key is what goes in `platform`, and `label` is the name screen readers and tooltips use. For example: `"forgejo": { "label": "Forgejo" }`.
+2. Add the icon as `layouts/partials/icons/<key>.html`. The brand icons come from [Simple Icons](https://simpleicons.org/), which is CC0. Download the SVG, and copy one of the existing icon files, replacing its path with the new icon's path. Keep `class="icon"`, `fill="currentColor"`, and `aria-hidden="true"` so it matches the other icons and stays hidden from screen readers.
+3. Add the platform to the list above and to the "Links" description in `.github/ISSUE_TEMPLATE/speaker-links.yml`.
 
 ## Where the history came from
 
