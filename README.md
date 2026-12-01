@@ -12,10 +12,10 @@ These are the places where the site is missing something we know about. If you c
 
 - **Coordinators:** the 2010 FOSDEM page lists the participating projects but not the coordinators, so that year has none listed. The 2021 list has only Vipul Siddharth, who sent the call for proposals, and the 2025 list may be missing people.
 - **2011 recordings:** video.fosdem.org has no recordings from this devroom for 2011.
-- **One 2015 video:** the recording of "Can distros make the link?" exists on video.fosdem.org, but FOSDEM's download mirror can't serve it because of the question mark in its file name. We've removed the link until that's fixed; when it is, restore the `video` field for that talk in `data/years/y2015.json` and add one to `video_count`.
+- **One 2015 video:** the recording of "Can distros make the link?" exists on video.fosdem.org, but FOSDEM's download mirror can't serve it because of the question mark in its file name. We've removed the link until that's fixed ([#3](https://github.com/bennyvasquez/distros-devroom-site/issues/3)); when it is, restore the `video` field for that talk in `data/years/y2015.json` and add one to `video_count`.
 - **One 2016 slide deck:** the slides for the arm64 talk on wookware.org are gone, and the Wayback Machine has no copy, so the talk has no slides link.
 - **Archived slides:** one 2017 deck and one 2018 deck now come from the Wayback Machine, because the originals are gone. They're labeled "Slides (archived copy)".
-- **Logos:** Red Hat Enterprise Linux and Rocky Linux show their names only, because both projects' trademark policies require written permission to use their logos. We couldn't find any logo for Illumian or ParticleOS. See `LOGOS.md`.
+- **Logos:** Red Hat Enterprise Linux ([#1](https://github.com/bennyvasquez/distros-devroom-site/issues/1)) and Rocky Linux ([#2](https://github.com/bennyvasquez/distros-devroom-site/issues/2)) show their names only, because both projects' trademark policies require written permission to use their logos. We couldn't find any logo for Illumian or ParticleOS. See `LOGOS.md`.
 - **Logo dates and sources we're not sure of:** a few logos may not match what the project used in the year it appeared here.
   - ALT Linux's only talk is from 2019, but the logo shown is the 2010 company logo. By 2019, ALT's distributions may have used Basealt's "Alt" branding instead.
   - The years Chakra Linux, Apertis and Eclipse Oniro adopted their logos are estimates.

@@ -59,8 +59,8 @@ Every SVG was cleaned before it was added: editor data, metadata, scripts and ex
 
 ## Not shown
 
-- **Red Hat Enterprise Linux:** Red Hat's trademark guidelines say they "do not give you any permission to use a Red Hat Logo" and that using one requires "a separate, express written agreement with Red Hat". The name is shown without a logo.
-- **Rocky Linux:** the Rocky Enterprise Software Foundation's trademark guidelines say "you may not use any of the Foundation Marks unless you have written approval from the Foundation". The name is shown without a logo.
+- **Red Hat Enterprise Linux:** Red Hat's trademark guidelines say they "do not give you any permission to use a Red Hat Logo" and that using one requires "a separate, express written agreement with Red Hat". The name is shown without a logo. Tracked in [#1](https://github.com/bennyvasquez/distros-devroom-site/issues/1).
+- **Rocky Linux:** the Rocky Enterprise Software Foundation's trademark guidelines say "you may not use any of the Foundation Marks unless you have written approval from the Foundation". The name is shown without a logo. Tracked in [#2](https://github.com/bennyvasquez/distros-devroom-site/issues/2).
 - **Illumian and ParticleOS:** we couldn't find a logo for either project.
 
 ## Adding or changing a logo
