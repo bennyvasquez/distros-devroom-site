@@ -1,0 +1,61 @@
+{{ define "main" }}
+{{/*
+  Build the distributions directory from the tags on every year's talks.
+  A talk counts for a distribution if it's listed in the talk's "distributions" (the talk is about it) or "speaker_distributions" (the speaker comes from its community).
+  Distribution names, websites and logos come from data/distributions.json. The build stops if a talk uses a key that isn't there.
+*/}}
+{{ $stats := dict }}
+{{ range sort hugo.Data.years "year" }}
+  {{ $year := .year }}
+  {{ range .talks }}
+    {{ $talk := .title }}
+    {{ $tagged := union (.distributions | default slice) (.speaker_distributions | default slice) }}
+    {{ range $tagged }}{{ if not (index hugo.Data.distributions .) }}{{ errorf "data/years/y%v.json: the talk %q uses distribution %q, which isn't in data/distributions.json." $year $talk . }}{{ end }}{{ end }}
+    {{/* A smaller derivative's talk also counts for the distribution it's based on (the "based_on" field). */}}
+    {{ $keys := $tagged }}
+    {{ range $tagged }}{{ with (index hugo.Data.distributions .).based_on }}{{ if not (in $keys .) }}{{ $keys = $keys | append . }}{{ end }}{{ end }}{{ end }}
+    {{ range $keys }}
+      {{ $k := . }}
+      {{ $s := index $stats $k | default (dict "talks" 0 "years" slice) }}
+      {{ $years := $s.years }}{{ if not (in $years $year) }}{{ $years = $years | append $year }}{{ end }}
+      {{ $stats = merge $stats (dict $k (dict "talks" (add $s.talks 1) "years" $years)) }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ $rows := slice }}
+{{ range $k, $s := $stats }}
+  {{ $d := index hugo.Data.distributions $k }}
+  {{ $rows = $rows | append (dict "key" $k "name" $d.name "sort" (lower $d.name) "website" $d.website "talks" $s.talks "years" $s.years "first" (index $s.years 0)) }}
+{{ end }}
+<div class="wrap page">
+  <article class="content">
+    <h1>Distros</h1>
+    <p>{{ len $rows }} distributions have taken part in the Distributions devroom since 2010. A distribution counts for a talk when the talk is about it, or when the speaker comes from its community. Pick a year to see that year's schedule.</p>
+    <div class="table-scroll">
+    <table class="overview distros" data-sortable>
+      <caption class="note">Sorted by name, ignoring capitalization. Select the Distribution, Talks or First year heading to change the order. Each distribution is shown with its current logo.</caption>
+      <thead><tr>
+        <th scope="col" data-sort="name" aria-sort="ascending">Distribution</th>
+        <th scope="col" class="num" data-sort="talks">Talks</th>
+        <th scope="col" class="num" data-sort="first" data-sort-first="ascending">First year</th>
+        <th scope="col">Years</th>
+      </tr></thead>
+      <tbody>
+      {{ range sort $rows "sort" }}
+        <tr id="{{ .key }}" data-name="{{ .sort }}" data-talks="{{ .talks }}" data-first="{{ .first }}">
+          {{/* Several projects' logo guidelines ask that the logo link to the project's site, so the logo sits inside the same link as the name. */}}
+          {{ $logo := partial "distro-logo.html" (dict "key" .key "year" 9999 "size" "medium" "decorative" true) }}
+          {{ $name := .name }}
+          <th scope="row">{{ with .website }}<a class="distro-name" href="{{ . }}">{{ $logo }}{{ $name }}</a>{{ else }}<span class="distro-name">{{ $logo }}{{ $name }}</span>{{ end }}</th>
+          <td class="num">{{ .talks }}</td>
+          <td class="num">{{ .first }}</td>
+          <td>{{ range $i, $y := .years }}{{ if $i }}, {{ end }}<a href="{{ printf "history/%v/" $y | relURL }}">{{ $y }}</a>{{ end }}</td>
+        </tr>
+      {{ end }}
+      </tbody>
+    </table>
+    </div>
+    <p class="note">Names and logos belong to their projects and are shown only to identify them. Their use doesn't mean any project endorses this site. <a href="{{ site.Params.sourceRepo }}/blob/main/LOGOS.md">LOGOS.md</a> lists where each logo came from, its license, and its designers' credits. If a distribution is missing, or a talk is counted for the wrong one, <a href="mailto:{{ site.Params.mailingListAddress }}">please let us know</a>.</p>
+  </article>
+</div>
+{{ end }}

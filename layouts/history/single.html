@@ -42,13 +42,30 @@
     </section>
     {{ end }}
 
-    <section>
-      <h2>Coordinators</h2>
-      {{ with $y.organizers }}
-      {{ $names := slice }}{{ range . }}{{ $names = $names | append .name }}{{ end }}
-      <p>{{ if eq (len $names) 2 }}{{ delimit $names " and " }}{{ else }}{{ delimit $names ", " ", and " }}{{ end }}</p>
-      {{ end }}
-      {{ with $y.organizer_note }}<p class="note">{{ . }} If you know more, <a href="mailto:{{ site.Params.mailingListAddress }}">please let us know</a>.</p>{{ end }}
+    {{/* Every distribution tagged on this year's talks, either because a talk is about it or because the speaker comes from its community. */}}
+    {{ $keys := slice }}
+    {{ range $y.talks }}{{ range (union (.distributions | default slice) (.speaker_distributions | default slice)) }}{{ if not (in $keys .) }}{{ $keys = $keys | append . }}{{ end }}{{ with (index hugo.Data.distributions .).based_on }}{{ if not (in $keys .) }}{{ $keys = $keys | append . }}{{ end }}{{ end }}{{ end }}{{ end }}
+    {{ $distros := slice }}
+    {{ range $keys }}{{ $k := . }}{{ with index hugo.Data.distributions $k }}{{ $distros = $distros | append (dict "key" $k "name" .name) }}{{ end }}{{ end }}
+    <section class="year-people">
+      <div class="year-people-col">
+        <h2>Coordinators</h2>
+        {{ with $y.organizers }}
+        {{ $names := slice }}{{ range . }}{{ $names = $names | append .name }}{{ end }}
+        <p>{{ if eq (len $names) 2 }}{{ delimit $names " and " }}{{ else }}{{ delimit $names ", " ", and " }}{{ end }}</p>
+        {{ end }}
+        {{ with $y.organizer_note }}<p class="note">{{ . }} If you know more, <a href="mailto:{{ site.Params.mailingListAddress }}">please let us know</a>.</p>{{ end }}
+      </div>
+      <div class="year-people-col">
+        <h2>Distros this year</h2>
+        {{ with $distros }}
+        <ul class="distro-list">
+          {{ range sort . "name" }}<li><a href="{{ printf "distros/#%s" .key | relURL }}">{{ partial "distro-logo.html" (dict "key" .key "year" $y.year "size" "medium" "decorative" true) }}{{ .name }}</a></li>{{ end }}
+        </ul>
+        {{ else }}
+        <p class="note">{{ if $y.upcoming }}These appear once the schedule is published.{{ else }}No talks this year are tagged with a distribution yet.{{ end }}</p>
+        {{ end }}
+      </div>
     </section>
 
     {{ with $y.photos }}
@@ -82,7 +99,7 @@
         {{ end }}
         <tr>
           <td class="time">{{ .start }}{{ with .end }} to {{ . }}{{ end }}{{ if gt (len $y.rooms) 1 }}<span class="room">{{ .room }}</span>{{ end }}</td>
-          <td class="session">{{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}{{ with .subtitle }}<span class="subtitle">{{ . }}</span>{{ end }}</td>
+          <td class="session">{{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}{{ with .distributions }}<span class="talk-distros">{{ range . }}{{ partial "distro-logo.html" (dict "key" . "year" $y.year "size" "small") }}{{ end }}</span>{{ end }}{{ with .subtitle }}<span class="subtitle">{{ . }}</span>{{ end }}</td>
           <td>{{ delimit .speakers ", " }}</td>
           <td class="media">{{ with .video }}<a class="pill video" href="{{ . }}">Video</a>{{ end }}{{ range .slides }}<a class="pill slides" href="{{ .url }}">{{ .label }}</a>{{ end }}</td>
         </tr>

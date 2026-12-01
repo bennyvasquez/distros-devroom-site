@@ -1,0 +1,16 @@
+{{/*
+  The logo a distribution used in a given year, from data/distributions.json.
+  Arguments: "key" (the distribution's key), "year" (the year to show; use 9999 for the newest logo), "size" ("small" beside a talk, or "medium" in lists), and "decorative" (true when the distribution's name is already written next to the logo, so screen readers don't hear it twice).
+  Picks the newest logo era whose from_year is at or before the year. If the year is earlier than every era (the project's oldest known logo came later), it uses the oldest logo. Without any logo, a "small" call shows the name as a text tag instead, and other sizes show nothing.
+*/}}
+{{ $d := index hugo.Data.distributions .key }}
+{{ $year := .year }}
+{{ $logo := "" }}
+{{ $eras := sort ($d.logos | default slice) "from_year" }}
+{{ range $eras }}{{ if le .from_year $year }}{{ $logo = .file }}{{ end }}{{ end }}
+{{ if and (not $logo) $eras }}{{ $logo = (index $eras 0).file }}{{ end }}
+{{ if $logo }}
+<img class="distro-logo {{ .size }}" src="{{ $logo | relURL }}" alt="{{ if not .decorative }}{{ $d.name }}{{ end }}"{{ if not .decorative }} title="{{ $d.name }}"{{ end }} loading="lazy">
+{{- else if eq .size "small" -}}
+<span class="distro-tag">{{ $d.name }}</span>
+{{- end -}}

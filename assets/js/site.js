@@ -46,7 +46,7 @@
     }
   });
 
-  // Sortable tables. Each heading with data-sort becomes a button. Names sort A to Z first and counts sort highest first; selecting the same heading again reverses the order. Ties always fall back to name order.
+  // Sortable tables. Each heading with data-sort becomes a button that sorts rows by that data- value on each row. Names sort A to Z first and numbers sort highest first, unless the heading sets data-sort-first="ascending" (for example, oldest year first). Selecting the same heading again reverses the order. Ties always fall back to name order.
   document.querySelectorAll("table[data-sortable]").forEach(function (table) {
     var tbody = table.tBodies[0];
     var heads = table.querySelectorAll("th[data-sort]");
@@ -62,7 +62,7 @@
       button.addEventListener("click", function () {
         var key = th.dataset.sort;
         var current = th.getAttribute("aria-sort");
-        var dir = current ? (current === "ascending" ? "descending" : "ascending") : (key === "name" ? "ascending" : "descending");
+        var dir = current ? (current === "ascending" ? "descending" : "ascending") : (th.dataset.sortFirst || (key === "name" ? "ascending" : "descending"));
         var sign = dir === "ascending" ? 1 : -1;
         var rows = Array.prototype.slice.call(tbody.rows);
         rows.sort(function (a, b) {
