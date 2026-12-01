@@ -10,7 +10,7 @@
     <p class="lede">Where the people who build Linux distributions meet at FOSDEM to share what they've learned.</p>
   </div>
 </section>
-{{ with $cur.hero }}<p class="wrap hero-credit">Photo: {{ .caption }}, by {{ .credit }}{{ with .license }}, {{ if $cur.hero.license_url }}<a href="{{ $cur.hero.license_url }}">{{ . }}</a>{{ else }}{{ . }}{{ end }}{{ end }}.</p>{{ end }}
+{{ with $cur.hero }}{{ if ne .credit site.Params.photoCredit }}<p class="wrap hero-credit">Photo: {{ .caption }}, by {{ .credit }}{{ with .license }}, {{ if $cur.hero.license_url }}<a href="{{ $cur.hero.license_url }}">{{ . }}</a>{{ else }}{{ . }}{{ end }}{{ end }}.</p>{{ end }}{{ end }}
 
 <div class="wrap layout">
   <article class="content">
