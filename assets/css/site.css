@@ -159,3 +159,4 @@ tbody tr:hover { background: var(--surface); }
 .sort-icon path { opacity: 0.35; }
 th[aria-sort="ascending"] .sort-icon .up, th[aria-sort="descending"] .sort-icon .down { opacity: 1; }
 th[aria-sort="ascending"] .sort-icon .down, th[aria-sort="descending"] .sort-icon .up { opacity: 0.15; }
+.new-tab-icon { width: 0.7em; height: 0.7em; margin-left: 0.25em; vertical-align: 0.05em; opacity: 0.7; }
